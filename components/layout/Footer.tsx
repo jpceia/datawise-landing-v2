@@ -169,6 +169,9 @@ const Footer: React.FC = () => {
             <a href="https://startupportugal.com/programs/empreende-xxi/" target="_blank" rel="noopener noreferrer" aria-label="Empreende XXI (abre em novo separador)" className="shrink-0">
               <Image src="/empreende-xxi-logo.png" alt="Empreende XXI" width={625} height={116} sizes="216px" className="h-8 md:h-10 w-auto" />
             </a>
+            <a href="https://startupportugal.com/pt/" target="_blank" rel="noopener noreferrer" aria-label="Startup Portugal (abre em novo separador)" className="shrink-0">
+              <Image src="/startup-portugal-logo.svg" alt="Startup Portugal" width={109} height={32} className="h-8 md:h-10 w-auto" />
+            </a>
           </div>
         </div>
       </div>
