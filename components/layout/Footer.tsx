@@ -15,6 +15,10 @@ const Footer: React.FC = () => {
   // Get current year dynamically
   const currentYear = new Date().getFullYear();
 
+  // Toggle the Empreende XXI logo in the funding bar via env flag (1 = show, 0 = hide).
+  // Defaults to showing it when the flag is unset.
+  const showEmpreendeXXI = process.env.NEXT_PUBLIC_SHOW_EMPREENDE_XXI !== '0';
+
   // Company links modified to point to internal sections
   const companyLinks: FooterLink[] = [
     { href: '/#about', label: t('links.aboutUs') },
@@ -165,10 +169,14 @@ const Footer: React.FC = () => {
             <a href="https://recuperarportugal.gov.pt/" target="_blank" rel="noopener noreferrer" aria-label="Recuperar Portugal – PRR, República Portuguesa, Financiado pela União Europeia NextGenerationEU (abre em novo separador)" className="block w-full max-w-md md:w-auto md:max-w-none">
               <Image src="/BARRA_LOGOS-02.png" alt="Cofinanciamento" width={4925} height={711} sizes="(min-width: 768px) 400px, 448px" className="h-auto w-full md:h-14 md:w-auto" />
             </a>
-            <div className="hidden md:block h-10 w-px bg-white/20" aria-hidden="true"></div>
-            <a href="https://startupportugal.com/programs/empreende-xxi/" target="_blank" rel="noopener noreferrer" aria-label="Empreende XXI (abre em novo separador)" className="shrink-0">
-              <Image src="/empreende-xxi-logo.png" alt="Empreende XXI" width={625} height={116} sizes="216px" className="h-8 md:h-10 w-auto" />
-            </a>
+            {showEmpreendeXXI && (
+              <>
+                <div className="hidden md:block h-10 w-px bg-white/20" aria-hidden="true"></div>
+                <a href="https://startupportugal.com/programs/empreende-xxi/" target="_blank" rel="noopener noreferrer" aria-label="Empreende XXI (abre em novo separador)" className="shrink-0">
+                  <Image src="/empreende-xxi-logo.png" alt="Empreende XXI" width={625} height={116} sizes="216px" className="h-8 md:h-10 w-auto" />
+                </a>
+              </>
+            )}
             <a href="https://startupportugal.com/pt/" target="_blank" rel="noopener noreferrer" aria-label="Startup Portugal (abre em novo separador)" className="shrink-0">
               <Image src="/startup-portugal-logo.svg" alt="Startup Portugal" width={109} height={32} className="h-8 md:h-10 w-auto" />
             </a>
