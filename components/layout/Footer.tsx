@@ -3,6 +3,7 @@ import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import Link from 'next/link';
 import ContactData from '../../lib/data/ContactData';
+import { showEmpreendeXXI } from '@/lib/featureFlags';
 
 interface FooterLink {
   href: string;
@@ -14,11 +15,6 @@ const Footer: React.FC = () => {
   
   // Get current year dynamically
   const currentYear = new Date().getFullYear();
-
-  // Toggle the Empreende XXI logo in the funding bar via env flag.
-  // Hidden when the flag is unset, empty, "0" or "false"; shown for any other value.
-  const empreendeXXIFlag = (process.env.NEXT_PUBLIC_SHOW_EMPREENDE_XXI ?? '').trim().toLowerCase();
-  const showEmpreendeXXI = empreendeXXIFlag !== '' && empreendeXXIFlag !== '0' && empreendeXXIFlag !== 'false';
 
   // Company links modified to point to internal sections
   const companyLinks: FooterLink[] = [

@@ -9,7 +9,8 @@ export const revalidate = 3600;
 /** BCP-47 hreflang value per locale. */
 const HREFLANG_BY_LOCALE: Record<string, string> = {
   pt: 'pt-PT',
-  en: 'en'
+  en: 'en',
+  es: 'es'
 };
 
 /** Builds the per-locale `languages` alternates map (plus x-default) for a path. */

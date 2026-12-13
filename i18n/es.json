@@ -1,0 +1,603 @@
+{
+  "Metadata": {
+    "title": "Socios en IA para su empresa",
+    "description": "Combinamos inteligencia artificial y conocimiento del negocio para transformar los datos y procesos de su empresa en motores de crecimiento.",
+    "ogTitle": "DATAWISE | Socios en IA para su empresa",
+    "ogDescription": "Combinamos inteligencia artificial y conocimiento del negocio para transformar los datos y procesos de su empresa en motores de crecimiento."
+  },
+  "TopBanner": {
+    "message": "Solo {slots, plural, one {queda # plaza} other {quedan # plazas}} → ¡reserve la suya este mes!"
+  },
+  "Navbar": {
+    "aboutUs": "Sobre nosotros",
+    "services": "Servicios",
+    "successCases": "Casos de éxito",
+    "contactUs": "Contáctenos"
+  },
+  "Hero": {
+    "title": "Socios en IA para su empresa",
+    "subtitle": "Combinamos <strong>inteligencia artificial</strong> y <strong>conocimiento del negocio</strong> para transformar los datos y procesos de su empresa en motores de crecimiento.",
+    "ctaSchedule": "Reserve un diagnóstico gratuito",
+    "ctaMethodology": "Cómo trabajamos",
+    "scrollToExplore": "Desplácese para explorar"
+  },
+  "ClientLogos": {
+    "title": "Empresas y organizaciones que confían en nosotros"
+  },
+  "TransformBusiness": {
+    "badge": "PROPUESTA DE VALOR",
+    "title": "Transforme su negocio",
+    "subtitle": "Descubra cómo la inversión en soluciones de IA a medida puede impulsar los resultados con un ROI superior al 100 %.",
+    "productivity": {
+      "title": "Acelere los resultados",
+      "description": "Vea resultados tangibles en solo 3-6 semanas con MVP de alto impacto, desarrollados y validados junto con su equipo."
+    },
+    "decisions": {
+      "title": "Aumente la productividad",
+      "description": "Automatice procesos y elimine tareas repetitivas, para que su equipo se centre en lo que realmente importa al negocio."
+    },
+    "costs": {
+      "title": "Lidere a través de la diferenciación",
+      "description": "Destaque en el mercado invirtiendo en soluciones de IA personalizadas que harán que su negocio sea verdaderamente diferente en el sector."
+    },
+    "scheduleMeeting": "Concierte una reunión"
+  },
+  "Services": {
+    "badge": "NUESTROS SERVICIOS",
+    "title": "Servicios",
+    "subtitle": "Desarrollamos soluciones de IA a medida para optimizar sus operaciones e impulsar resultados tangibles para su empresa.",
+    "ctaText": "Hable con nosotros y descubra dónde puede tener más impacto la IA en su negocio.",
+    "ctaContactUs": "Contáctenos",
+    "items": [
+      {
+        "title": "Modelos predictivos",
+        "description": "Modelos que anticipan tendencias y comportamientos a partir de patrones históricos y permiten decisiones proactivas: identificación de clientes en riesgo de abandono, previsión de ventas y mantenimiento preventivo."
+      },
+      {
+        "title": "Inteligencia competitiva y monitorización de medios",
+        "description": "Recopilación y análisis automáticos de información sobre competidores, tendencias de mercado y opinión pública mediante la monitorización continua de fuentes digitales, para tomar decisiones mejor informadas."
+      },
+      {
+        "title": "Automatización de flujos de trabajo",
+        "description": "Sistemas automatizados que orquestan procesos complejos y conectan distintos departamentos y aplicaciones para eliminar cuellos de botella y garantizar flujos de trabajo eficientes y sin fallos."
+      },
+      {
+        "title": "Optimización operativa",
+        "description": "Optimizamos rutas de entrega, planificación de equipos, calendarios de recursos y distribución de cargas de trabajo. Soluciones inteligentes que encuentran la mejor forma de aumentar la eficiencia operativa."
+      },
+      {
+        "title": "Clasificación inteligente y organización de la información",
+        "description": "Organización automática de documentos, correos electrónicos, CV o solicitudes, dirigiéndolos o agrupándolos según el contexto, el tema o la prioridad."
+      },
+      {
+        "title": "Normalización y estructuración",
+        "description": "Estandarización de datos y extracción automática de información relevante a partir de documentos en múltiples formatos y fuentes, para crear bases de datos coherentes y listas para el análisis."
+      }
+    ]
+  },
+  "SuccessCases": {
+    "badge": "RESULTADOS REALES",
+    "title": "Casos de éxito",
+    "subtitle": "Transformaciones reales de negocios gracias a colaboraciones de éxito con nuestro equipo.",
+    "readFullArticle": "Leer el artículo completo",
+    "stats": {
+      "increase": "Aumento",
+      "decrease": "Reducción",
+      "improvement": "Mejora",
+      "profitability": "Rentabilidad",
+      "logisticCosts": "Costes logísticos",
+      "occupancyRate": "Tasa de ocupación",
+      "deliveryTime": "Tiempo de entrega",
+      "fuelSavings": "Ahorro",
+      "customerSatisfaction": "Satisfacción del cliente",
+      "fuelLabel": "Combustible",
+      "perDriverProfitability": "Rentabilidad por conductor",
+      "workHoursOptimization": "Horas de trabajo",
+      "operationalCosts": "Costes operativos"
+    },
+    "cases": [
+      {
+        "title": "Empresa de alquiler de autocaravanas",
+        "subtitle": "Optimización de tarifas one-way",
+        "description": "Un ejemplo de éxito de una empresa de alquiler de autocaravanas, en la que conseguimos optimizar el proceso de gestión de la flota y, en consecuencia, mejorar sus resultados operativos.",
+        "stats": [
+          { "value": "Mayor", "symbol": "+", "label": "Rentabilidad" },
+          { "value": "Reducción", "symbol": "-", "label": "Costes logísticos" },
+          { "value": "Mejora", "symbol": "+", "label": "Tasa de ocupación" }
+        ],
+        "tags": ["Análisis de datos", "Machine Learning", "Python"]
+      },
+      {
+        "title": "Transportista de última milla",
+        "subtitle": "Planificación de rutas",
+        "description": "Otro caso de éxito con una empresa de transporte especializada en entregas de última milla, a la que ayudamos a resolver un reto operativo muy específico.",
+        "stats": [
+          { "value": "Reducción", "symbol": "-", "label": "Tiempo de entrega" },
+          { "value": "Ahorro", "symbol": "-", "label": "Combustible" },
+          { "value": "Aumento", "symbol": "+", "label": "Satisfacción del cliente" }
+        ],
+        "tags": ["Optimización", "Georreferenciación", "Python"]
+      },
+      {
+        "title": "Empresa de VTC",
+        "subtitle": "Panel de rentabilidad",
+        "description": "La historia de cómo ayudamos a una empresa de VTC a resolver un reto crítico relacionado con la visibilidad de la rentabilidad.",
+        "stats": [
+          { "value": "Aumento", "symbol": "+", "label": "Rentabilidad por conductor" },
+          { "value": "Optimización", "symbol": "+", "label": "Horas de trabajo" },
+          { "value": "Reducción", "symbol": "-", "label": "Costes operativos" }
+        ],
+        "tags": ["Control de gestión", "Contabilidad analítica", "PowerBI"]
+      }
+    ]
+  },
+  "OurProcess": {
+    "badge": "NUESTRA METODOLOGÍA",
+    "title": "Cómo trabajamos con usted",
+    "subtitle": "Cada proyecto empieza por entender su negocio. Seguimos un proceso estructurado que garantiza resultados rápidos, medibles y alineados con sus objetivos.",
+    "ctaText": "Transformemos este proceso en resultados concretos para su empresa.",
+    "ctaContactUs": "Contáctenos",
+    "phase": "Fase",
+    "of": "de",
+    "stages": [
+      {
+        "title": "Diagnóstico estratégico",
+        "subtitle": "Recogida de información, análisis y recomendaciones",
+        "description": "Empezamos por comprender el negocio en profundidad: procesos, sistemas y datos disponibles. Identificamos oportunidades, priorizamos casos de uso y entregamos una hoja de ruta clara con una estimación del impacto.",
+        "features": [
+          "Entrevistas con la dirección y los responsables de equipos",
+          "Análisis de procesos, sistemas y documentación",
+          "Identificación de problemas y necesidades",
+          "Priorización de casos de uso y estimación del ROI"
+        ]
+      },
+      {
+        "title": "Desarrollo a medida",
+        "subtitle": "Análisis, modelado e integración",
+        "description": "Construimos las soluciones (modelos predictivos, algoritmos de IA y automatizaciones) en ciclos iterativos cortos. El cliente valida a lo largo del proceso, lo que garantiza que el resultado final se ajusta a la realidad del negocio.",
+        "features": [
+          "Prototipado rápido y validación continua",
+          "Modelos y algoritmos adaptados al negocio",
+          "Automatización inteligente de procesos",
+          "Integración con los sistemas existentes"
+        ]
+      },
+      {
+        "title": "Soporte y evolución",
+        "subtitle": "Implementación, formación y evolución",
+        "description": "Tras la entrega, no desaparecemos. Supervisamos, ajustamos y hacemos evolucionar las soluciones, y llegamos antes de que aparezca el problema. El éxito del cliente es nuestra métrica principal.",
+        "features": [
+          "Despliegue e integración en producción",
+          "Formación del equipo interno",
+          "Supervisión continua del rendimiento",
+          "Evolución de las soluciones con el negocio"
+        ]
+      }
+    ]
+  },
+  "MissionValues": {
+    "badge": "NUESTRA IDENTIDAD",
+    "title": "Los pilares que nos definen",
+    "subtitle": "Construimos nuestra identidad sobre tres pilares fundamentales que orientan todas nuestras acciones y decisiones.",
+    "pillars": [
+      {
+        "title": "100 % portuguesa",
+        "description": "Una empresa portuguesa, con ADN portugués, centrada en el mercado nacional y en las necesidades específicas de las empresas portuguesas.",
+        "features": ["Conocimiento profundo del mercado local", "Soporte técnico en portugués", "Cercanía con el cliente"]
+      },
+      {
+        "title": "Agilidad",
+        "description": "Nos adaptamos rápidamente a los cambios del mercado y a las necesidades específicas de cada cliente.",
+        "features": ["Metodologías ágiles", "Respuestas rápidas", "Soluciones personalizadas"]
+      },
+      {
+        "title": "Compromiso con los resultados",
+        "description": "El éxito de nuestros clientes es nuestro éxito. Nos centramos en aportar valor real y medible.",
+        "features": ["Objetivos medibles", "Resultados demostrados", "Colaboración a largo plazo"]
+      }
+    ]
+  },
+  "Recruitment": {
+    "badge": "ÚNETE A NOSOTROS",
+    "title": "¿Quieres trabajar con nosotros?",
+    "subtitle": "Buscamos talento apasionado por los datos y el análisis que quiera formar parte de un equipo innovador.",
+    "sendCV": "Envíanos tu CV",
+    "cultureTitle": "Una cultura de excelencia",
+    "cultureDescription": "Valoramos la creatividad, la colaboración y el aprendizaje continuo en todos nuestros equipos.",
+    "benefits": [
+      {
+        "title": "Entorno innovador",
+        "description": "Trabaja con las tecnologías más recientes en ciencia de datos y machine learning."
+      },
+      {
+        "title": "Desarrollo continuo",
+        "description": "Ofrecemos formación y oportunidades de aprendizaje constantes para tu evolución."
+      },
+      {
+        "title": "Proyectos estimulantes",
+        "description": "Participa en proyectos estimulantes con impacto real en diversos sectores."
+      },
+      {
+        "title": "Equipo excepcional",
+        "description": "Únete a un grupo diverso de profesionales con talento y pasión."
+      }
+    ]
+  },
+  "Technologies": {
+    "badge": "NUESTRAS HERRAMIENTAS",
+    "title": "Las tecnologías que nos permiten ofrecer resultados excepcionales",
+    "subtitle": "Tecnologías de vanguardia para resultados excepcionales.",
+    "features": {
+      "secure": {
+        "title": "Soluciones seguras",
+        "description": "Garantizamos el máximo nivel de seguridad para sus datos y aplicaciones."
+      },
+      "performance": {
+        "title": "Alto rendimiento",
+        "description": "Tecnologías optimizadas para garantizar velocidad y eficiencia en los análisis."
+      },
+      "scalability": {
+        "title": "Escalabilidad",
+        "description": "Soluciones que crecen con su negocio y se adaptan a sus necesidades."
+      }
+    }
+  },
+  "CallToAction": {
+    "title": "Su próximo paso empieza aquí",
+    "subtitle": "Descubra, sin compromiso, cómo la inteligencia artificial puede resolver los retos concretos de su negocio.",
+    "buttonText": "Reserve un análisis gratuito"
+  },
+  "Footer": {
+    "description": "Transformamos datos en decisiones estratégicas para que nuestros clientes operen con la máxima eficiencia.",
+    "company": "Empresa",
+    "services": "Servicios",
+    "servicesList": [
+      "Modelos predictivos",
+      "Inteligencia competitiva",
+      "Automatización de flujos de trabajo",
+      "Optimización operativa",
+      "Clasificación inteligente",
+      "Normalización de datos"
+    ],
+    "contact": "Contacto",
+    "allRightsReserved": "Todos los derechos reservados.",
+    "fundedBy": "Cofinanciado por:",
+    "links": {
+      "aboutUs": "Sobre nosotros",
+      "services": "Servicios",
+      "successCases": "Casos de éxito",
+      "blog": "Blog",
+      "careers": "Empleo",
+      "privacyPolicy": "Política de privacidad",
+      "termsOfUse": "Términos de uso",
+      "complaintsBook": "Libro de reclamaciones",
+      "projectSheet": "Ficha de proyecto PRR"
+    }
+  },
+  "Blog": {
+    "title": "Blog | Datawise",
+    "description": "Artículos, guías y noticias sobre ciencia de datos, machine learning y casos de éxito de Datawise.",
+    "ogDescription": "Ideas y conocimientos sobre ciencia de datos e inteligencia artificial",
+    "heading": "Blog de Datawise",
+    "intro": "Ideas, guías y casos de éxito sobre ciencia de datos, machine learning e inteligencia artificial.",
+    "breadcrumbHome": "Inicio",
+    "featured": "DESTACADO",
+    "readFullArticle": "Leer el artículo completo",
+    "readMore": "Leer más",
+    "noResults": "No se han encontrado resultados",
+    "noResultsDescription": "No hemos encontrado ningún artículo que coincida con sus criterios de búsqueda.",
+    "clearFilters": "Borrar filtros",
+    "backToBlog": "Volver al blog",
+    "readingTime": "de lectura",
+    "share": "Compartir:",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "contactUs": "Contáctenos",
+    "ctaTitle": "¿Quiere implantar soluciones de IA en su empresa?",
+    "ctaDescription": "Reserve ahora un diagnóstico gratuito con uno de nuestros especialistas.",
+    "articleNotFound": "Artículo no encontrado"
+  },
+  "Privacy": {
+    "title": "Política de privacidad | Datawise",
+    "description": "Conozca nuestra política de privacidad y protección de datos personales.",
+    "headerTitle": "Política de privacidad y protección de datos",
+    "headerSubtitle": "Transparencia y seguridad en el tratamiento de sus datos",
+    "lastUpdated": "Última actualización"
+  },
+  "TermsOfUse": {
+    "title": "Términos de uso | Datawise",
+    "description": "Conozca nuestros términos de uso del sitio web y de los servicios de Datawise.",
+    "headerTitle": "Términos de uso",
+    "headerSubtitle": "Condiciones generales de uso del sitio web y de los servicios de Datawise",
+    "lastUpdated": "Última actualización"
+  },
+  "ProductEmails": {
+    "meta": {
+      "title": "Gestión inteligente del correo con IA | Datawise",
+      "description": "Automatice y organice su bandeja de entrada con inteligencia artificial. Clasificación automática, respuestas inteligentes e información en tiempo real."
+    },
+    "hero": {
+      "badge": "Producto IA: correo",
+      "title": "La bandeja de entrada de su empresa, <span class=\"text-primary\">gestionada por IA</span>",
+      "subtitle": "Automatice la selección, la clasificación y la respuesta del correo con inteligencia artificial. Reduzca el tiempo dedicado al correo y céntrese en lo que realmente importa.",
+      "ctaPrimary": "Quiero una demostración",
+      "ctaSecondary": "Ver cómo funciona",
+      "inbox": {
+        "title": "Mi bandeja de entrada",
+        "aiLabel": "IA activa",
+        "email1": {
+          "sender": "João Silva — Cliente VIP",
+          "tag": "Urgente",
+          "subject": "Propuesta de renovación de contrato: respuesta necesaria"
+        },
+        "email2": {
+          "sender": "newsletter@fornecedor.pt",
+          "tag": "Newsletter",
+          "subject": "Novedades de marzo: promociones y nuevos productos"
+        },
+        "email3": {
+          "sender": "rh@empresa.pt",
+          "tag": "Interno",
+          "subject": "Recordatorio: evaluación trimestral del desempeño"
+        },
+        "aiSummary": "La IA ha resumido 3 correos prioritarios para usted"
+      }
+    },
+    "demo": {
+      "title": "Vea cómo funciona",
+      "subtitle": "Una demostración práctica de cómo la IA organiza y responde sus correos automáticamente.",
+      "placeholder": "Demostración próximamente",
+      "cta": "Quiero acceso anticipado"
+    },
+    "features": {
+      "title": "Todo lo que necesita para <span class=\"text-primary\">dominar su bandeja de entrada</span>",
+      "subtitle": "Funcionalidades pensadas para equipos que reciben cientos de correos al día.",
+      "cta": "Probar ahora",
+      "items": [
+        {
+          "title": "Clasificación inteligente",
+          "description": "La IA lee, interpreta y categoriza automáticamente cada correo recibido (urgente, informativo, newsletter o spam), sin ninguna configuración manual."
+        },
+        {
+          "title": "Respuestas automáticas",
+          "description": "Genere borradores de respuesta personalizados según el contexto del correo, listos para enviar con un clic."
+        },
+        {
+          "title": "Analítica del correo",
+          "description": "Paneles con métricas de volumen, tiempo de respuesta y temas más frecuentes para optimizar la comunicación de su equipo."
+        }
+      ]
+    },
+    "process": {
+      "title": "Cómo <span class=\"text-primary\">empezar en 3 pasos</span>",
+      "subtitle": "Integración sencilla y rápida, sin necesidad de conocimientos técnicos.",
+      "cta": "Empezar ahora",
+      "steps": [
+        {
+          "title": "Conexión",
+          "subtitle": "Conecte su bandeja de entrada",
+          "description": "Integración con Gmail, Outlook o cualquier servidor IMAP en menos de 5 minutos."
+        },
+        {
+          "title": "Configuración",
+          "subtitle": "Defina sus reglas",
+          "description": "Personalice categorías, prioridades y reglas de respuesta automática según su negocio."
+        },
+        {
+          "title": "Resultados",
+          "subtitle": "La IA se encarga del resto",
+          "description": "A partir de ahí, la IA clasifica, resume y sugiere respuestas automáticamente, las 24 horas del día."
+        }
+      ]
+    },
+    "socialProof": {
+      "title": "Resultados que hablan por sí solos",
+      "subtitle": "Empresas que utilizan nuestra solución de gestión del correo con IA.",
+      "cta": "Quiero estos resultados",
+      "stats": [
+        { "value": "70%", "label": "Reducción del tiempo dedicado al correo" },
+        { "value": "3×", "label": "Más rapidez al responder a los clientes" },
+        { "value": "95%", "label": "Precisión en la clasificación automática" }
+      ]
+    },
+    "contactForm": {
+      "title": "Solicite una demostración",
+      "subtitle": "Déjenos sus datos y nos pondremos en contacto para mostrarle cómo funciona la solución en su contexto.",
+      "submit": "Enviar solicitud",
+      "privacy": "Sus datos se tratan con confidencialidad y nunca se comparten con terceros.",
+      "fields": {
+        "name": "Nombre",
+        "email": "Correo profesional",
+        "company": "Empresa",
+        "phone": "Teléfono (opcional)",
+        "message": "Mensaje"
+      },
+      "placeholders": {
+        "name": "Su nombre",
+        "email": "nombre@empresa.es",
+        "company": "Nombre de la empresa",
+        "phone": "+34 600 000 000",
+        "message": "Describa brevemente su caso de uso..."
+      },
+      "success": {
+        "title": "¡Solicitud recibida!",
+        "message": "Nuestro equipo se pondrá en contacto con usted en breve para concertar la demostración."
+      }
+    }
+  },
+  "Error404": {
+    "title": "404 - Página no encontrada | DATAWISE",
+    "description": "No se ha encontrado la página que busca. Vuelva a la página de inicio de Datawise.",
+    "ogTitle": "404 - Página no encontrada | DATAWISE",
+    "ogDescription": "No se ha encontrado la página que busca. Vuelva a la página de inicio de Datawise.",
+    "pageTitle": "¡Vaya! Página no encontrada",
+    "pageDescription": "La página que busca no existe o se ha movido. No se preocupe, estamos aquí para ayudarle a encontrar lo que necesita.",
+    "backButton": "← Volver atrás",
+    "homeButton": "Ir a la página de inicio"
+  },
+  "ContactForm": {
+    "title": "Déjenos sus datos de contacto",
+    "subtitle": "¿Tiene dudas o quiere saber más antes de reservar? Déjenos sus datos y nos pondremos en contacto.",
+    "name": "Nombre",
+    "company": "Empresa",
+    "email": "Correo electrónico",
+    "phone": "Teléfono de contacto",
+    "message": "¿Cómo podemos ayudarle?",
+    "messagePlaceholder": "Describa brevemente lo que busca...",
+    "submit": "Enviar",
+    "submitContact": "Quiero que me contacten",
+    "submitSchedule": "Concertar una reunión",
+    "submitting": "Enviando...",
+    "successTitle": "¡Mensaje enviado!",
+    "successMessage": "Gracias por su contacto. Nos pondremos en contacto con usted en breve.",
+    "errorMessage": "Se ha producido un error al enviar. Inténtelo de nuevo.",
+    "requiredField": "Este campo es obligatorio",
+    "invalidEmail": "Correo electrónico no válido",
+    "invalidPhone": "Número de teléfono no válido"
+  },
+  "Home": {
+    "metadata": {
+      "title": "DATAWISE · Inteligencia artificial para su empresa",
+      "description": "Organizamos la información de su empresa y la ponemos a trabajar: diagnóstico, módulos listos para usar, desarrollo a medida y acompañamiento."
+    },
+    "skip": "Saltar la animación",
+    "nav": {
+      "home": "DATAWISE, inicio",
+      "label": "Secciones",
+      "solutions": "Qué resolvemos",
+      "approach": "Cómo trabajamos",
+      "sectors": "Sectores",
+      "faq": "Preguntas",
+      "cta": "Diagnóstico gratuito"
+    },
+    "hero": {
+      "label": "De la información dispersa a la información que trabaja",
+      "title": "La información de su empresa <accent>vale más de lo que cree.</accent>",
+      "text": "Años de clientes, pedidos y experiencia: un activo que sus competidores no tienen.",
+      "cta": "Reserve un diagnóstico gratuito",
+      "secondary": "Cómo trabajamos",
+      "outcomeTitle": "Organizada, empieza a <accent>trabajar para usted.</accent>",
+      "outcomeText": "Menos tareas repetidas y decisiones basadas en datos.",
+      "labels": [
+        { "from": "Correos", "to": "Pedidos registrados" },
+        { "from": "Facturas", "to": "Contabilizadas sin reescribir" },
+        { "from": "Hojas de cálculo", "to": "Un solo panel" },
+        { "from": "Proveedores", "to": "Ofertas comparadas" },
+        { "from": "Pedidos", "to": "ROI" },
+        { "from": "Clientes", "to": "" }
+      ]
+    },
+    "about": {
+      "eyebrow": "DATAWISE",
+      "statement": "La <key>inteligencia artificial</key> va a <key>revolucionar los negocios.</key> Somos el socio que reinventa el suyo para la <key>era de la IA.</key>",
+      "clients": "Empresas y organizaciones que confían en nosotros"
+    },
+    "problems": {
+      "eyebrow": "Qué resolvemos",
+      "title": "¿Reconoce alguna <accent>de estas situaciones?</accent>",
+      "lead": "Díganos qué es lo que más pesa en su empresa. Empezamos por ahí.",
+      "items": [
+        { "title": "El equipo pasa horas copiando datos de un lado a otro.", "text": "Conectamos departamentos y aplicaciones para que el trabajo avance sin pasos manuales.", "service": "Automatización de procesos" },
+        { "title": "Nadie encuentra el documento correcto a la primera.", "text": "Documentos, correos, CV y solicitudes organizados y dirigidos automáticamente.", "service": "Clasificación inteligente" },
+        { "title": "Cada hoja de cálculo cuenta una historia diferente.", "text": "Información extraída y estandarizada en una base coherente, lista para analizar.", "service": "Normalización de datos" },
+        { "title": "Decidimos por intuición y, a veces, tarde.", "text": "Previsiones a partir de sus datos, para actuar a tiempo.", "service": "Modelos predictivos" },
+        { "title": "Los turnos y la planificación aún se hacen a mano.", "text": "Equipos, tareas y recursos distribuidos de forma más eficiente.", "service": "Optimización operativa" },
+        { "title": "Sabemos lo que hizo la competencia cuando ya es tarde.", "text": "Competidores, tendencias y opinión pública bajo seguimiento continuo.", "service": "Inteligencia competitiva" }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Cómo trabajamos",
+      "title": "Empezamos por escuchar. <accent>Nos quedamos para evolucionar.</accent>",
+      "lead": "Cada proyecto empieza por entender su negocio. Los primeros resultados llegan en 3 a 6 semanas, con una primera versión validada por su equipo.",
+      "steps": [
+        {
+          "name": "01 · Diagnóstico",
+          "eyebrow": "",
+          "title": "Diagnóstico",
+          "text": "Comprendemos el negocio en profundidad: procesos, sistemas y datos disponibles. Identificamos oportunidades y priorizamos lo que más valor aporta.",
+          "ticks": ["Conversaciones con la dirección y los equipos", "Análisis de procesos, sistemas y documentos", "Hoja de ruta de prioridades, con el impacto estimado"],
+          "chips": []
+        },
+        {
+          "name": "02 · DATAWISE OS",
+          "eyebrow": "DATAWISE OS",
+          "title": "Módulos listos para usar",
+          "text": "Módulos ya construidos, que activa según los necesita, para ver resultados antes.",
+          "ticks": [],
+          "chips": ["Clientes y Propuestas", "Licitaciones Públicas", "Gestión de Operaciones", "Gestión Documental", "Inventario y Stock", "Selección de Personal", "Control Financiero", "Asistentes on Demand"]
+        },
+        {
+          "name": "03 · A medida",
+          "eyebrow": "",
+          "title": "Desarrollo a medida",
+          "text": "Las reglas, los precios y la forma de trabajar que le distinguen no se compran en la estantería. Esa parte la diseñamos con usted y la conectamos a los sistemas que ya utiliza.",
+          "ticks": ["Análisis y modelado de lo que es específico", "Integración con sus sistemas", "Protección de lo que le diferencia"],
+          "chips": []
+        },
+        {
+          "name": "04 · Acompañamiento",
+          "eyebrow": "",
+          "title": "Acompañamiento",
+          "text": "La solución entra en el día a día del equipo y sigue mejorando después de la entrega.",
+          "ticks": ["Implementación", "Formación del equipo", "Soporte y evolución continua"],
+          "chips": []
+        }
+      ],
+      "board": {
+        "findings": ["Horas repetidas", "Datos duplicados", "Información perdida"],
+        "modules": ["Clientes y Propuestas", "Gestión Documental", "Gestión de Operaciones", "Control Financiero"],
+        "custom": "Su módulo"
+      }
+    },
+    "sectors": {
+      "eyebrow": "Sectores",
+      "title": "Su sector, <accent>sus datos.</accent>",
+      "lead": "Algunos ejemplos de lo que la inteligencia artificial puede hacer en cada área.",
+      "label": "Sectores de actividad",
+      "items": [
+        { "name": "Turismo", "text": "Itinerarios por chat para visitantes e indicadores en un solo panel." },
+        { "name": "Finanzas y Contabilidad", "text": "Documentos leídos, validados y listos para contabilizar." },
+        { "name": "Transportes", "text": "Rutas planificadas y costes de la flota en un solo panel." },
+        { "name": "Administración Pública", "text": "Clasificación de solicitudes y quejas, validada por su equipo." },
+        { "name": "Construcción e Ingeniería", "text": "Presupuestar a partir del histórico y comparar ofertas de proveedores." },
+        { "name": "Industria", "text": "Planificar la producción con los datos del ERP y prever stock y compras." },
+        { "name": "Comercio y Distribución", "text": "Pedidos por correo y WhatsApp en el ERP y reposición de stock sugerida." },
+        { "name": "Salud", "text": "Citas reservadas y confirmadas automáticamente." },
+        { "name": "Jurídico", "text": "Buscar en documentos y jurisprudencia, con la fuente citada." }
+      ],
+      "more": "¿Su sector no está aquí?",
+      "moreLink": "Hable con nosotros.",
+      "previous": "Sectores anteriores",
+      "next": "Sectores siguientes"
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Antes de <accent>hablar.</accent>",
+      "lead": "¿Otra duda?",
+      "leadLink": "Se la aclaramos en el diagnóstico gratuito.",
+      "items": [
+        { "question": "¿Por dónde empiezo?", "answer": "Por un diagnóstico gratuito. Escuchamos a la dirección y a los equipos y entregamos una hoja de ruta de prioridades." },
+        { "question": "¿Necesito tener los datos organizados?", "answer": "No. Organizar y estructurar la información forma parte del trabajo." },
+        { "question": "¿Tengo que cambiar los programas que ya uso?", "answer": "La idea es integrar con lo que ya tiene. Si algún sistema no lo permite, se lo diremos en el diagnóstico." },
+        { "question": "¿Cuándo veré resultados?", "answer": "Una primera versión suele mostrar resultados en 3 a 6 semanas." }
+      ]
+    },
+    "closing": {
+      "eyebrow": "Diagnóstico gratuito",
+      "title": "Su próximo paso <accent>empieza aquí.</accent>",
+      "lead": "Descubra, sin compromiso, dónde puede tener más impacto la inteligencia artificial en su negocio.",
+      "cta": "Reserve un diagnóstico gratuito"
+    },
+    "footer": {
+      "tagline": "Socios en inteligencia artificial para su empresa.",
+      "navigate": "Navegar",
+      "about": "DATAWISE",
+      "services": "Servicios",
+      "contact": "Contacto",
+      "mobileNote": "Llamada a la red móvil nacional de Portugal",
+      "legal": "Información legal",
+      "funding": "Cofinanciación",
+      "prrAlt": "Plan de Recuperación y Resiliencia, República Portuguesa y Unión Europea (NextGenerationEU)"
+    }
+  }
+}

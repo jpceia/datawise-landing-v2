@@ -8,7 +8,8 @@ export function formatDate(dateString: string, locale: string = 'pt'): string {
   const date = new Date(dateString);
   const localeMap: { [key: string]: string } = {
     'pt': 'pt-PT',
-    'en': 'en-US'
+    'en': 'en-US',
+    'es': 'es-ES'
   };
   
   return date.toLocaleDateString(localeMap[locale] || localeMap['pt'], {

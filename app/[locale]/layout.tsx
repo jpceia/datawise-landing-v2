@@ -26,7 +26,8 @@ const inter = Inter({
 /** Maps each app locale to its `<html lang>` (BCP-47) value. */
 const HTML_LANG_BY_LOCALE: Record<string, string> = {
   pt: 'pt-PT',
-  en: 'en'
+  en: 'en',
+  es: 'es'
 };
 
 export function generateStaticParams() {

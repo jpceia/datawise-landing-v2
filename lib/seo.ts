@@ -11,7 +11,8 @@ export const SITE_URL = 'https://www.datawise.pt';
 /** Maps each app locale to its BCP-47 hreflang value. */
 const HREFLANG_BY_LOCALE: Record<string, string> = {
   pt: 'pt-PT',
-  en: 'en'
+  en: 'en',
+  es: 'es'
 };
 
 /**

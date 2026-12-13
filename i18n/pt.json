@@ -487,6 +487,262 @@
     "requiredField": "Este campo é obrigatório",
     "invalidEmail": "Email inválido",
     "invalidPhone": "Número de telefone inválido"
+  },
+  "Home": {
+    "metadata": {
+      "title": "DATAWISE · Inteligência artificial para a sua empresa",
+      "description": "Organizamos a informação da sua empresa e pomo-la a trabalhar: diagnóstico, módulos prontos a usar, desenvolvimento à medida e acompanhamento."
+    },
+    "skip": "Saltar a animação",
+    "nav": {
+      "home": "DATAWISE, início",
+      "label": "Secções",
+      "solutions": "O que resolvemos",
+      "approach": "Como trabalhamos",
+      "sectors": "Setores",
+      "faq": "Perguntas",
+      "cta": "Diagnóstico gratuito"
+    },
+    "hero": {
+      "label": "Da informação dispersa à informação a trabalhar",
+      "title": "A informação da sua empresa <accent>vale mais do que pensa.</accent>",
+      "text": "Anos de clientes, encomendas e experiência: um ativo que os seus concorrentes não têm.",
+      "cta": "Agende um diagnóstico gratuito",
+      "secondary": "Como trabalhamos",
+      "outcomeTitle": "Organizada, passa a <accent>trabalhar para si.</accent>",
+      "outcomeText": "Menos tarefas repetidas e decisões com base em dados.",
+      "labels": [
+        {
+          "from": "E-mails",
+          "to": "Encomendas registadas"
+        },
+        {
+          "from": "Faturas",
+          "to": "Lançadas sem redigitar"
+        },
+        {
+          "from": "Folhas de cálculo",
+          "to": "Um só painel"
+        },
+        {
+          "from": "Fornecedores",
+          "to": "Propostas comparadas"
+        },
+        {
+          "from": "Encomendas",
+          "to": "ROI"
+        },
+        {
+          "from": "Clientes",
+          "to": ""
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "A DATAWISE",
+      "statement": "A <key>inteligência artificial</key> vai <key>revolucionar os negócios</key>. Somos o parceiro que reinventa o seu para a <key>era da IA.</key>",
+      "clients": "Empresas e organizações que confiam em nós"
+    },
+    "problems": {
+      "eyebrow": "O que resolvemos",
+      "title": "Reconhece alguma <accent>destas situações?</accent>",
+      "lead": "Diga-nos o que mais pesa na sua empresa. Começamos por aí.",
+      "items": [
+        {
+          "title": "A equipa passa horas a copiar dados de um lado para o outro.",
+          "text": "Ligamos departamentos e aplicações para o trabalho seguir sem passos manuais.",
+          "service": "Automação de processos"
+        },
+        {
+          "title": "Ninguém encontra o documento certo à primeira.",
+          "text": "Documentos, e-mails, CVs e pedidos organizados e encaminhados automaticamente.",
+          "service": "Classificação inteligente"
+        },
+        {
+          "title": "Cada folha de cálculo conta uma história diferente.",
+          "text": "Informação extraída e padronizada numa base consistente, pronta a analisar.",
+          "service": "Normalização de dados"
+        },
+        {
+          "title": "Decidimos por intuição e, às vezes, tarde.",
+          "text": "Previsões a partir dos seus dados, para agir a tempo.",
+          "service": "Modelos preditivos"
+        },
+        {
+          "title": "Escalas e planeamento ainda são feitos à mão.",
+          "text": "Equipas, tarefas e recursos distribuídos de forma mais eficiente.",
+          "service": "Otimização operacional"
+        },
+        {
+          "title": "Sabemos o que a concorrência fez quando já é tarde.",
+          "text": "Concorrentes, tendências e opinião pública acompanhados em contínuo.",
+          "service": "Inteligência competitiva"
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Como trabalhamos",
+      "title": "Começamos por ouvir. <accent>Ficamos para evoluir.</accent>",
+      "lead": "Cada projeto começa por perceber o seu negócio. Os primeiros resultados chegam em 3 a 6 semanas, com uma primeira versão validada pela sua equipa.",
+      "steps": [
+        {
+          "name": "01 · Diagnóstico",
+          "eyebrow": "",
+          "title": "Diagnóstico",
+          "text": "Compreendemos o negócio em profundidade: processos, sistemas e dados disponíveis. Identificamos oportunidades e priorizamos o que vale mais.",
+          "ticks": [
+            "Conversas com a direção e as equipas",
+            "Análise de processos, sistemas e documentos",
+            "Roteiro de prioridades, com o impacto estimado"
+          ],
+          "chips": []
+        },
+        {
+          "name": "02 · DATAWISE OS",
+          "eyebrow": "DATAWISE OS",
+          "title": "Módulos prontos a usar",
+          "text": "Módulos já construídos, que liga conforme precisa, para ver resultados mais cedo.",
+          "ticks": [],
+          "chips": [
+            "Clientes e Propostas",
+            "Concursos Públicos",
+            "Gestão de Operações",
+            "Gestão Documental",
+            "Inventário e Stocks",
+            "Recrutamento",
+            "Controlo Financeiro",
+            "Assistentes on Demand"
+          ]
+        },
+        {
+          "name": "03 · À medida",
+          "eyebrow": "",
+          "title": "Desenvolvimento à medida",
+          "text": "As regras, os preços e a forma de trabalhar que o distinguem não se compram na prateleira. Essa parte desenhamos consigo e ligamos aos sistemas que já usa.",
+          "ticks": [
+            "Análise e modelação do que é específico",
+            "Integração com os seus sistemas",
+            "Proteção do que o diferencia"
+          ],
+          "chips": []
+        },
+        {
+          "name": "04 · Acompanhamento",
+          "eyebrow": "",
+          "title": "Acompanhamento",
+          "text": "A solução entra no dia a dia da equipa e continua a melhorar depois de entregue.",
+          "ticks": [
+            "Implementação",
+            "Formação da equipa",
+            "Suporte e evolução contínua"
+          ],
+          "chips": []
+        }
+      ],
+      "board": {
+        "findings": [
+          "Horas repetidas",
+          "Dados duplicados",
+          "Informação perdida"
+        ],
+        "modules": [
+          "Clientes e Propostas",
+          "Gestão Documental",
+          "Gestão de Operações",
+          "Controlo Financeiro"
+        ],
+        "custom": "O seu módulo"
+      }
+    },
+    "sectors": {
+      "eyebrow": "Setores",
+      "title": "O seu setor, <accent>os seus dados.</accent>",
+      "lead": "Alguns exemplos do que a inteligência artificial pode fazer em cada área.",
+      "label": "Setores de atividade",
+      "items": [
+        {
+          "name": "Turismo",
+          "text": "Roteiros por conversa para visitantes e indicadores num só painel."
+        },
+        {
+          "name": "Financeiro e Contabilidade",
+          "text": "Documentos lidos, validados e prontos a lançar."
+        },
+        {
+          "name": "Transportes",
+          "text": "Rotas planeadas e custos da frota num só painel."
+        },
+        {
+          "name": "Administração Pública",
+          "text": "Triagem de pedidos e queixas, validada pela sua equipa."
+        },
+        {
+          "name": "Construção e Engenharia",
+          "text": "Orçamentar a partir do histórico e comparar propostas de fornecedores."
+        },
+        {
+          "name": "Indústria",
+          "text": "Planear a produção com os dados do ERP e prever stocks e compras."
+        },
+        {
+          "name": "Retalho e Distribuição",
+          "text": "Encomendas por e-mail e WhatsApp no ERP e reposição de stock sugerida."
+        },
+        {
+          "name": "Saúde",
+          "text": "Consultas marcadas e confirmadas automaticamente."
+        },
+        {
+          "name": "Jurídico",
+          "text": "Pesquisar em documentos e jurisprudência, com a fonte citada."
+        }
+      ],
+      "more": "O seu setor não está aqui?",
+      "moreLink": "Fale connosco.",
+      "previous": "Setores anteriores",
+      "next": "Setores seguintes"
+    },
+    "faq": {
+      "eyebrow": "Perguntas frequentes",
+      "title": "Antes de <accent>falarmos.</accent>",
+      "lead": "Outra dúvida?",
+      "leadLink": "Esclarecemos no diagnóstico gratuito.",
+      "items": [
+        {
+          "question": "Por onde começo?",
+          "answer": "Por um diagnóstico gratuito. Ouvimos a direção e as equipas e entregamos um roteiro de prioridades."
+        },
+        {
+          "question": "Preciso de ter os dados organizados?",
+          "answer": "Não. Organizar e estruturar a informação faz parte do trabalho."
+        },
+        {
+          "question": "Tenho de mudar os programas que já uso?",
+          "answer": "A ideia é integrar com o que já tem. Se algum sistema não o permitir, dizemos no diagnóstico."
+        },
+        {
+          "question": "Quando vejo resultados?",
+          "answer": "Uma primeira versão costuma mostrar resultados em 3 a 6 semanas."
+        }
+      ]
+    },
+    "closing": {
+      "eyebrow": "Diagnóstico gratuito",
+      "title": "O seu próximo passo <accent>começa aqui.</accent>",
+      "lead": "Descubra, sem compromisso, onde a inteligência artificial pode ter mais impacto no seu negócio.",
+      "cta": "Agende um diagnóstico gratuito"
+    },
+    "footer": {
+      "tagline": "Parceiros em inteligência artificial para a sua empresa.",
+      "navigate": "Navegar",
+      "about": "A DATAWISE",
+      "services": "Serviços",
+      "contact": "Contacto",
+      "mobileNote": "Chamada para a rede móvel nacional",
+      "legal": "Informação legal",
+      "funding": "Cofinanciamento",
+      "prrAlt": "Plano de Recuperação e Resiliência, República Portuguesa e União Europeia (NextGenerationEU)"
+    }
   }
 }
 

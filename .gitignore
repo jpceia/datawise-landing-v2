@@ -42,3 +42,6 @@ next-env.d.ts
 /public/images/proposta/
 /app/\[locale\]/lp/
 /app/\[locale\]/proposta-topo/
+
+# landing page proposal (local reference material, not for commit)
+/proposta-landing/

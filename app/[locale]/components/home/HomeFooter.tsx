@@ -1,0 +1,82 @@
+import Image from 'next/image';
+import Link from 'next/link';
+import {useLocale, useTranslations} from 'next-intl';
+import ContactData from '@/lib/data/ContactData';
+import {showEmpreendeXXI} from '@/lib/featureFlags';
+import {cx} from './cx';
+import {localePath, SERVICE_PATHS} from './links';
+
+export default function HomeFooter() {
+  const t = useTranslations('Home.footer');
+  const nav = useTranslations('Home.nav');
+  const shared = useTranslations('Footer');
+  const services = useTranslations('Home.problems').raw('items') as {service: string}[];
+  const locale = useLocale();
+  const {email, phone} = ContactData.general;
+
+  return (
+    <footer className={cx('foot')} data-theme="dark">
+      <div className={cx('wrap')}>
+        <div className={cx('foot-top')}>
+          <div className={cx('foot-brand')}>
+            <Image src="/Datawise_Secundario.png" alt="DATAWISE" width={2664} height={341} sizes="170px" />
+            <p>{t('tagline')}</p>
+          </div>
+          <nav className={cx('foot-col')} aria-label={t('navigate')}>
+            <p className={cx('eyebrow')}>{t('navigate')}</p>
+            <a href="#about">{t('about')}</a>
+            <a href="#solutions">{nav('solutions')}</a>
+            <a href="#approach">{nav('approach')}</a>
+            <a href="#sectors">{nav('sectors')}</a>
+            <Link href={localePath(locale, '/blog')}>{shared('links.blog')}</Link>
+            <Link href={`${localePath(locale)}#careers`}>{shared('links.careers')}</Link>
+          </nav>
+          <nav className={cx('foot-col')} aria-label={t('services')}>
+            <p className={cx('eyebrow')}>{t('services')}</p>
+            {services.map(({service}, i) => (
+              <Link key={SERVICE_PATHS[i]} href={localePath(locale, SERVICE_PATHS[i])}>{service}</Link>
+            ))}
+          </nav>
+          <div className={cx('foot-col')}>
+            <p className={cx('eyebrow')}>{t('contact')}</p>
+            <a href={`mailto:${email}`}>{email}</a>
+            <a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a>
+            <span>{t('mobileNote')}</span>
+          </div>
+        </div>
+      </div>
+
+      <div className={cx('foot-bar')}>
+        <div className={cx('wrap')}>
+          <div className={cx('foot-legal')}>
+            <span>© {new Date().getFullYear()} DATAWISE. {shared('allRightsReserved')}</span>
+            <nav aria-label={t('legal')}>
+              <Link href={localePath(locale, '/privacy-policy')}>{shared('links.privacyPolicy')}</Link>
+              <Link href={localePath(locale, '/terms-of-use')}>{shared('links.termsOfUse')}</Link>
+              <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener noreferrer">{shared('links.complaintsBook')}</a>
+              <a href="/voucher-startups-12318.pdf" target="_blank" rel="noopener noreferrer">{shared('links.projectSheet')}</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <div className={cx('foot-funding')}>
+        <div className={cx('wrap')}>
+          <div className={cx('funding')} role="group" aria-label={t('funding')}>
+            <a href="https://recuperarportugal.gov.pt/" target="_blank" rel="noopener noreferrer">
+              <Image className={cx('funding-prr')} src="/BARRA_LOGOS-02.png" alt={t('prrAlt')} width={4925} height={711} sizes="390px" />
+            </a>
+            {showEmpreendeXXI && (
+              <a href="https://startupportugal.com/programs/empreende-xxi/" target="_blank" rel="noopener noreferrer">
+                <Image src="/empreende-xxi-logo.png" alt="Empreende XXI" width={216} height={40} />
+              </a>
+            )}
+            <a href="https://startupportugal.com/pt/" target="_blank" rel="noopener noreferrer">
+              <Image className={cx('funding-startup')} src="/startup-portugal-logo.svg" alt="Startup Portugal" width={109} height={32} />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
