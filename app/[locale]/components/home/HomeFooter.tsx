@@ -20,11 +20,11 @@ export default function HomeFooter({home = ''}: {home?: string}) {
   return (
     <footer className={cx('foot')} data-theme="dark">
       <div className={cx('wrap')}>
+        <div className={cx('foot-brand')}>
+          <Image src="/Datawise_Secundario.png" alt="DATAWISE" width={2664} height={341} sizes="260px" />
+          <p>{t('tagline')}</p>
+        </div>
         <div className={cx('foot-top')}>
-          <div className={cx('foot-brand')}>
-            <Image src="/Datawise_Secundario.png" alt="DATAWISE" width={2664} height={341} sizes="170px" />
-            <p>{t('tagline')}</p>
-          </div>
           <nav className={cx('foot-col')} aria-label={t('navigate')}>
             <p className={cx('eyebrow')}>{t('navigate')}</p>
             <Link href={`${home}#about`}>{t('about')}</Link>
@@ -41,9 +41,11 @@ export default function HomeFooter({home = ''}: {home?: string}) {
           </nav>
           <nav className={cx('foot-col')} aria-label={nav('sectors')}>
             <p className={cx('eyebrow')}><Link href={`${home}#sectors`}>{nav('sectors')}</Link></p>
-            {SECTORS.map(({slug}, i) => (
-              <Link key={slug} href={localePath(locale, sectorPath(slug))}>{sectors[i].name}</Link>
-            ))}
+            <div className={cx('foot-split')}>
+              {SECTORS.map(({slug}, i) => (
+                <Link key={slug} href={localePath(locale, sectorPath(slug))}>{sectors[i].name}</Link>
+              ))}
+            </div>
           </nav>
           <div className={cx('foot-col')}>
             <p className={cx('eyebrow')}>{t('contact')}</p>
