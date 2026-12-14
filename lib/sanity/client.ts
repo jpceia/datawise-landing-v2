@@ -3,6 +3,7 @@ import { createClient } from '@sanity/client'
 import type { QueryParams } from '@sanity/client'
 import type { BlogEntry, BlogPost } from '../../types/sanity'
 import { groq } from 'next-sanity';
+import { fixSources } from './sourceFixes';
 
 const sanityProjectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID;
 const sanityDataset = process.env.NEXT_PUBLIC_SANITY_DATASET;
@@ -141,7 +142,7 @@ export async function getFullPostBySlug(slug: string): Promise<BlogPost | null> 
     }
   `, { slug })
   
-  return result || null
+  return result && { ...result, body: fixSources(result.body ?? []) }
 }
 
 // Helper function to get all post slugs for static paths

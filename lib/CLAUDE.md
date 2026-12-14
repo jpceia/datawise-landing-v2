@@ -9,6 +9,9 @@ Sanity CMS client and query helpers:
 - `getFullPostBySlug()` - post with body
 - `getAllPostSlugs()` - for static paths
 
+## /sanity/sourceFixes.ts
+Corrections to broken source links in articles, applied by `getFullPostBySlug()`. Delete an entry once the article is corrected in Sanity.
+
 ## /hooks/useScrollTracking.ts
 Analytics hooks for scroll depth tracking:
 - `useScrollTracking()` - single depth
