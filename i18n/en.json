@@ -619,51 +619,50 @@
     "sectors": {
       "eyebrow": "Sectors",
       "title": "Your sector, <accent>your data.</accent>",
-      "lead": "A few examples of what artificial intelligence can do in each area.",
+      "lead": "Choose your field and see where artificial intelligence can help.",
       "label": "Business sectors",
       "items": [
         {
           "name": "Tourism",
-          "text": "Itineraries by chat for visitors, and indicators on a single dashboard."
+          "text": "From booking to welcome: less repetitive work and decisions backed by data."
         },
         {
           "name": "Finance and Accounting",
-          "text": "Documents read, validated and ready to post."
+          "text": "Less manual data entry, and accounts always ready to analyse."
         },
         {
           "name": "Transport",
-          "text": "Planned routes and fleet costs on a single dashboard."
+          "text": "Operations, fleet and documents connected, with costs in view."
         },
         {
           "name": "Public Administration",
-          "text": "Triage of requests and complaints, validated by your team."
+          "text": "Faster processes and information that is easy to find."
         },
         {
           "name": "Construction and Engineering",
-          "text": "Estimates based on past projects, and supplier quotes compared."
+          "text": "From estimate to site, with your past experience helping."
         },
         {
           "name": "Industry",
-          "text": "Production planned with ERP data, and stock and purchases forecast."
+          "text": "Production, stock and purchasing planned with the data you already have."
         },
         {
           "name": "Retail and Distribution",
-          "text": "Orders from e-mail and WhatsApp into the ERP, with suggested restocking."
+          "text": "Orders, stock and sales working together."
         },
         {
           "name": "Healthcare",
-          "text": "Appointments booked and confirmed automatically."
+          "text": "Less admin work, more time for patients."
         },
         {
           "name": "Legal",
-          "text": "Search across documents and case law, with the source cited."
+          "text": "Documents, deadlines and knowledge organised and easy to consult."
         }
       ],
       "more": "Your sector is not here?",
       "moreLink": "Talk to us.",
       "previous": "Previous sectors",
-      "next": "Next sectors",
-      "open": "View sector"
+      "next": "Next sectors"
     },
     "faq": {
       "eyebrow": "Frequently asked questions",
@@ -699,7 +698,6 @@
       "tagline": "Artificial intelligence partners for your company.",
       "navigate": "Navigate",
       "about": "About DATAWISE",
-      "services": "Services",
       "contact": "Contact",
       "mobileNote": "Call to a national mobile network",
       "legal": "Legal information",

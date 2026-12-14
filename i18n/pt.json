@@ -577,51 +577,50 @@
     "sectors": {
       "eyebrow": "Setores",
       "title": "O seu setor, <accent>os seus dados.</accent>",
-      "lead": "Alguns exemplos do que a inteligência artificial pode fazer em cada área.",
+      "lead": "Escolha a sua área e veja onde a inteligência artificial pode ajudar.",
       "label": "Setores de atividade",
       "items": [
         {
           "name": "Turismo",
-          "text": "Roteiros por conversa para visitantes e indicadores num só painel."
+          "text": "Da reserva ao acolhimento: menos trabalho repetido e decisões apoiadas em dados."
         },
         {
           "name": "Financeiro e Contabilidade",
-          "text": "Documentos lidos, validados e prontos a lançar."
+          "text": "Menos introdução manual e contas sempre prontas a analisar."
         },
         {
           "name": "Transportes",
-          "text": "Rotas planeadas e custos da frota num só painel."
+          "text": "Operação, frota e documentos ligados, com os custos à vista."
         },
         {
           "name": "Administração Pública",
-          "text": "Triagem de pedidos e queixas, validada pela sua equipa."
+          "text": "Processos mais rápidos e informação fácil de encontrar."
         },
         {
           "name": "Construção e Engenharia",
-          "text": "Orçamentar a partir do histórico e comparar propostas de fornecedores."
+          "text": "Do orçamento à obra, com a experiência acumulada a ajudar."
         },
         {
           "name": "Indústria",
-          "text": "Planear a produção com os dados do ERP e prever stocks e compras."
+          "text": "Produção, stocks e compras planeados com os dados que já tem."
         },
         {
           "name": "Retalho e Distribuição",
-          "text": "Encomendas por e-mail e WhatsApp no ERP e reposição de stock sugerida."
+          "text": "Encomendas, stocks e vendas a funcionar em conjunto."
         },
         {
           "name": "Saúde",
-          "text": "Consultas marcadas e confirmadas automaticamente."
+          "text": "Menos trabalho administrativo, mais tempo para os utentes."
         },
         {
           "name": "Jurídico",
-          "text": "Pesquisar em documentos e jurisprudência, com a fonte citada."
+          "text": "Documentos, prazos e conhecimento organizados e fáceis de consultar."
         }
       ],
       "more": "O seu setor não está aqui?",
       "moreLink": "Fale connosco.",
       "previous": "Setores anteriores",
-      "next": "Setores seguintes",
-      "open": "Ver setor"
+      "next": "Setores seguintes"
     },
     "faq": {
       "eyebrow": "Perguntas frequentes",
@@ -657,7 +656,6 @@
       "tagline": "Parceiros em inteligência artificial para a sua empresa.",
       "navigate": "Navegar",
       "about": "A DATAWISE",
-      "services": "Serviços",
       "contact": "Contacto",
       "mobileNote": "Chamada para a rede móvel nacional",
       "legal": "Informação legal",

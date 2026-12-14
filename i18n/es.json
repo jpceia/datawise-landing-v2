@@ -577,51 +577,50 @@
     "sectors": {
       "eyebrow": "Sectores",
       "title": "Su sector, <accent>sus datos.</accent>",
-      "lead": "Algunos ejemplos de lo que la inteligencia artificial puede hacer en cada área.",
+      "lead": "Elija su sector y vea dónde puede ayudar la inteligencia artificial.",
       "label": "Sectores de actividad",
       "items": [
         {
           "name": "Turismo",
-          "text": "Itinerarios por chat para visitantes e indicadores en un solo panel."
+          "text": "De la reserva a la acogida: menos trabajo repetido y decisiones apoyadas en datos."
         },
         {
           "name": "Finanzas y Contabilidad",
-          "text": "Documentos leídos, validados y listos para contabilizar."
+          "text": "Menos introducción manual y cuentas siempre listas para analizar."
         },
         {
           "name": "Transportes",
-          "text": "Rutas planificadas y costes de la flota en un solo panel."
+          "text": "Operación, flota y documentos conectados, con los costes a la vista."
         },
         {
           "name": "Administración Pública",
-          "text": "Clasificación de solicitudes y quejas, validada por su equipo."
+          "text": "Procesos más rápidos e información fácil de encontrar."
         },
         {
           "name": "Construcción e Ingeniería",
-          "text": "Presupuestar a partir del histórico y comparar ofertas de proveedores."
+          "text": "Del presupuesto a la obra, con la experiencia acumulada como ayuda."
         },
         {
           "name": "Industria",
-          "text": "Planificar la producción con los datos del ERP y prever stock y compras."
+          "text": "Producción, stock y compras planificados con los datos que ya tiene."
         },
         {
           "name": "Comercio y Distribución",
-          "text": "Pedidos por correo y WhatsApp en el ERP y reposición de stock sugerida."
+          "text": "Pedidos, stock y ventas que funcionan en conjunto."
         },
         {
           "name": "Salud",
-          "text": "Citas reservadas y confirmadas automáticamente."
+          "text": "Menos trabajo administrativo, más tiempo para los pacientes."
         },
         {
           "name": "Jurídico",
-          "text": "Buscar en documentos y jurisprudencia, con la fuente citada."
+          "text": "Documentos, plazos y conocimiento organizados y fáciles de consultar."
         }
       ],
       "more": "¿Su sector no está aquí?",
       "moreLink": "Hable con nosotros.",
       "previous": "Sectores anteriores",
-      "next": "Sectores siguientes",
-      "open": "Ver sector"
+      "next": "Sectores siguientes"
     },
     "faq": {
       "eyebrow": "Preguntas frecuentes",
@@ -657,7 +656,6 @@
       "tagline": "Socios en inteligencia artificial para su empresa.",
       "navigate": "Navegar",
       "about": "DATAWISE",
-      "services": "Servicios",
       "contact": "Contacto",
       "mobileNote": "Llamada a la red móvil nacional de Portugal",
       "legal": "Información legal",

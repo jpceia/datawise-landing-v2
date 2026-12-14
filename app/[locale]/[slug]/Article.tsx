@@ -40,6 +40,9 @@ export default function Article({post, related}: {post: BlogPost; related: BlogE
         title={post.title}
       >
         {post.subtitle && <p className={pageCx('subtitle')}>{post.subtitle}</p>}
+        <figure className={pageCx('cover')}>
+          <Image src={post.coverImage || FALLBACK_COVER} alt="" width={1440} height={617} sizes="(max-width: 1440px) 100vw, 1296px" priority />
+        </figure>
         <p className={pageCx('meta')}>
           <span>{formatDate(post.publishedAt, locale)}</span>
           <span>{post.readingTime || 5} {t('readingTime')}</span>
@@ -49,9 +52,6 @@ export default function Article({post, related}: {post: BlogPost; related: BlogE
 
       <div data-theme="light">
         <div className={pageCx('wrap')}>
-          <figure className={pageCx('cover')}>
-            <Image src={post.coverImage || FALLBACK_COVER} alt="" width={1440} height={617} sizes="(max-width: 1440px) 100vw, 1296px" priority />
-          </figure>
           <div className={pageCx('article')}>
             <ArticleNav headings={headings} />
             <ArticleBody content={body} headings={headings} />

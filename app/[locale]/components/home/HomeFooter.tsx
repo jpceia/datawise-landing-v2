@@ -2,16 +2,18 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {useLocale, useTranslations} from 'next-intl';
 import ContactData from '@/lib/data/ContactData';
+import {getOsContent} from '@/lib/data/datawiseOs';
+import {SECTORS} from '@/lib/data/sectors';
 import {showEmpreendeXXI} from '@/lib/featureFlags';
 import {cx} from './cx';
-import {localePath, OS_PATH, SERVICE_PATHS} from './links';
+import {localePath, modulePath, OS_PATH, sectorPath} from './links';
 
 /** `home` is the address of the landing page, empty on the landing itself. */
 export default function HomeFooter({home = ''}: {home?: string}) {
   const t = useTranslations('Home.footer');
   const nav = useTranslations('Home.nav');
   const shared = useTranslations('Footer');
-  const services = useTranslations('Home.problems').raw('items') as {service: string}[];
+  const sectors = useTranslations('Home.sectors').raw('items') as {name: string}[];
   const locale = useLocale();
   const {email, phone} = ContactData.general;
 
@@ -28,15 +30,19 @@ export default function HomeFooter({home = ''}: {home?: string}) {
             <Link href={`${home}#about`}>{t('about')}</Link>
             <Link href={`${home}#solutions`}>{nav('solutions')}</Link>
             <Link href={`${home}#approach`}>{nav('approach')}</Link>
-            <Link href={localePath(locale, OS_PATH)}>DATAWISE OS</Link>
-            <Link href={`${home}#sectors`}>{nav('sectors')}</Link>
             <Link href={localePath(locale, '/blog')}>{shared('links.blog')}</Link>
             <Link href={`${localePath(locale)}#careers`}>{shared('links.careers')}</Link>
           </nav>
-          <nav className={cx('foot-col')} aria-label={t('services')}>
-            <p className={cx('eyebrow')}>{t('services')}</p>
-            {services.map(({service}, i) => (
-              <Link key={SERVICE_PATHS[i]} href={localePath(locale, SERVICE_PATHS[i])}>{service}</Link>
+          <nav className={cx('foot-col')} aria-label="DATAWISE OS">
+            <p className={cx('eyebrow')}><Link href={localePath(locale, OS_PATH)}>DATAWISE OS</Link></p>
+            {getOsContent(locale).modules.map(({id, name}) => (
+              <Link key={id} href={localePath(locale, modulePath(id))}>{name}</Link>
+            ))}
+          </nav>
+          <nav className={cx('foot-col')} aria-label={nav('sectors')}>
+            <p className={cx('eyebrow')}><Link href={`${home}#sectors`}>{nav('sectors')}</Link></p>
+            {SECTORS.map(({slug}, i) => (
+              <Link key={slug} href={localePath(locale, sectorPath(slug))}>{sectors[i].name}</Link>
             ))}
           </nav>
           <div className={cx('foot-col')}>

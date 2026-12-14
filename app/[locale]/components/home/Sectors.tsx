@@ -50,7 +50,6 @@ export default function Sectors() {
                   <div className={cx('sector-body')}>
                     <h3>{sector.name}</h3>
                     <p>{sector.text}</p>
-                    <span className={cx('more')}>{t('open')}</span>
                   </div>
                 </Link>
               </li>

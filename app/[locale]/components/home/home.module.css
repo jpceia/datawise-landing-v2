@@ -187,7 +187,6 @@
 .root .sector-card:hover img { transform: scale(1.04); }
 .root .sector-body { position: relative; display: grid; gap: 8px; padding: 88px 20px 22px; background: linear-gradient(rgba(7,9,22,0), rgba(7,9,22,.78) 48%, rgba(7,9,22,.92)); }
 .root .sector-body h3 { color: var(--white); }
-.root .sector-body .more { margin-top: 8px; font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--blue-soft); }
 .root .sector-body p { font-size: 14.5px; line-height: 1.5; }
 .root .carousel-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px; }
 .root .sectors-more { color: var(--muted); font-size: 15.5px; }
@@ -223,7 +222,7 @@
 /* ---------- Footer ---------- */
 .root .foot { background: var(--ink); color: #c3cbe0; }
 /* The link columns take their own width, so the space between them is equal. */
-.root .foot-top { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 32px clamp(40px, 6vw, 96px); padding: 48px 0; border-top: 1px solid var(--line-dark); }
+.root .foot-top { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto auto; gap: 32px clamp(32px, 4vw, 64px); padding: 48px 0; border-top: 1px solid var(--line-dark); }
 .root .foot-brand img { width: 170px; height: auto; }
 .root .foot-brand p { margin-top: 20px; max-width: 18em; font-family: var(--display); font-size: 19px; line-height: 1.35; color: #fff; letter-spacing: -.01em; }
 .root .foot-col { display: grid; gap: 12px; align-content: start; font-size: 15px; }
@@ -258,7 +257,7 @@
   .root .problem:nth-child(2n) { border-right: 0; }
   .root .problem:nth-last-child(-n + 3) { border-bottom: 1px solid var(--line); }
   .root .problem:nth-last-child(-n + 2) { border-bottom: 0; }
-  .root .foot-top { grid-template-columns: repeat(3, auto); justify-content: space-between; column-gap: 32px; }
+  .root .foot-top { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 24px; }
   .root .foot-brand { grid-column: 1 / -1; }
   .root .foot-brand p { max-width: none; }
 }
@@ -305,7 +304,6 @@
   .root .closing { grid-template-columns: 1fr; }
   .root .closing-art { order: -1; margin: -24px auto -8px; width: min(84vw, 420px); }
   .root .foot-top { grid-template-columns: 1fr 1fr; }
-  .root .foot-top > :last-child { grid-column: 1 / -1; }
   .root .about { padding-bottom: 40px; }
   .root .solutions { padding-top: 56px; }
 }
