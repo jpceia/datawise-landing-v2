@@ -39,10 +39,13 @@ function articleRedirects() {
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Keep a single `env`: a second one would silently replace this one.
   env: {
-    // Addresses of the translated articles, for `articlePath` (client components cannot read the files).
-    TRANSLATED_ARTICLES: listArticleFiles()
-      .flatMap(({slug, locales}) => TRANSLATIONS.filter(locale => locales.includes(locale)).map(locale => `/${locale}/${slug}`))
+    SITE_URL: 'https://www.datawise.pt',
+    // Addresses articles would have in the languages they are not written in, for `links.ts`
+    // (client components cannot read the files).
+    UNTRANSLATED_ARTICLES: listArticleFiles()
+      .flatMap(({slug, locales}) => TRANSLATIONS.filter(locale => !locales.includes(locale)).map(locale => `/${locale}/${slug}`))
       .join(' '),
   },
   images: {
@@ -67,9 +70,6 @@ const nextConfig = {
         {source: `/:locale(en|es)${source}`, destination: `/:locale${destination}`, permanent: false},
       ]),
     ];
-  },
-  env: {
-    SITE_URL: 'https://www.datawise.pt',
   },
 };
 

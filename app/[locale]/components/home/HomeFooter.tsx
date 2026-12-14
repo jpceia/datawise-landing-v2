@@ -5,6 +5,7 @@ import ContactData from '@/lib/data/ContactData';
 import {getOsContent} from '@/lib/data/datawiseOs';
 import {SECTORS} from '@/lib/data/sectors';
 import {showEmpreendeXXI} from '@/lib/featureFlags';
+import LanguageLinks from './LanguageLinks';
 import {cx} from './cx';
 import {articlePath, localePath, modulePath, OS_PATH, sectorPath} from './links';
 
@@ -64,6 +65,7 @@ export default function HomeFooter({home = ''}: {home?: string}) {
               <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener noreferrer">{shared('links.complaintsBook')}</a>
               <a href="/voucher-startups-12318.pdf" target="_blank" rel="noopener noreferrer">{shared('links.projectSheet')}</a>
             </nav>
+            <LanguageLinks look="foot-languages" />
           </div>
         </div>
       </div>

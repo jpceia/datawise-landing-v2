@@ -21,8 +21,19 @@ export function localePath(locale: string, path = ''): string {
   return locale === routing.defaultLocale ? path || '/' : `/${locale}${path}`;
 }
 
+const isUntranslated = (address: string) => (process.env.UNTRANSLATED_ARTICLES ?? '').split(' ').includes(address);
+
 /** Path of an article or legal text: in the visitor's language when translated, otherwise in Portuguese. */
 export function articlePath(locale: string, path: string): string {
-  const translated = (process.env.TRANSLATED_ARTICLES ?? '').split(' ');
-  return translated.includes(`/${locale}${path}`) ? localePath(locale, path) : path;
+  const address = localePath(locale, path);
+  return isUntranslated(address) ? path : address;
+}
+
+/** Address of the current page in another language, or that language's home page when there is no translation. */
+export function translatedPath(locale: string, pathname: string): string {
+  const [, first, ...rest] = pathname.split('/');
+  const hasPrefix = routing.locales.some(code => code === first);
+  const path = hasPrefix ? rest.map(part => `/${part}`).join('') : pathname.replace(/\/$/, '');
+  const address = localePath(locale, path);
+  return isUntranslated(address) ? localePath(locale) : address;
 }

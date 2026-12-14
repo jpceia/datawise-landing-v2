@@ -461,7 +461,11 @@
       "approach": "How we work",
       "sectors": "Sectors",
       "faq": "Questions",
-      "cta": "Free assessment"
+      "cta": "Free assessment",
+      "language": "Language",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "ctaShort": "Book"
     },
     "hero": {
       "label": "From scattered information to information at work",
@@ -679,6 +683,10 @@
         {
           "question": "Do I have to change the software I already use?",
           "answer": "The idea is to integrate with what you already have. If a system does not allow it, we will tell you in the assessment."
+        },
+        {
+          "question": "Where is my data kept and who can access it?",
+          "answer": "It is one of the first things we agree with you. Before we work with your data, we put in writing where it is kept, who can access it, what it is used for and what happens to it when the project ends."
         },
         {
           "question": "When will I see results?",

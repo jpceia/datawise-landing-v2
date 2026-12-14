@@ -5,7 +5,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {useTranslations} from 'next-intl';
 import BookingButton from './BookingButton';
+import LanguageLinks from './LanguageLinks';
+import LanguageMenu from './LanguageMenu';
 import {cx} from './cx';
+import {useDismiss} from './useDismiss';
 
 type NavTheme = 'clear' | 'dark' | 'light';
 
@@ -24,7 +27,11 @@ interface HomeNavProps {
 export default function HomeNav({home, links}: HomeNavProps) {
   const t = useTranslations('Home.nav');
   const nav = useRef<HTMLElement>(null);
+  const menuButton = useRef<HTMLButtonElement>(null);
   const [theme, setTheme] = useState<NavTheme>('clear');
+  const [open, setOpen] = useState(false);
+  const closeMenu = () => setOpen(false);
+  useDismiss(open, closeMenu, nav, menuButton);
 
   useEffect(() => {
     // Captured here: a scroll during a page change can still call `update` after the ref is cleared.
@@ -61,7 +68,8 @@ export default function HomeNav({home, links}: HomeNavProps) {
   }, []);
 
   return (
-    <header ref={nav} className={cx(THEME_CLASSES[theme])}>
+    // Over the hero the header is transparent: the open menu needs the solid one.
+    <header ref={nav} className={cx(THEME_CLASSES[open && theme === 'clear' ? 'dark' : theme])}>
       <Link className={cx('brand')} href={home} aria-label={t('home')}>
         <Image className={cx('brand-light')} src="/Datawise_Secundario.png" alt="" width={2664} height={341} sizes="172px" priority />
         <Image className={cx('brand-color')} src="/Datawise_Principal.png" alt="" width={2664} height={341} sizes="172px" priority />
@@ -71,7 +79,34 @@ export default function HomeNav({home, links}: HomeNavProps) {
           <Link key={href} href={href} aria-current={current ? 'page' : undefined}>{label}</Link>
         ))}
       </nav>
-      <BookingButton look="nav-cta">{t('cta')}</BookingButton>
+      <LanguageMenu />
+      <BookingButton look="nav-cta">
+        <span className={cx('cta-long')}>{t('cta')}</span>
+        <span className={cx('cta-short')}>{t('ctaShort')}</span>
+        <svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+          <path d="M2 10 10 2M3.5 2H10v6.5" />
+        </svg>
+      </BookingButton>
+      <button
+        ref={menuButton}
+        type="button"
+        className={cx(open ? 'menu-button is-open' : 'menu-button')}
+        aria-label={t(open ? 'closeMenu' : 'openMenu')}
+        aria-expanded={open}
+        aria-controls="site-menu"
+        onClick={() => setOpen(!open)}
+      >
+        <span />
+        <span />
+      </button>
+      <div id="site-menu" className={cx('menu')} hidden={!open}>
+        <nav className={cx('menu-links')} aria-label={t('label')}>
+          {links.map(({href, label, current}) => (
+            <Link key={href} href={href} aria-current={current ? 'page' : undefined} onClick={closeMenu}>{label}</Link>
+          ))}
+        </nav>
+        <LanguageLinks look="menu-languages" onSelect={closeMenu} />
+      </div>
     </header>
   );
 }

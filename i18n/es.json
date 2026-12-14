@@ -419,7 +419,11 @@
       "approach": "Cómo trabajamos",
       "sectors": "Sectores",
       "faq": "Preguntas",
-      "cta": "Diagnóstico gratuito"
+      "cta": "Diagnóstico gratuito",
+      "language": "Idioma",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú",
+      "ctaShort": "Agendar"
     },
     "hero": {
       "label": "De la información dispersa a la información que trabaja",
@@ -637,6 +641,10 @@
         {
           "question": "¿Tengo que cambiar los programas que ya uso?",
           "answer": "La idea es integrar con lo que ya tiene. Si algún sistema no lo permite, se lo diremos en el diagnóstico."
+        },
+        {
+          "question": "¿Dónde se guardan mis datos y quién accede a ellos?",
+          "answer": "Es una de las primeras cosas que acordamos con usted. Antes de trabajar con sus datos, queda por escrito dónde se guardan, quién accede a ellos, para qué se usan y qué ocurre con ellos cuando termina el proyecto."
         },
         {
           "question": "¿Cuándo veré resultados?",
