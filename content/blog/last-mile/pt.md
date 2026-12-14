@@ -1,6 +1,6 @@
 ---
-title: "Como a Datawise Ajudou uma Transportadora Last-Mile a Otimizar a Coordenação entre Carrinhas e Motas"
-description: "Na Datawise, ajudamos empresas a transformar os seus dados em decisões estratégicas que impulsionam o crescimento e a rentabilidade."
+title: "Last-mile: coordenar carrinhas e motas nas entregas"
+description: "Caso de estudo: uma startup de entregas de última milha passou a coordenar carrinhas e motas com um algoritmo de rotas e cumpriu mais de 95% do SLA."
 category: Casos de Sucesso
 publishedAt: 2025-07-23T01:29:00Z
 cover: /images/blog/last-mile.jpg

@@ -1,7 +1,7 @@
 ---
-title: "Automação de Workflows"
+title: "Automação de fluxos de trabalho: exemplos e ganhos"
 subtitle: "Da Sobrecarga Manual ao Fluxo Inteligente"
-description: "A automação de workflows representa uma mudança fundamental, criando sistemas que funcionam silenciosamente em segundo plano enquanto se concentra no trabalho que verdadeiramente importa."
+description: "Aprovações, lembretes e dados copiados entre sistemas: o que a automação de fluxos de trabalho resolve, com resultados por setor e boas práticas."
 category: Serviços
 publishedAt: 2025-08-06T12:09:00Z
 cover: /images/blog/workflow-automation.png

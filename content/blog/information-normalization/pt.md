@@ -1,7 +1,7 @@
 ---
-title: "Estruturação e Normalização de Documentos"
+title: "Extrair dados de documentos: estruturar e normalizar"
 subtitle: "Transformar Dados Não Estruturados em Valor Empresarial"
-description: "A estruturação e normalização de documentos com base em técnicas de text analytics surge como uma solução essencial para transformar esta massa de dados brutos em informação padronizada"
+description: "Contratos, faturas e formulários guardam 80 a 90% da informação das empresas. Veja como extrair e uniformizar esses dados, com resultados e boas práticas."
 category: Serviços
 publishedAt: 2025-07-31T10:40:00Z
 cover: /images/blog/information-normalization.webp

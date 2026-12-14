@@ -5,6 +5,7 @@ export const ContactData = {
     // General contact
     general: {
       companyName: "DATAWISE",
+      legalName: "DATAWISE Unipessoal Lda",
       nipc: "517516691",
       email: "geral@datawise.pt",
       phone: "+351 928 371 073",

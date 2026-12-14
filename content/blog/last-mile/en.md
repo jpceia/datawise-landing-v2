@@ -1,6 +1,6 @@
 ---
-title: "How Datawise Helped a Last-Mile Carrier Optimise Van and Motorbike Coordination"
-description: "At Datawise, we help companies turn their data into strategic decisions that drive growth and profitability."
+title: "Last-mile delivery: coordinating vans and motorbikes"
+description: "Case study: a last-mile delivery start-up coordinated vans and motorbikes with a routing algorithm and met more than 95% of its delivery SLA."
 category: Casos de Sucesso
 publishedAt: 2025-07-23T01:29:00Z
 cover: /images/blog/last-mile.jpg

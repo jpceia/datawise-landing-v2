@@ -1,7 +1,7 @@
 ---
-title: "Automatización de flujos de trabajo"
+title: "Automatización de flujos de trabajo: ejemplos y ventajas"
 subtitle: "De la sobrecarga manual al flujo inteligente"
-description: "La automatización de flujos de trabajo representa un cambio fundamental: crea sistemas que funcionan silenciosamente en segundo plano mientras usted se concentra en el trabajo que de verdad importa."
+description: "Aprobaciones, recordatorios y datos copiados entre sistemas: qué resuelve la automatización de flujos de trabajo, con resultados por sector y buenas prácticas."
 category: Serviços
 publishedAt: 2025-08-06T12:09:00Z
 cover: /images/blog/workflow-automation.png

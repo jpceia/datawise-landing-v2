@@ -1,6 +1,6 @@
 ---
-title: "Última milla: cómo Datawise coordinó furgonetas y motos"
-description: "En Datawise ayudamos a las empresas a convertir sus datos en decisiones estratégicas que impulsan el crecimiento y la rentabilidad."
+title: "Última milla: coordinar furgonetas y motos"
+description: "Caso práctico: una startup de reparto de última milla coordinó furgonetas y motos con un algoritmo de rutas y cumplió más del 95% de su SLA."
 category: Casos de Sucesso
 publishedAt: 2025-07-23T01:29:00Z
 cover: /images/blog/last-mile.jpg

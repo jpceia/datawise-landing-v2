@@ -1,7 +1,7 @@
 ---
-title: "Optimização Operacional"
+title: "Otimização operacional: rotas, stocks e equipas"
 subtitle: "Da Complexidade ao Crescimento Inteligente"
-description: "A otimização operacional utiliza algoritmos matemáticos avançados para encontrar as melhores soluções operacionais dentro de limitações específicas."
+description: "Como os algoritmos de otimização reduzem custos em rotas, stocks, produção e horários das equipas, com resultados por setor e passos para implementar."
 category: Serviços
 publishedAt: 2025-08-06T12:37:00Z
 cover: /images/blog/operational-optimization.webp

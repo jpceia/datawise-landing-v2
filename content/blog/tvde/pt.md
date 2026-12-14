@@ -1,6 +1,6 @@
 ---
-title: "Como a Datawise Transformou os Dados de uma Empresa TVDE em Insights Acionáveis"
-description: "Na Datawise, ajudamos empresas a transformar os seus dados em decisões estratégicas que impulsionam o crescimento e a rentabilidade."
+title: "TVDE: rentabilidade por viatura e motorista"
+description: "Caso de estudo: uma empresa TVDE passou a ver custos e receitas por viatura, motorista e cliente num só painel, e ligou os prémios à rentabilidade."
 category: Casos de Sucesso
 publishedAt: 2025-07-09T01:36:00Z
 cover: /images/blog/tvde.jpg

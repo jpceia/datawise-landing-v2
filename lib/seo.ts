@@ -87,6 +87,11 @@ export function organizationSchema(description?: string) {
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
     name: ContactData.general.companyName,
+    // Other companies are called Datawise: the legal name, tax number and town tell them apart.
+    legalName: ContactData.general.legalName,
+    alternateName: ['DATAWISE Portugal', 'datawise.pt'],
+    taxID: ContactData.general.nipc,
+    vatID: `PT${ContactData.general.nipc}`,
     description,
     url: SITE_URL,
     logo: LOGO_URL,
@@ -96,10 +101,76 @@ export function organizationSchema(description?: string) {
       '@type': 'PostalAddress',
       streetAddress: ContactData.general.addressLine1,
       addressLocality: 'Elvas',
+      addressRegion: 'Portalegre',
       postalCode: '7350-100',
       addressCountry: 'PT'
     },
+    areaServed: ['PT', 'ES'],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      email: ContactData.general.email,
+      telephone: ContactData.general.phone,
+      availableLanguage: ['pt', 'en', 'es']
+    },
     sameAs: [ContactData.social.facebook, ContactData.social.linkedin]
+  };
+}
+
+/** FAQPage schema from question/answer pairs in plain text. */
+export function faqSchema(items: {question: string; answer: string}[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map(({question, answer}) => ({
+      '@type': 'Question',
+      name: question,
+      acceptedAnswer: {'@type': 'Answer', text: answer}
+    }))
+  };
+}
+
+const FAQ_HEADINGS = ['Perguntas frequentes', 'Frequently asked questions', 'Preguntas frecuentes'];
+
+/** Removes Markdown links and emphasis, keeping the text. */
+function plainText(markdown: string): string {
+  return markdown
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`]+/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Questions of an article's FAQ section: the `###` headings under "## Perguntas frequentes"
+ * (or its translation), each answered by the text up to the next heading.
+ */
+export function articleFaq(body: string): {question: string; answer: string}[] {
+  const section = body.split(/^## /m).find(part => FAQ_HEADINGS.some(heading => part.startsWith(heading)));
+  if (!section) return [];
+
+  return section
+    .split(/^### /m)
+    .slice(1)
+    .map(part => {
+      const [question, ...rest] = part.split('\n');
+      return {question: plainText(question), answer: plainText(rest.join('\n'))};
+    })
+    .filter(({question, answer}) => question && answer);
+}
+
+/** WebPage schema for pages that are not articles, such as the legal texts. */
+export function webPageSchema(params: {locale: string; url: string; title: string; description?: string; updatedAt?: string}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': params.url,
+    url: params.url,
+    name: params.title,
+    description: params.description,
+    inLanguage: HREFLANG_BY_LOCALE[params.locale] ?? params.locale,
+    dateModified: params.updatedAt,
+    publisher: {'@id': `${SITE_URL}/#organization`}
   };
 }
 

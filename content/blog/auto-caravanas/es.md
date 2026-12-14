@@ -1,6 +1,6 @@
 ---
-title: "Autocaravanas: cómo Datawise maximizó la ocupación y los ingresos"
-description: "La misión de Datawise es ayudar a las empresas a optimizar sus operaciones y a convertir los desafíos en oportunidades mediante soluciones basadas en datos."
+title: "Autocaravanas: precios que equilibran la flota"
+description: "Caso práctico: una empresa europea de alquiler de autocaravanas ajustó los precios a la demanda de cada región y facturó un 2% más el trimestre siguiente."
 category: Casos de Sucesso
 publishedAt: 2024-07-16T22:40:00Z
 cover: /images/blog/auto-caravanas.jpg

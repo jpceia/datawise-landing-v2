@@ -1,7 +1,7 @@
 ---
-title: "Intelligent Classification and Information Organisation"
+title: "AI document classification: gains and examples"
 subtitle: "Turning Chaos into Strategic Knowledge"
-description: "Most organisations face a critical problem: employees spend 2.5 hours a day just looking for information"
+description: "Teams lose 2.5 hours a day looking for information. See how automatic document classification cuts costs and errors, with examples by area."
 category: Serviços
 publishedAt: 2025-08-01T11:25:00Z
 cover: /images/blog/document-classification.png

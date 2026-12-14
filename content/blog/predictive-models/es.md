@@ -1,7 +1,7 @@
 ---
-title: "Modelos predictivos"
+title: "Modelos predictivos en la empresa: usos y resultados"
 subtitle: "Un enfoque estratégico para la creación de valor empresarial"
-description: "La adopción de modelos predictivos representa un cambio de paradigma en la forma en que las organizaciones abordan la toma de decisiones. En un contexto empresarial cada vez más volátil, la capacidad de anticipación ha pasado de ser una ventaja competitiva a un imperativo estratégico."
+description: "Mantenimiento predictivo, previsión de bajas de clientes y otros usos: qué resultados dan los modelos predictivos y cómo implantarlos paso a paso."
 category: Serviços
 publishedAt: 2025-08-06T11:53:00Z
 cover: /images/blog/predictive-models.jpg

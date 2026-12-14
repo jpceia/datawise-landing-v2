@@ -1,7 +1,7 @@
 ---
-title: "Inteligencia artificial aplicada al sector jurídico"
+title: "IA en el sector jurídico: usos y precauciones"
 subtitle: "Inteligencia artificial para abogados"
-description: "En el ámbito jurídico, la integración de la inteligencia artificial (IA) representa una oportunidad estratégica para que despachos de abogados, departamentos jurídicos corporativos y entidades públicas ganen eficiencia, reduzcan el riesgo y mejoren la calidad de las decisiones."
+description: "Dónde ayuda la inteligencia artificial a despachos, departamentos jurídicos y entidades públicas, qué aporta y qué cuidados exige con datos y secreto."
 category: Setores
 publishedAt: 2025-10-26T11:55:00Z
 cover: /images/blog/ai-legal.webp
