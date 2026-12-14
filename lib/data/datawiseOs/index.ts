@@ -20,6 +20,8 @@ export interface ModuleScreen {
 export interface OsModule {
   id: string;
   name: string;
+  /** Title for search results, with the words people search for. */
+  searchTitle: string;
   title: string;
   lead: string;
   checks: string[];

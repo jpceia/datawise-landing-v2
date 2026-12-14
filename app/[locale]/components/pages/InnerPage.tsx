@@ -4,7 +4,7 @@ import HomeFooter from '../home/HomeFooter';
 import HomeNav from '../home/HomeNav';
 import HomeRoot from '../home/HomeRoot';
 import {fontClassName} from '../home/fonts';
-import {HOME_PATH, localePath, OS_PATH} from '../home/links';
+import {localePath, OS_PATH} from '../home/links';
 import styles from './pages.module.css';
 
 interface InnerPageProps {
@@ -18,7 +18,7 @@ export default function InnerPage({current, children}: InnerPageProps) {
   const t = useTranslations('Home.nav');
   const shared = useTranslations('Footer.links');
   const locale = useLocale();
-  const home = localePath(locale, HOME_PATH);
+  const home = localePath(locale);
   const links = [
     {href: localePath(locale, OS_PATH), label: 'DATAWISE OS', current: current === 'os'},
     {href: `${home}#approach`, label: t('approach')},

@@ -12,6 +12,7 @@
     "moduleEndTitle": "Want to see {name} <accent>with your own use case?</accent>"
   },
   "intro": {
+    "searchTitle": "DATAWISE OS: AI platform for companies",
     "title": "One platform, <accent>the modules you need.</accent>",
     "lead": "Switch on ready-to-use modules as you need them and see results sooner.",
     "endTitle": "Want to see the platform <accent>with your own use case?</accent>",
@@ -35,6 +36,7 @@
     {
       "id": "clientes-propostas",
       "name": "Clients and Proposals",
+      "searchTitle": "CRM and sales proposal management",
       "title": "Every proposal, <accent>from first contact to decision.</accent>",
       "lead": "Companies, contacts and proposals in one place, with a record of what was said and what needs doing.",
       "checks": [
@@ -194,6 +196,7 @@
     {
       "id": "concursos",
       "name": "Public Tenders",
+      "searchTitle": "Public tender software for Portugal",
       "title": "Find the right tenders <accent>before deadlines loom.</accent>",
       "lead": "Find tender notices in the Diário da República (official gazette) and track each bid through to the outcome.",
       "checks": [
@@ -348,6 +351,7 @@
     {
       "id": "operacoes",
       "name": "Operations Management",
+      "searchTitle": "Team and operations management software",
       "title": "Know who's doing what, <accent>with which resources and when.</accent>",
       "lead": "Schedule activities, teams, vehicles, rooms and equipment, and see each person's tasks.",
       "checks": [
@@ -506,6 +510,7 @@
     {
       "id": "documentos",
       "name": "Document Management",
+      "searchTitle": "Document management with AI",
       "title": "Ask your documents a question <accent>and see where the answer comes from.</accent>",
       "lead": "Organise documents in collections and folders, and search their contents, including scans.",
       "checks": [
@@ -647,6 +652,7 @@
     {
       "id": "recrutamento",
       "name": "Recruitment",
+      "searchTitle": "CV screening with AI",
       "title": "Turn CVs into organised profiles <accent>and keep candidates easy to find.</accent>",
       "lead": "Upload CVs, get structured candidate profiles and track applicants by vacancy.",
       "checks": [
@@ -807,6 +813,7 @@
     {
       "id": "financeiro",
       "name": "Financial Control",
+      "searchTitle": "Financial analysis from SAF-T files",
       "title": "From SAF-T <accent>to a dashboard that's easy to read.</accent>",
       "lead": "Analyse finances using SAF-T accounting files, with support for accountancy firms that manage multiple clients.",
       "checks": [
@@ -979,6 +986,7 @@
     {
       "id": "assistentes",
       "name": "On-demand Assistants",
+      "searchTitle": "AI assistants for companies",
       "title": "An assistant <accent>for every area of expertise.</accent>",
       "lead": "Build assistants around your documents and set their tone and instructions. The legal assistant is ready to use.",
       "checks": [

@@ -1,8 +1,5 @@
 import {routing} from '@/i18n/routing';
 
-/** Address of the new landing page. Becomes '' when it replaces the current home. */
-export const HOME_PATH = '/nova-home';
-
 export const OS_PATH = '/datawise-os';
 
 export const modulePath = (id: string) => `${OS_PATH}/${id}`;

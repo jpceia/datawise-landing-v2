@@ -5,8 +5,9 @@ import {notFound} from 'next/navigation';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {getOsContent} from '@/lib/data/datawiseOs';
 import {getSectorContent, SECTORS} from '@/lib/data/sectors';
-import {buildAlternates} from '@/lib/seo';
-import {HOME_PATH, localePath, sectorPath} from '../../components/home/links';
+import {breadcrumbSchema, pageMetadata, searchDescription, serviceSchema} from '@/lib/seo';
+import JsonLd from '@/components/JsonLd';
+import {localePath, sectorPath} from '../../components/home/links';
 import Accent from '../../components/pages/Accent';
 import InnerPage from '../../components/pages/InnerPage';
 import LeadForm from '../../components/pages/LeadForm';
@@ -22,17 +23,16 @@ export function generateStaticParams() {
   return SECTORS.map(({slug}) => ({sector: slug}));
 }
 
-export async function generateMetadata({params: {locale, sector}}: PageProps): Promise<Metadata> {
-  const index = SECTORS.findIndex(({slug}) => slug === sector);
-  if (index < 0) return {};
-  const t = await getTranslations({locale, namespace: 'Home.sectors'});
-  const names = t.raw('items') as {name: string}[];
+export function generateMetadata({params: {locale, sector}}: PageProps): Metadata {
+  const content = getSectorContent(locale, sector);
+  if (!content) return {};
 
-  return {
-    title: names[index].name,
-    description: getSectorContent(locale, sector).lead,
-    alternates: buildAlternates(locale, sectorPath(sector))
-  };
+  return pageMetadata({
+    locale,
+    path: sectorPath(sector),
+    title: content.searchTitle,
+    description: searchDescription(content.title, content.lead)
+  });
 }
 
 /** One page per sector card of the landing, with the lead form next to the title. */
@@ -44,14 +44,20 @@ export default async function SectorPage({params: {locale, sector}}: PageProps) 
   const t = await getTranslations({locale, namespace: 'SectorPage'});
   const home = await getTranslations({locale, namespace: 'Home'});
   const names = (home.raw('sectors.items') as {name: string}[]).map(({name}) => name);
-  const {title, lead, examples} = getSectorContent(locale, sector);
+  const {searchTitle, title, lead, examples} = getSectorContent(locale, sector);
   const {photo, modules} = SECTORS[index];
   const os = getOsContent(locale);
 
   return (
     <InnerPage>
+      <JsonLd
+        data={[
+          serviceSchema(locale, {name: searchTitle, description: searchDescription(title, lead), path: sectorPath(sector)}),
+          breadcrumbSchema(locale, [{name: 'DATAWISE', path: ''}, {name: names[index], path: sectorPath(sector)}])
+        ]}
+      />
       <PageHead
-        eyebrow={<><Link href={`${localePath(locale, HOME_PATH)}#sectors`}>{home('nav.sectors')}</Link> / {names[index]}</>}
+        eyebrow={<><Link href={`${localePath(locale)}#sectors`}>{home('nav.sectors')}</Link> / {names[index]}</>}
         title={title}
         aside={<LeadForm sector={names[index]} />}
       >

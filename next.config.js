@@ -58,6 +58,9 @@ const nextConfig = {
         permanent: true,
       },
       ...articleRedirects(),
+      // Preview address of the current home page.
+      {source: '/nova-home', destination: '/', permanent: true},
+      {source: '/:locale(en|es)/nova-home', destination: '/:locale', permanent: true},
       ...Object.entries(RENAMED_PAGES).map(([source, destination]) => ({source, destination, permanent: true})),
       ...Object.entries(RETIRED_PAGES).flatMap(([source, destination]) => [
         {source, destination, permanent: false},

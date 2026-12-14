@@ -3,7 +3,8 @@ import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import {setRequestLocale} from 'next-intl/server';
 import {getOsContent, MODULE_IDS} from '@/lib/data/datawiseOs';
-import {buildAlternates} from '@/lib/seo';
+import {breadcrumbSchema, pageMetadata, searchDescription, serviceSchema} from '@/lib/seo';
+import JsonLd from '@/components/JsonLd';
 import {localePath, modulePath, OS_PATH} from '../../components/home/links';
 import Accent from '../../components/pages/Accent';
 import CtaBand from '../../components/pages/CtaBand';
@@ -24,11 +25,12 @@ export function generateMetadata({params}: PageProps): Metadata {
   const item = getOsContent(params.locale).modules.find(({id}) => id === params.module);
   if (!item) return {};
 
-  return {
-    title: `${item.name} · DATAWISE OS`,
-    description: item.lead,
-    alternates: buildAlternates(params.locale, modulePath(item.id))
-  };
+  return pageMetadata({
+    locale: params.locale,
+    path: modulePath(item.id),
+    title: item.searchTitle,
+    description: searchDescription(item.title, item.lead)
+  });
 }
 
 export default function ModulePage({params: {locale, module}}: PageProps) {
@@ -39,6 +41,16 @@ export default function ModulePage({params: {locale, module}}: PageProps) {
 
   return (
     <InnerPage current="os">
+      <JsonLd
+        data={[
+          serviceSchema(locale, {name: `${item.name} · DATAWISE OS`, description: item.lead, path: modulePath(item.id)}),
+          breadcrumbSchema(locale, [
+            {name: 'DATAWISE', path: ''},
+            {name: 'DATAWISE OS', path: OS_PATH},
+            {name: item.name, path: modulePath(item.id)}
+          ])
+        ]}
+      />
       <PageHead eyebrow={<><Link href={localePath(locale, OS_PATH)}>DATAWISE OS</Link> / {ui.module}</>} title={item.name}>
         <p className={pageCx('lead')}>{item.lead}</p>
         <nav className={pageCx('module-index')} aria-label={ui.modules}>

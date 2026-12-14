@@ -3,6 +3,8 @@ import es from './es.json';
 import pt from './pt.json';
 
 export interface SectorContent {
+  /** Title for search results, with the words people search for. */
+  searchTitle: string;
   title: string;
   lead: string;
   /** Examples of what is possible, not past projects. */

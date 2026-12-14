@@ -12,6 +12,7 @@
     "moduleEndTitle": "Quer ver {name} <accent>com o seu caso?</accent>"
   },
   "intro": {
+    "searchTitle": "DATAWISE OS: plataforma de IA para empresas",
     "title": "Uma plataforma, <accent>os módulos de que precisa.</accent>",
     "lead": "Módulos já construídos, que liga conforme precisa, para ver resultados mais cedo.",
     "endTitle": "Quer ver a plataforma <accent>com o seu caso?</accent>",
@@ -35,6 +36,7 @@
     {
       "id": "clientes-propostas",
       "name": "Clientes e Propostas",
+      "searchTitle": "CRM e gestão de propostas comerciais",
       "title": "Cada proposta, <accent>do primeiro contacto à decisão.</accent>",
       "lead": "Empresas, contactos e propostas no mesmo sítio, com o que foi dito e o que falta fazer.",
       "checks": [
@@ -194,6 +196,7 @@
     {
       "id": "concursos",
       "name": "Concursos Públicos",
+      "searchTitle": "Software de concursos públicos",
       "title": "Os concursos certos, <accent>antes de o prazo apertar.</accent>",
       "lead": "Encontre anúncios do Diário da República e acompanhe cada proposta até ao resultado.",
       "checks": [
@@ -348,6 +351,7 @@
     {
       "id": "operacoes",
       "name": "Gestão de Operações",
+      "searchTitle": "Software de gestão de equipas e operações",
       "title": "Saber quem faz o quê, <accent>com o quê e quando.</accent>",
       "lead": "Agenda de atividades, equipas, viaturas, salas e equipamentos, e as tarefas de cada pessoa.",
       "checks": [
@@ -506,6 +510,7 @@
     {
       "id": "documentos",
       "name": "Gestão Documental",
+      "searchTitle": "Gestão documental com IA",
       "title": "Pergunte aos seus documentos <accent>e veja de onde vem a resposta.</accent>",
       "lead": "Coleções e pastas com pesquisa no conteúdo, incluindo documentos digitalizados.",
       "checks": [
@@ -647,6 +652,7 @@
     {
       "id": "recrutamento",
       "name": "Recrutamento",
+      "searchTitle": "Triagem de currículos com IA",
       "title": "CVs lidos e organizados, <accent>candidatos sempre à mão.</accent>",
       "lead": "Carregue os CVs, receba uma ficha estruturada e acompanhe cada candidato por vaga.",
       "checks": [
@@ -807,6 +813,7 @@
     {
       "id": "financeiro",
       "name": "Controlo Financeiro",
+      "searchTitle": "Análise financeira a partir do SAF-T",
       "title": "Do SAF-T <accent>a um painel que se lê.</accent>",
       "lead": "Análise financeira a partir do SAF-T de contabilidade, pensada também para gabinetes com vários clientes.",
       "checks": [
@@ -979,6 +986,7 @@
     {
       "id": "assistentes",
       "name": "Assistentes on Demand",
+      "searchTitle": "Assistentes de IA para empresas",
       "title": "Um assistente <accent>para cada área de conhecimento.</accent>",
       "lead": "Assistentes sobre os seus documentos, com o tom e as instruções que definir. O assistente jurídico já vem preparado.",
       "checks": [

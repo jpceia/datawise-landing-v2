@@ -3,10 +3,10 @@ import '@/styles/globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.datawise.pt'),
-  applicationName: 'Datawise',
+  applicationName: 'DATAWISE',
   title: {
-    default: 'Datawise',
-    template: '%s | Datawise'
+    default: 'DATAWISE',
+    template: '%s | DATAWISE'
   },
   icons: {
     icon: '/favicon.ico',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    siteName: 'Datawise'
+    siteName: 'DATAWISE'
   }
 };
 

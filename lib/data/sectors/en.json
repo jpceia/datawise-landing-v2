@@ -1,5 +1,6 @@
 {
   "turismo": {
+    "searchTitle": "AI for tourism and hospitality",
     "title": "Fewer repetitive tasks, <accent>more time for your visitors.</accent>",
     "lead": "Enquiries, bookings and indicators in one place, so the team can focus on hospitality.",
     "examples": [
@@ -18,6 +19,7 @@
     ]
   },
   "financeiro": {
+    "searchTitle": "AI for accounting firms",
     "title": "Less manual data entry, <accent>more time for analysis.</accent>",
     "lead": "Documents read and validated, and accounts you can understand in time to decide.",
     "examples": [
@@ -36,6 +38,7 @@
     ]
   },
   "transportes": {
+    "searchTitle": "AI for transport and logistics",
     "title": "Every trip planned, <accent>every cost in view.</accent>",
     "lead": "Routes, fleet and transport documents connected, so you decide on today's numbers.",
     "examples": [
@@ -54,6 +57,7 @@
     ]
   },
   "administracao-publica": {
+    "searchTitle": "AI for public administration",
     "title": "Every request in the right department, <accent>with your team deciding.</accent>",
     "lead": "Less time routing and searching, more time answering citizens.",
     "examples": [
@@ -72,6 +76,7 @@
     ]
   },
   "construcao": {
+    "searchTitle": "AI for construction and engineering",
     "title": "Faster estimates, <accent>built on what you learned on site.</accent>",
     "lead": "Your history of estimates, quotes and projects starts helping with the next tender.",
     "examples": [
@@ -90,6 +95,7 @@
     ]
   },
   "industria": {
+    "searchTitle": "AI for manufacturing",
     "title": "Production planned with the data <accent>your ERP already has.</accent>",
     "lead": "Planning, stock and purchasing based on history instead of scattered spreadsheets.",
     "examples": [
@@ -108,6 +114,7 @@
     ]
   },
   "retalho": {
+    "searchTitle": "AI for retail and distribution",
     "title": "From order to restocking, <accent>without retyping.</accent>",
     "lead": "Orders, stock and sales connected, so your team can look after customers.",
     "examples": [
@@ -126,6 +133,7 @@
     ]
   },
   "saude": {
+    "searchTitle": "AI for clinics and healthcare",
     "title": "Fewer phone calls, <accent>more time for patients.</accent>",
     "lead": "Lighter admin work for the clinic, with your team always in control.",
     "examples": [
@@ -144,6 +152,7 @@
     ]
   },
   "juridico": {
+    "searchTitle": "AI for lawyers, with visible sources",
     "title": "Find the answer, <accent>and show the source.</accent>",
     "lead": "Search across documents and case law, with the citation in view so you can check it.",
     "examples": [

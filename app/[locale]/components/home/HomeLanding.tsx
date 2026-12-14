@@ -13,7 +13,7 @@ import Sectors from './Sectors';
 import {cx} from './cx';
 import {fontClassName} from './fonts';
 
-/** New landing page, with its own header and footer (see `SiteFrame`). */
+/** Home page, with its own header and footer (see `SiteFrame`). */
 export default function HomeLanding() {
   const t = useTranslations('Home');
   const links = ['solutions', 'approach', 'sectors', 'faq'].map(id => ({href: `#${id}`, label: t(`nav.${id}`)}));

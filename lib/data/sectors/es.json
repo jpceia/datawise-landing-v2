@@ -1,5 +1,6 @@
 {
   "turismo": {
+    "searchTitle": "IA para turismo y hostelería",
     "title": "Menos tareas repetidas, <accent>más tiempo para quien le visita.</accent>",
     "lead": "Solicitudes, reservas e indicadores en un mismo lugar, para que el equipo se dedique a la acogida.",
     "examples": [
@@ -18,6 +19,7 @@
     ]
   },
   "financeiro": {
+    "searchTitle": "IA para contabilidad y asesorías",
     "title": "Menos asientos a mano, <accent>más tiempo para analizar.</accent>",
     "lead": "Documentos leídos y validados, y cuentas que se entienden a tiempo para decidir.",
     "examples": [
@@ -36,6 +38,7 @@
     ]
   },
   "transportes": {
+    "searchTitle": "IA para transporte y logística",
     "title": "Cada viaje planificado, <accent>cada coste a la vista.</accent>",
     "lead": "Rutas, flota y documentos de transporte conectados, para decidir con los números del día.",
     "examples": [
@@ -54,6 +57,7 @@
     ]
   },
   "administracao-publica": {
+    "searchTitle": "IA para la administración pública",
     "title": "Cada solicitud en el servicio correcto, <accent>y su equipo decide.</accent>",
     "lead": "Menos tiempo derivando y buscando, más tiempo para responder a los ciudadanos.",
     "examples": [
@@ -72,6 +76,7 @@
     ]
   },
   "construcao": {
+    "searchTitle": "IA para construcción e ingeniería",
     "title": "Presupuestar más rápido, <accent>con lo aprendido en obra.</accent>",
     "lead": "El histórico de presupuestos, ofertas y obras ayuda en la próxima licitación.",
     "examples": [
@@ -90,6 +95,7 @@
     ]
   },
   "industria": {
+    "searchTitle": "IA para la industria",
     "title": "Producir con los datos <accent>que su ERP ya tiene.</accent>",
     "lead": "Planificación, stock y compras apoyados en el histórico, en lugar de hojas de cálculo sueltas.",
     "examples": [
@@ -108,6 +114,7 @@
     ]
   },
   "retalho": {
+    "searchTitle": "IA para comercio y distribución",
     "title": "Del pedido a la reposición, <accent>sin volver a teclear.</accent>",
     "lead": "Pedidos, stock y ventas conectados, para que el equipo atienda a los clientes.",
     "examples": [
@@ -126,6 +133,7 @@
     ]
   },
   "saude": {
+    "searchTitle": "IA para clínicas y salud",
     "title": "Menos llamadas, <accent>más tiempo para los pacientes.</accent>",
     "lead": "La parte administrativa de la clínica más ligera, con el equipo siempre al mando.",
     "examples": [
@@ -144,6 +152,7 @@
     ]
   },
   "juridico": {
+    "searchTitle": "IA para abogados, con fuentes a la vista",
     "title": "Encontrar la respuesta, <accent>y mostrar la fuente.</accent>",
     "lead": "Búsqueda en documentos y jurisprudencia, con la cita a la vista para comprobarla.",
     "examples": [

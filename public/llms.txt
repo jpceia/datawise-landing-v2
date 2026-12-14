@@ -1,25 +1,48 @@
-# Datawise
+# DATAWISE
 
-> Datawise is a Portuguese AI and Data Science consultancy that combines artificial
-> intelligence with business knowledge to turn a company's data and processes into
-> growth engines. Based in Elvas, Portugal, it delivers high-impact MVPs in 3–6 weeks.
+> DATAWISE is a Portuguese company, based in Elvas, that uses artificial intelligence to organise
+> companies' information and automate repetitive work. It offers ready-to-use modules (DATAWISE OS),
+> custom development and ongoing support. A first version usually shows results in 3 to 6 weeks.
 
-Datawise builds custom AI solutions for companies: predictive models, workflow
-automation, competitive intelligence, operational optimization, intelligent
-document classification, and data structuring/normalization. Content is available
-in Portuguese (default) and English.
+The first step is a free assessment: a 30-minute meeting to hear the company's case. The site is in
+Portuguese (default), English (/en) and Spanish (/es).
 
 ## Core pages
 
-- [Home](https://www.datawise.pt/): Company overview, services, success cases and process.
-- [Blog](https://www.datawise.pt/blog): Articles and guides on data science, machine learning and AI, plus client success stories.
+- [Home](https://www.datawise.pt/en): What DATAWISE solves, how it works, sectors and frequent questions.
+- [DATAWISE OS](https://www.datawise.pt/en/datawise-os): The platform and its modules.
+- [Blog](https://www.datawise.pt/en/blog): Articles and case studies on data and artificial intelligence in business.
+
+## DATAWISE OS modules
+
+- [Clients and Proposals](https://www.datawise.pt/en/datawise-os/clientes-propostas): Companies, contacts and proposals in one place, with a record of what was said and what needs doing.
+- [Public Tenders](https://www.datawise.pt/en/datawise-os/concursos): Find tender notices in the Diário da República (official gazette) and track each bid through to the outcome.
+- [Operations Management](https://www.datawise.pt/en/datawise-os/operacoes): Schedule activities, teams, vehicles, rooms and equipment, and see each person's tasks.
+- [Document Management](https://www.datawise.pt/en/datawise-os/documentos): Organise documents in collections and folders, and search their contents, including scans.
+- [Recruitment](https://www.datawise.pt/en/datawise-os/recrutamento): Upload CVs, get structured candidate profiles and track applicants by vacancy.
+- [Financial Control](https://www.datawise.pt/en/datawise-os/financeiro): Analyse finances using SAF-T accounting files, with support for accountancy firms that manage multiple clients.
+- [On-demand Assistants](https://www.datawise.pt/en/datawise-os/assistentes): Build assistants around your documents and set their tone and instructions. The legal assistant is ready to use.
+
+## Sectors
+
+- [AI for tourism and hospitality](https://www.datawise.pt/en/setores/turismo): Enquiries, bookings and indicators in one place, so the team can focus on hospitality.
+- [AI for accounting firms](https://www.datawise.pt/en/setores/financeiro): Documents read and validated, and accounts you can understand in time to decide.
+- [AI for transport and logistics](https://www.datawise.pt/en/setores/transportes): Routes, fleet and transport documents connected, so you decide on today's numbers.
+- [AI for public administration](https://www.datawise.pt/en/setores/administracao-publica): Less time routing and searching, more time answering citizens.
+- [AI for construction and engineering](https://www.datawise.pt/en/setores/construcao): Your history of estimates, quotes and projects starts helping with the next tender.
+- [AI for manufacturing](https://www.datawise.pt/en/setores/industria): Planning, stock and purchasing based on history instead of scattered spreadsheets.
+- [AI for retail and distribution](https://www.datawise.pt/en/setores/retalho): Orders, stock and sales connected, so your team can look after customers.
+- [AI for clinics and healthcare](https://www.datawise.pt/en/setores/saude): Lighter admin work for the clinic, with your team always in control.
+- [AI for lawyers, with visible sources](https://www.datawise.pt/en/setores/juridico): Search across documents and case law, with the citation in view so you can check it.
 
 ## Services
 
-- [Predictive Models](https://www.datawise.pt/predictive-models): Models that anticipate trends and behaviors (churn, sales forecasting, preventive maintenance).
-- [Competitive Intelligence](https://www.datawise.pt/competitive-intelligence): Automated collection and analysis of competitor, market and public-sentiment data.
-- [Workflow Automation](https://www.datawise.pt/workflow-automation): Automated orchestration of complex cross-department processes.
-- [Operational Optimization](https://www.datawise.pt/operational-optimization): Route, team and resource optimization for operational efficiency.
+- [Workflow automation](https://www.datawise.pt/en/workflow-automation)
+- [Intelligent classification](https://www.datawise.pt/en/document-classification)
+- [Document structuring and normalisation](https://www.datawise.pt/en/information-normalization)
+- [Predictive models](https://www.datawise.pt/en/predictive-models)
+- [Operational optimisation](https://www.datawise.pt/en/operational-optimization)
+- [Competitive intelligence](https://www.datawise.pt/en/competitive-intelligence)
 
 ## Contact
 
@@ -28,4 +51,4 @@ in Portuguese (default) and English.
 
 ## Optional
 
-- [Sitemap](https://www.datawise.pt/sitemap.xml): Full list of indexable URLs.
+- [Sitemap](https://www.datawise.pt/sitemap.xml): Full list of pages.

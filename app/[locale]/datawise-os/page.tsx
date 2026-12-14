@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 import Link from 'next/link';
 import {setRequestLocale} from 'next-intl/server';
 import {getOsContent} from '@/lib/data/datawiseOs';
-import {buildAlternates} from '@/lib/seo';
+import {pageMetadata, searchDescription} from '@/lib/seo';
 import {localePath, modulePath, OS_PATH} from '../components/home/links';
 import CtaBand from '../components/pages/CtaBand';
 import InnerPage from '../components/pages/InnerPage';
@@ -14,12 +14,10 @@ interface PageProps {
   params: {locale: string};
 }
 
-export function generateMetadata({params}: PageProps): Metadata {
-  return {
-    title: 'DATAWISE OS',
-    description: getOsContent(params.locale).intro.lead,
-    alternates: buildAlternates(params.locale, OS_PATH)
-  };
+export function generateMetadata({params: {locale}}: PageProps): Metadata {
+  const {searchTitle, title, lead} = getOsContent(locale).intro;
+
+  return pageMetadata({locale, path: OS_PATH, title: searchTitle, description: searchDescription(title, lead)});
 }
 
 export default function OsPage({params: {locale}}: PageProps) {

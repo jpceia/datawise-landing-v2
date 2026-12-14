@@ -1,3 +1,4 @@
+import type {Metadata} from 'next';
 import {routing} from '@/i18n/routing';
 import ContactData from '@/lib/data/ContactData';
 
@@ -49,6 +50,30 @@ export function buildAlternates(currentLocale: string, path = '', locales?: read
   };
 }
 
+const OG_IMAGE = {url: '/images/og-default.png', width: 1200, height: 630};
+
+/** Metadata of every page except the articles, which have their own image and dates. */
+export function pageMetadata({locale, path = '', title, description}: {
+  locale: string;
+  path?: string;
+  title: string;
+  description: string;
+}): Metadata {
+  return {
+    title,
+    description,
+    alternates: buildAlternates(locale, path),
+    // Next.js replaces this whole block of the root layout, so the site name is repeated.
+    openGraph: {title, description, url: localizedUrl(locale, path), siteName: ContactData.general.companyName, images: [OG_IMAGE], type: 'website'},
+    twitter: {card: 'summary_large_image', title, description, images: [OG_IMAGE.url]}
+  };
+}
+
+/** Description for search results: the visible headline, without its markup, and the text under it. */
+export function searchDescription(headline: string, lead: string): string {
+  return `${headline.replace(/<[^>]+>/g, '')} ${lead}`;
+}
+
 /** Absolute URL of the brand logo used in structured data. */
 const LOGO_URL = `${SITE_URL}/images/web-app-manifest-512x512.png`;
 
@@ -56,12 +81,13 @@ const LOGO_URL = `${SITE_URL}/images/web-app-manifest-512x512.png`;
  * Organization schema for the brand. Reused across the site (one node is enough;
  * search engines deduplicate by `@id`).
  */
-export function organizationSchema() {
+export function organizationSchema(description?: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
     name: ContactData.general.companyName,
+    description,
     url: SITE_URL,
     logo: LOGO_URL,
     email: ContactData.general.email,
@@ -119,20 +145,17 @@ export function blogPostingSchema(params: {
   };
 }
 
-/**
- * `Service` schema list — one node per offering, each provided by the brand.
- * `items` are the localized service title/description pairs.
- */
-export function servicesSchema(locale: string, items: {name: string; description: string}[]) {
-  return items.map(item => ({
+/** Service schema for one offering, with its page when it has one. */
+export function serviceSchema(locale: string, service: {name: string; description: string; path?: string}) {
+  return {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: item.name,
-    description: item.description,
-    inLanguage: HREFLANG_BY_LOCALE[locale] ?? locale,
-    provider: {'@id': `${SITE_URL}/#organization`},
+    name: service.name,
+    description: service.description,
+    url: service.path && localizedUrl(locale, service.path),
+    provider: {'@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: ContactData.general.companyName, url: SITE_URL},
     areaServed: 'PT'
-  }));
+  };
 }
 
 /**
