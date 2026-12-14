@@ -1,4 +1,5 @@
 import {useTranslations} from 'next-intl';
+import ScrollDepthTracker from '../ScrollDepthTracker';
 import About from './About';
 import Approach from './Approach';
 import Closing from './Closing';
@@ -19,6 +20,7 @@ export default function HomeLanding() {
 
   return (
     <HomeRoot fontClassName={fontClassName}>
+      <ScrollDepthTracker />
       <a className={cx('skip')} href="#about">{t('skip')}</a>
       <HomeNav home="#top" links={links} />
       <main id="top">

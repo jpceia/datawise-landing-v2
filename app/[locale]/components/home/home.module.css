@@ -224,16 +224,14 @@
 /* ---------- Footer ---------- */
 .root .foot { background: var(--ink); color: #c3cbe0; }
 /* The link columns take their own width, so the space between them is equal. */
-.root .foot-top { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 40px 32px; padding: 48px 0 64px; }
-.root .foot-brand { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px 48px; padding: 72px 0 40px; border-bottom: 1px solid var(--line-dark); }
-.root .foot-brand img { width: 260px; height: auto; }
-.root .foot-brand p { font-family: var(--display); font-size: 21px; line-height: 1.35; color: #fff; letter-spacing: -.01em; }
+.root .foot-top { display: grid; grid-template-columns: minmax(0, 1fr) repeat(4, auto); gap: 40px clamp(32px, 3.6vw, 56px); padding: 72px 0; border-top: 1px solid var(--line-dark); }
+.root .foot-brand img { width: 240px; max-width: 100%; height: auto; }
+.root .foot-brand p { margin-top: 24px; max-width: 14em; font-family: var(--display); font-size: 21px; line-height: 1.35; color: #fff; letter-spacing: -.01em; }
 .root .foot-col { display: grid; gap: 12px; align-content: start; font-size: 15px; }
 .root .foot-col .eyebrow { margin-bottom: 8px; }
-.root .foot-split { display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; gap: 12px 40px; }
 .root .foot-col a { text-decoration: none; color: #c3cbe0; }
 .root .foot-col a:hover { color: #fff; }
-.root .foot-col span { color: #7f89a8; font-size: 14px; }
+.root .foot-col span { max-width: 160px; color: #7f89a8; font-size: 14px; line-height: 1.4; }
 .root .funding { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px 32px; padding: 28px 0; }
 .root .funding img { display: block; max-width: 100%; }
 .root .funding-prr { width: 390px; height: auto; }
@@ -261,7 +259,9 @@
   .root .problem:nth-child(2n) { border-right: 0; }
   .root .problem:nth-last-child(-n + 3) { border-bottom: 1px solid var(--line); }
   .root .problem:nth-last-child(-n + 2) { border-bottom: 0; }
-  .root .foot-split { grid-template-rows: none; grid-auto-flow: row; }
+  .root .foot-top { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 24px; }
+  .root .foot-brand { grid-column: 1 / -1; }
+  .root .foot-brand p { max-width: none; }
 }
 
 /* ---------- Portrait hero (same rules as version C) ---------- */
@@ -306,9 +306,7 @@
   .root details p { padding-right: 0; }
   .root .closing { grid-template-columns: 1fr; }
   .root .closing-art { order: -1; margin: -24px auto -8px; width: min(84vw, 420px); }
-  .root .foot-brand { padding: 56px 0 32px; }
-  .root .foot-brand img { width: 220px; }
-  .root .foot-top { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+  .root .foot-top { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 56px 0; }
   .root .about { padding-bottom: 40px; }
   .root .solutions { padding-top: 56px; }
 }
