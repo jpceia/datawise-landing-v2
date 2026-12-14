@@ -1,12 +1,9 @@
 import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
-import type {BlogEntry} from '@/types/sanity';
-import {getPosts} from '@/lib/sanity/client';
+import {getArticles} from '@/lib/articles';
 import {buildAlternates, localizedUrl, organizationSchema} from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 import BlogIndex from './BlogIndex';
-
-export const revalidate = 3600;
 
 const OG_IMAGE = '/images/og-default.png';
 
@@ -35,21 +32,13 @@ export async function generateMetadata({params}: {params: {locale: string}}): Pr
   };
 }
 
-export default async function BlogIndexPage({params}: {params: {locale: string}}) {
+export default function BlogIndexPage({params}: {params: {locale: string}}) {
   setRequestLocale(params.locale);
-
-  let posts: BlogEntry[];
-  try {
-    posts = await getPosts();
-  } catch (error) {
-    console.error('Error fetching blog data:', error);
-    posts = [];
-  }
 
   return (
     <>
       <JsonLd data={organizationSchema()} />
-      <BlogIndex posts={posts} />
+      <BlogIndex articles={getArticles(params.locale)} />
     </>
   );
 }

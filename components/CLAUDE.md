@@ -33,6 +33,3 @@ Interactive 3D WebGL globe (Three.js + React Three Fiber).
 
 ## ContactButton.tsx
 Opens the shared ContactModal (provided by `ContactModalProvider` in the locale layout). The modal offers both "contact me" (HubSpot form) and "schedule a meeting" (HubSpot + Calendly popup with prefilled name/email).
-
-## PortableTextContent.tsx
-Sanity Portable Text renderer for blog posts.

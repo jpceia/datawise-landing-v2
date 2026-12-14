@@ -23,3 +23,9 @@ export const SERVICE_PATHS = [
 export function localePath(locale: string, path = ''): string {
   return locale === routing.defaultLocale ? path || '/' : `/${locale}${path}`;
 }
+
+/** Path of an article or legal text: in the visitor's language when translated, otherwise in Portuguese. */
+export function articlePath(locale: string, path: string): string {
+  const translated = (process.env.TRANSLATED_ARTICLES ?? '').split(' ');
+  return translated.includes(`/${locale}${path}`) ? localePath(locale, path) : path;
+}

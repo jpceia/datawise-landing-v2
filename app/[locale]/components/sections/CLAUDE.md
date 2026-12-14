@@ -15,7 +15,7 @@ Value proposition section with 3 benefit cards.
 6 ServiceCard components in responsive 3-column grid. Light gray background. Uses `Services.items[]` translations array.
 
 ## SuccessCases.tsx
-Case study carousel with stats, tags, and blog links. Images from Sanity CDN.
+Case study carousel with stats, tags, and blog links. Images are the article covers.
 
 ## OurProcess.tsx
 Step-by-step methodology/process section.

@@ -4,7 +4,7 @@ import {useLocale, useTranslations} from 'next-intl';
 import SectionHead from './SectionHead';
 import {cx} from './cx';
 import {GlyphName, glyphSVG} from './isoGlyphs';
-import {localePath, SERVICE_PATHS} from './links';
+import {articlePath, SERVICE_PATHS} from './links';
 
 interface Problem {
   title: string;
@@ -29,7 +29,7 @@ export default function Problems() {
             <Link
               key={SERVICE_PATHS[i]}
               className={cx('problem reveal')}
-              href={localePath(locale, SERVICE_PATHS[i])}
+              href={articlePath(locale, SERVICE_PATHS[i])}
               style={{'--delay': `${(i % 3) * 0.09}s`} as CSSProperties}
             >
               <div className={cx('problem-top')}>

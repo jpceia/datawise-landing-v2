@@ -2,18 +2,18 @@
 
 import {useState} from 'react';
 import {useTranslations} from 'next-intl';
-import type {BlogEntry} from '@/types/sanity';
+import type {ArticleSummary} from '@/lib/articles';
 import {PostCard, useCategoryName} from '../components/pages/PostCard';
 import {pageCx} from '../components/pages/pageCx';
 
 /** Articles with a filter by category. */
-export default function PostGrid({posts}: {posts: BlogEntry[]}) {
+export default function PostGrid({articles}: {articles: ArticleSummary[]}) {
   const t = useTranslations('Blog');
   const categoryName = useCategoryName();
   const [wanted, setWanted] = useState('');
-  const categories = posts
-    .map(post => post.category ?? '')
-    .filter((name, i, all) => name && all.indexOf(name) === i)
+  const categories = articles
+    .map(({category}) => category)
+    .filter((name, i, all) => all.indexOf(name) === i)
     .sort();
 
   return (
@@ -26,7 +26,7 @@ export default function PostGrid({posts}: {posts: BlogEntry[]}) {
         ))}
       </div>
       <div className={pageCx('posts')}>
-        {posts.filter(post => !wanted || post.category === wanted).map(post => <PostCard key={post._id} post={post} />)}
+        {articles.filter(({category}) => !wanted || category === wanted).map(article => <PostCard key={article.slug} article={article} />)}
       </div>
     </>
   );

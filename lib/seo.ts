@@ -27,23 +27,25 @@ export function localizedUrl(locale: string, path = ''): string {
   return `${SITE_URL}${prefix}${normalizedPath}`;
 }
 
-/**
- * Produces the `alternates` block (canonical + hreflang languages + x-default)
- * for a page at the given path, for the given current locale.
- */
-export function buildAlternates(currentLocale: string, path = '') {
+/** hreflang languages + x-default for a path, in the locales where the page exists. */
+export function languageAlternates(path = '', locales: readonly string[] = routing.locales) {
   const languages: Record<string, string> = {};
 
-  for (const locale of routing.locales) {
+  for (const locale of locales) {
     languages[HREFLANG_BY_LOCALE[locale] ?? locale] = localizedUrl(locale, path);
   }
 
   // x-default points search engines to the default-locale version.
   languages['x-default'] = localizedUrl(routing.defaultLocale, path);
 
+  return languages;
+}
+
+/** Produces the `alternates` block (canonical + languages) for a page in the given locale. */
+export function buildAlternates(currentLocale: string, path = '', locales?: readonly string[]) {
   return {
     canonical: localizedUrl(currentLocale, path),
-    languages
+    languages: languageAlternates(path, locales)
   };
 }
 
@@ -89,16 +91,18 @@ export function websiteSchema(locale: string) {
 }
 
 /**
- * BlogPosting schema for an article. The Sanity model has no author field, so
- * the organization is used as both author and publisher.
+ * BlogPosting schema for an article. The organization is used as both author
+ * and publisher.
  */
 export function blogPostingSchema(params: {
   locale: string;
   url: string;
   title: string;
   description?: string;
+  /** Site path of the image. */
   image?: string;
   publishedAt: string;
+  updatedAt?: string;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -106,9 +110,9 @@ export function blogPostingSchema(params: {
     mainEntityOfPage: {'@type': 'WebPage', '@id': params.url},
     headline: params.title,
     description: params.description,
-    image: params.image ? [params.image] : undefined,
+    image: params.image ? [`${SITE_URL}${params.image}`] : undefined,
     datePublished: params.publishedAt,
-    dateModified: params.publishedAt,
+    dateModified: params.updatedAt ?? params.publishedAt,
     inLanguage: HREFLANG_BY_LOCALE[params.locale] ?? params.locale,
     author: {'@id': `${SITE_URL}/#organization`},
     publisher: {'@id': `${SITE_URL}/#organization`}

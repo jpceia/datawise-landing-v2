@@ -2,15 +2,14 @@
 
 Shared utilities, data, and integrations.
 
-## /sanity/client.ts
-Sanity CMS client and query helpers:
-- `getPosts()` - fetch post listings
-- `getPostBySlug()` - single post metadata
-- `getFullPostBySlug()` - post with body
-- `getAllPostSlugs()` - for static paths
+## /articles.ts
+Reads the articles in `content/blog/` and checks their headers; a wrong header stops the build.
+- `getArticles(locale)` - summaries, newest first, in Portuguese when there is no translation
+- `getArticle(slug, locale)` - one article with its body, or null
+- `getArticleLocales(slug)` - languages an article is written in
 
-## /sanity/sourceFixes.ts
-Corrections to broken source links in articles, applied by `getFullPostBySlug()`. Delete an entry once the article is corrected in Sanity.
+## /articleFiles.js
+Lists the article files. Plain JavaScript because `next.config.js` uses it for the redirects.
 
 ## /hooks/useScrollTracking.ts
 Analytics hooks for scroll depth tracking:

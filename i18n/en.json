@@ -384,8 +384,6 @@
     "intro": "Guides, examples by sector and case studies on data and artificial intelligence in business.",
     "breadcrumbHome": "Home",
     "readMore": "Read article",
-    "noResults": "No articles right now",
-    "noResultsDescription": "The articles could not be loaded. Please try again later.",
     "readingTime": "min read",
     "ctaTitle": "Want to apply this <accent>in your company?</accent>",
     "ctaDescription": "Book a free assessment with one of our specialists.",
@@ -403,7 +401,7 @@
     "linkCopied": "Link copied",
     "copyFailed": "Copy the address from the bar",
     "related": "Keep reading",
-    "portugueseOnly": "This text is only available in Portuguese.",
+    "inPortuguese": "In Portuguese",
     "indexCtaTitle": "Do you recognise your company <accent>in any of these topics?</accent>",
     "indexCtaText": "We start with a free assessment: a 30-minute meeting to listen to your case and tell you where it is worth starting."
   },

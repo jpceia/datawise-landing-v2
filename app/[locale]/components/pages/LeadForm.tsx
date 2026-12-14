@@ -5,7 +5,7 @@ import Link from 'next/link';
 import {useLocale, useTranslations} from 'next-intl';
 import {sendGTMEvent} from '@next/third-parties/google';
 import {EMPTY_LEAD, LeadData, LeadErrors, submitLead, validateLead} from '@/lib/leadForm';
-import {localePath} from '../home/links';
+import {articlePath} from '../home/links';
 import {pageCx} from './pageCx';
 
 type Status = 'idle' | 'submitting' | 'success' | 'error';
@@ -94,7 +94,7 @@ export default function LeadForm({sector}: {sector: string}) {
             {status === 'submitting' ? t('submitting') : page('submit')}
           </button>
           <p className={pageCx('note')}>
-            {page('privacy')} <Link href={localePath(locale, '/privacy-policy')}>{shared('privacyPolicy')}</Link>.
+            {page('privacy')} <Link href={articlePath(locale, '/privacy-policy')}>{shared('privacyPolicy')}</Link>.
           </p>
         </div>
       </form>

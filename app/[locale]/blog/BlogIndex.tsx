@@ -1,5 +1,5 @@
 import {useTranslations} from 'next-intl';
-import type {BlogEntry} from '@/types/sanity';
+import type {ArticleSummary} from '@/lib/articles';
 import CtaBand from '../components/pages/CtaBand';
 import InnerPage from '../components/pages/InnerPage';
 import PageHead from '../components/pages/PageHead';
@@ -8,9 +8,9 @@ import {pageCx} from '../components/pages/pageCx';
 import PostGrid from './PostGrid';
 
 /** The newest article large, then the others. */
-export default function BlogIndex({posts}: {posts: BlogEntry[]}) {
+export default function BlogIndex({articles}: {articles: ArticleSummary[]}) {
   const t = useTranslations('Blog');
-  const [lead, ...others] = posts;
+  const [lead, ...others] = articles;
 
   return (
     <InnerPage current="blog">
@@ -19,17 +19,8 @@ export default function BlogIndex({posts}: {posts: BlogEntry[]}) {
       </PageHead>
       <section className={pageCx('section')} data-theme="light">
         <div className={pageCx('wrap')}>
-          {lead ? (
-            <>
-              <FeaturedPost post={lead} />
-              <PostGrid posts={others} />
-            </>
-          ) : (
-            <div className={pageCx('empty')}>
-              <h2>{t('noResults')}</h2>
-              <p>{t('noResultsDescription')}</p>
-            </div>
-          )}
+          <FeaturedPost article={lead} />
+          <PostGrid articles={others} />
         </div>
       </section>
       <CtaBand title={t.raw('indexCtaTitle')} text={t('indexCtaText')} />

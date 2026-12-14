@@ -342,8 +342,6 @@
     "intro": "Guías, ejemplos por sector y casos sobre datos e inteligencia artificial en las empresas.",
     "breadcrumbHome": "Inicio",
     "readMore": "Leer artículo",
-    "noResults": "No hay artículos por ahora",
-    "noResultsDescription": "No se han podido cargar los artículos. Inténtelo de nuevo más tarde.",
     "readingTime": "min de lectura",
     "ctaTitle": "¿Quiere aplicar esto <accent>en su empresa?</accent>",
     "ctaDescription": "Reserve un diagnóstico gratuito con uno de nuestros especialistas.",
@@ -361,7 +359,7 @@
     "linkCopied": "Enlace copiado",
     "copyFailed": "Copie la dirección de la barra",
     "related": "Siga leyendo",
-    "portugueseOnly": "Texto disponible solo en portugués.",
+    "inPortuguese": "En portugués",
     "indexCtaTitle": "¿Reconoce a su empresa <accent>en alguno de estos temas?</accent>",
     "indexCtaText": "Empezamos con un diagnóstico gratuito: una reunión de 30 minutos para escuchar su caso y decirle por dónde vale la pena empezar."
   },

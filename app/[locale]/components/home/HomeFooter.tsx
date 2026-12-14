@@ -6,7 +6,7 @@ import {getOsContent} from '@/lib/data/datawiseOs';
 import {SECTORS} from '@/lib/data/sectors';
 import {showEmpreendeXXI} from '@/lib/featureFlags';
 import {cx} from './cx';
-import {localePath, modulePath, OS_PATH, sectorPath} from './links';
+import {articlePath, localePath, modulePath, OS_PATH, sectorPath} from './links';
 
 /** `home` is the address of the landing page, empty on the landing itself. */
 export default function HomeFooter({home = ''}: {home?: string}) {
@@ -59,8 +59,8 @@ export default function HomeFooter({home = ''}: {home?: string}) {
           <div className={cx('foot-legal')}>
             <span>© {new Date().getFullYear()} DATAWISE. {shared('allRightsReserved')}</span>
             <nav aria-label={t('legal')}>
-              <Link href={localePath(locale, '/privacy-policy')}>{shared('links.privacyPolicy')}</Link>
-              <Link href={localePath(locale, '/terms-of-use')}>{shared('links.termsOfUse')}</Link>
+              <Link href={articlePath(locale, '/privacy-policy')}>{shared('links.privacyPolicy')}</Link>
+              <Link href={articlePath(locale, '/terms-of-use')}>{shared('links.termsOfUse')}</Link>
               <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener noreferrer">{shared('links.complaintsBook')}</a>
               <a href="/voucher-startups-12318.pdf" target="_blank" rel="noopener noreferrer">{shared('links.projectSheet')}</a>
             </nav>

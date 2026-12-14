@@ -149,9 +149,6 @@
   .scope .prose { font-size: 17px; }
 }
 
-.scope .article-note { display: inline-block; margin-top: 22px; font-size: 14px; color: var(--muted-dark); }
-.scope .empty { padding: 40px 0; }
-.scope .empty p { margin-top: 12px; color: var(--muted); }
 .scope .document { max-width: 760px; padding-top: clamp(96px, 9vw, 136px); padding-bottom: clamp(72px, 8vw, 120px); }
 .scope .prose h4 { font: 600 18px/1.35 var(--display); color: var(--navy); margin-top: 30px; }
 .scope .prose figure { margin-top: 32px; }
