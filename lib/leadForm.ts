@@ -17,6 +17,8 @@ export const EMPTY_LEAD: LeadData = {name: '', company: '', email: '', phone: ''
 
 export const hasLeadForm = Boolean(HUBSPOT_PORTAL_ID && HUBSPOT_FORM_ID);
 
+export const isValidEmail = (email: string) => EMAIL_REGEX.test(email.trim());
+
 /** `t` translates the `ContactForm` namespace. */
 export function validateLead(
   form: LeadData,

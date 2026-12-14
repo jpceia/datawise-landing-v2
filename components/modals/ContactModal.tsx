@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { useRef, useState, FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { sendGTMEvent } from "@next/third-parties/google";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
@@ -9,6 +9,7 @@ import { ensureCalendlyLoaded } from "@/lib/calendly";
 import {
   EMPTY_LEAD,
   hasLeadForm,
+  isValidEmail,
   LeadData,
   LeadErrors,
   submitLead,
@@ -35,10 +36,20 @@ export default function ContactModal({
   const [errors, setErrors] = useState<LeadErrors>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
 
+  const lastPartialEmail = useRef("");
+
   const calendlyUrl = process.env.NEXT_PUBLIC_CALENDLY_URL || "";
 
   if (!enabled || !hasLeadForm) {
     return null;
+  }
+
+  /** Counts visitors who fill in their email, once per address. The address itself is not sent. */
+  function trackPartialLead() {
+    const email = form.email.trim();
+    if (!isValidEmail(email) || email === lastPartialEmail.current) return;
+    lastPartialEmail.current = email;
+    sendGTMEvent({ event: "lead_partial", value: 1 });
   }
 
   async function handleContactSubmit(e: FormEvent) {
@@ -168,6 +179,7 @@ export default function ContactModal({
                     type="email"
                     value={form.email}
                     onChange={(e) => handleChange("email", e.target.value)}
+                    onBlur={trackPartialLead}
                     className={inputClass("email")}
                   />
                 </Field>
