@@ -1,11 +1,16 @@
 'use client';
 
 import {useEffect, useRef, useState} from 'react';
-import {useTranslations} from 'next-intl';
+import Link from 'next/link';
+import {useLocale, useTranslations} from 'next-intl';
 import Dissolve from './Dissolve';
 import SectionHead from './SectionHead';
 import {cx} from './cx';
+import {localePath, modulePath} from './links';
 import {BoardLabels, startMethodBoard} from './methodBoard';
+
+/** Module page of each chip in the DATAWISE OS step, in order. Inventory has no page yet. */
+const CHIP_MODULES = ['clientes-propostas', 'concursos', 'operacoes', 'documentos', null, 'recrutamento', 'financeiro', 'assistentes'];
 
 interface Step {
   name: string;
@@ -20,6 +25,7 @@ interface Step {
 export default function Approach() {
   const t = useTranslations('Home.approach');
   const steps = t.raw('steps') as Step[];
+  const locale = useLocale();
   const canvas = useRef<HTMLCanvasElement>(null);
   const list = useRef<HTMLOListElement>(null);
   const board = useRef<ReturnType<typeof startMethodBoard> | null>(null);
@@ -31,10 +37,12 @@ export default function Approach() {
   }, [t]);
 
   useEffect(() => {
+    // Captured here: a scroll during a page change can still call `update` after the ref is cleared.
+    const items = Array.from(list.current!.children);
     const update = () => {
       const line = window.innerHeight * (window.innerWidth <= 720 ? 0.72 : 0.55);
       let next = 0;
-      Array.from(list.current!.children).forEach((step, i) => {
+      items.forEach((step, i) => {
         if (step.getBoundingClientRect().top < line) next = i;
       });
       board.current?.setStep(next);
@@ -78,7 +86,10 @@ export default function Approach() {
                   )}
                   {step.chips.length > 0 && (
                     <ul className={cx('chips')}>
-                      {step.chips.map(item => <li key={item}>{item}</li>)}
+                      {step.chips.map((item, j) => {
+                        const id = CHIP_MODULES[j];
+                        return <li key={item}>{id ? <Link href={localePath(locale, modulePath(id))}>{item}</Link> : item}</li>;
+                      })}
                     </ul>
                   )}
                 </div>

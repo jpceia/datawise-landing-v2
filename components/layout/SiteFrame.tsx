@@ -22,16 +22,20 @@ function isLandingPath(pathname: string): boolean {
   return pageSegments(pathname).length === 0;
 }
 
-/** The new home page brings its own header and footer. */
-function isNewHomePath(pathname: string): boolean {
-  return pageSegments(pathname).join('/') === 'nova-home';
+/** Pages still in the previous design. All the others bring their own header and footer. */
+const PREVIOUS_DESIGN = ['automacao-financeira', 'landing-cvs', 'landing-emails', 'landing-lex', 'lp', 'proposta-topo'];
+
+function hasOwnFrame(pathname: string): boolean {
+  const [first] = pageSegments(pathname);
+
+  return first !== undefined && PREVIOUS_DESIGN.indexOf(first) < 0;
 }
 
 export default function SiteFrame({children}: SiteFrameProps) {
   const pathname = usePathname();
   const isLandingPage = isLandingPath(pathname || '/');
 
-  if (isNewHomePath(pathname || '/')) {
+  if (hasOwnFrame(pathname || '/')) {
     return <>{children}</>;
   }
 

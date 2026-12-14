@@ -1,0 +1,1083 @@
+{
+  "ui": {
+    "example": "Illustrative example",
+    "modules": "Modules",
+    "module": "Module",
+    "seeModule": "View module",
+    "shared": "Included in every module",
+    "whatIs": "What is DATAWISE OS?",
+    "whatIsTitle": "Modules <accent>ready to use.</accent>",
+    "daily": "In day-to-day use",
+    "others": "Other modules",
+    "moduleEndTitle": "Want to see {name} <accent>with your own use case?</accent>"
+  },
+  "intro": {
+    "title": "One platform, <accent>the modules you need.</accent>",
+    "lead": "Switch on ready-to-use modules as you need them and see results sooner.",
+    "endTitle": "Want to see the platform <accent>with your own use case?</accent>",
+    "endText": "In a free assessment, we learn how your team works today and show you the modules that fit."
+  },
+  "shared": [
+    {
+      "title": "Everyone sees what they need",
+      "text": "Set roles by organisation and module: no access, view, edit or admin."
+    },
+    {
+      "title": "The modules work together",
+      "text": "Documents stay with the relevant client, tender or candidate, and status changes can trigger tasks."
+    },
+    {
+      "title": "Connect to your AI assistant",
+      "text": "Claude can look up information in Public Tenders, Clients and Proposals, Recruitment and Tasks, within each user's permissions."
+    }
+  ],
+  "modules": [
+    {
+      "id": "clientes-propostas",
+      "name": "Clients and Proposals",
+      "title": "Every proposal, <accent>from first contact to decision.</accent>",
+      "lead": "Companies, contacts and proposals in one place, with a record of what was said and what needs doing.",
+      "checks": [
+        "Companies and proposals by stage, in a list or on a board",
+        "Submission deadlines, proposals awaiting a reply and reasons for lost deals",
+        "A timeline of calls, meetings, emails and notes",
+        "Documents filed by company, person or proposal"
+      ],
+      "screen": {
+        "title": "Proposals",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Pipeline value",
+                "value": "€84,500"
+              },
+              {
+                "label": "Value won",
+                "value": "€132,000"
+              },
+              {
+                "label": "Win rate",
+                "value": "46%"
+              },
+              {
+                "label": "Submission deadlines",
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "kind": "board",
+            "lanes": [
+              {
+                "name": "In preparation",
+                "cards": [
+                  {
+                    "title": "Booking portal",
+                    "note": "Company A · €18,000"
+                  },
+                  {
+                    "title": "Sales dashboard",
+                    "note": "Company B · €7,500"
+                  }
+                ]
+              },
+              {
+                "name": "Sent",
+                "cards": [
+                  {
+                    "title": "Digital archive",
+                    "note": "Company C · €22,000"
+                  }
+                ]
+              },
+              {
+                "name": "In negotiation",
+                "cards": [
+                  {
+                    "title": "Stock forecasting",
+                    "note": "Company D · €24,000"
+                  },
+                  {
+                    "title": "Email triage",
+                    "note": "Company E · €13,000"
+                  }
+                ]
+              },
+              {
+                "name": "Won",
+                "cards": [
+                  {
+                    "title": "Invoice reading",
+                    "note": "Company F · €16,000"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From first contact <accent>to closing the deal.</accent>",
+        "steps": [
+          {
+            "title": "Add the company and proposal",
+            "text": "Record the source, sector, value and owner."
+          },
+          {
+            "title": "Log every interaction",
+            "text": "Calls, meetings, emails and notes go on the client's timeline."
+          },
+          {
+            "title": "Track your pipeline",
+            "text": "See submission deadlines, pipeline value, value won and win rate."
+          }
+        ],
+        "screen": {
+          "title": "Timeline · Company D",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Opportunity",
+                "Source: referral",
+                "Sector: industry"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Date",
+                "Type",
+                "Activity"
+              ],
+              "rows": [
+                [
+                  "02/12",
+                  {
+                    "tag": "Meeting",
+                    "tone": ""
+                  },
+                  "Requirements review with the warehouse team"
+                ],
+                [
+                  "05/12",
+                  {
+                    "tag": "Email",
+                    "tone": ""
+                  },
+                  "Sent the stock forecasting proposal"
+                ],
+                [
+                  "10/12",
+                  {
+                    "tag": "Call",
+                    "tone": "warn"
+                  },
+                  "Questions about timelines. Review phase 2."
+                ],
+                [
+                  "12/12",
+                  {
+                    "tag": "Note",
+                    "tone": ""
+                  },
+                  "Decision expected in January"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "concursos",
+      "name": "Public Tenders",
+      "title": "Find the right tenders <accent>before deadlines loom.</accent>",
+      "lead": "Find tender notices in the Diário da República (official gazette) and track each bid through to the outcome.",
+      "checks": [
+        "Search by CPV code, price, district, contracting authority and other criteria, and save your filters",
+        "Tender pipeline in a list or on a board, with notes and history",
+        "Market analysis by volume, contracting authority, CPV code and district",
+        "Import publicly available tender documents from acinGov, anoGov and Vortal"
+      ],
+      "screen": {
+        "title": "Upcoming tender deadlines",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Tenders tracked",
+                "value": "12"
+              },
+              {
+                "label": "Value at stake",
+                "value": "€1.4m"
+              },
+              {
+                "label": "Win rate",
+                "value": "38%"
+              },
+              {
+                "label": "Due within 7 days",
+                "value": "4"
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "head": [
+              "Tender",
+              "Contracting authority",
+              "Base price",
+              "Deadline"
+            ],
+            "rows": [
+              [
+                "Document management platform",
+                "Example Municipality",
+                "€140,000",
+                {
+                  "tag": "2 days",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "Data analysis services",
+                "Example Institute",
+                "€75,000",
+                {
+                  "tag": "5 days",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "Information system maintenance",
+                "Example Hospital",
+                "€210,000",
+                {
+                  "tag": "12 days",
+                  "tone": ""
+                }
+              ],
+              [
+                "Public services portal",
+                "Example Parish",
+                "€38,000",
+                {
+                  "tag": "19 days",
+                  "tone": ""
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From tender notice <accent>to outcome.</accent>",
+        "steps": [
+          {
+            "title": "Save your search criteria",
+            "text": "Choose the CPV codes, districts, prices and contracting authorities relevant to your business."
+          },
+          {
+            "title": "Add the tender to your pipeline",
+            "text": "Import the public documents, add notes and assign owners."
+          },
+          {
+            "title": "Track the tender to completion",
+            "text": "Review, costing, bid preparation, submission and outcome."
+          }
+        ],
+        "screen": {
+          "title": "Market · Last quarter",
+          "blocks": [
+            {
+              "kind": "kpis",
+              "items": [
+                {
+                  "label": "Notices published",
+                  "value": "486"
+                },
+                {
+                  "label": "Total published value",
+                  "value": "€92m"
+                },
+                {
+                  "label": "Contracting authorities",
+                  "value": "213"
+                }
+              ]
+            },
+            {
+              "kind": "chips",
+              "items": [
+                "Volume over time",
+                "Top contracting authorities",
+                "Top CPV codes",
+                "By district"
+              ]
+            },
+            {
+              "kind": "bars",
+              "items": [
+                {
+                  "label": "Sep",
+                  "height": 58
+                },
+                {
+                  "label": "Oct",
+                  "height": 76
+                },
+                {
+                  "label": "Nov",
+                  "height": 92
+                },
+                {
+                  "label": "Dec",
+                  "height": 64
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "operacoes",
+      "name": "Operations Management",
+      "title": "Know who's doing what, <accent>with which resources and when.</accent>",
+      "lead": "Schedule activities, teams, vehicles, rooms and equipment, and see each person's tasks.",
+      "checks": [
+        "Activities in a list, calendar, map or daily timeline",
+        "Alerts when a person or resource is double-booked",
+        "Tasks with a due date, priority and owner, linked to clients, tenders or candidates",
+        "Rules that create tasks when a record changes status"
+      ],
+      "screen": {
+        "title": "Today's schedule",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Today's activities",
+                "value": "9"
+              },
+              {
+                "label": "Available resources",
+                "value": "6/8"
+              },
+              {
+                "label": "Team members",
+                "value": "5"
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "head": [
+              "Time",
+              "Activity",
+              "Resource",
+              "Status"
+            ],
+            "rows": [
+              [
+                "09:00 – 10:30",
+                "Delivery · Company A",
+                "Van 2",
+                {
+                  "tag": "Completed",
+                  "tone": "ok"
+                }
+              ],
+              [
+                "10:00 – 12:00",
+                "Technical visit · Company B",
+                "Vehicle 1",
+                {
+                  "tag": "In progress",
+                  "tone": ""
+                }
+              ],
+              [
+                "11:30 – 12:30",
+                "Kick-off meeting",
+                "Room 1",
+                {
+                  "tag": "Confirmed",
+                  "tone": ""
+                }
+              ],
+              [
+                "14:00 – 17:00",
+                "Installation · Company C",
+                "Van 1",
+                {
+                  "tag": "Scheduled",
+                  "tone": "warn"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From scheduling <accent>to assigning follow-up tasks.</accent>",
+        "steps": [
+          {
+            "title": "Add resources, people and clients",
+            "text": "Record vehicles, rooms and equipment, along with your team's skills and working hours."
+          },
+          {
+            "title": "Schedule activities",
+            "text": "The platform alerts you to overlapping bookings."
+          },
+          {
+            "title": "Assign the remaining work",
+            "text": "Create tasks manually or using rules, with a due date and owner."
+          }
+        ],
+        "screen": {
+          "title": "Tasks",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Mine",
+                "All",
+                "Completed"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Task",
+                "Linked to",
+                "Priority",
+                "Due"
+              ],
+              "rows": [
+                [
+                  "Send revised proposal",
+                  "Company D",
+                  {
+                    "tag": "High",
+                    "tone": "warn"
+                  },
+                  "Today"
+                ],
+                [
+                  "Confirm tender documents",
+                  "Example Municipality",
+                  {
+                    "tag": "High",
+                    "tone": "warn"
+                  },
+                  "Tomorrow"
+                ],
+                [
+                  "Schedule interview",
+                  "Candidate 007",
+                  {
+                    "tag": "Medium",
+                    "tone": ""
+                  },
+                  "18/12"
+                ],
+                [
+                  "Review contract",
+                  "Company A",
+                  {
+                    "tag": "Low",
+                    "tone": "ok"
+                  },
+                  "22/12"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "documentos",
+      "name": "Document Management",
+      "title": "Ask your documents a question <accent>and see where the answer comes from.</accent>",
+      "lead": "Organise documents in collections and folders, and search their contents, including scans.",
+      "checks": [
+        "PDF, Word, PowerPoint, Excel, images and text, with support for scanned documents",
+        "Answers with citations you can check",
+        "Ask questions about Excel and CSV files in plain language",
+        "Temporary sharing links you can revoke"
+      ],
+      "screen": {
+        "title": "Collection · Contracts",
+        "blocks": [
+          {
+            "kind": "table",
+            "head": [
+              "Name",
+              "Type",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Maintenance contract 2026",
+                "PDF",
+                {
+                  "tag": "Ready",
+                  "tone": "ok"
+                }
+              ],
+              [
+                "Pricing addendum",
+                "DOCX",
+                {
+                  "tag": "Ready",
+                  "tone": "ok"
+                }
+              ],
+              [
+                "Scanned appendix",
+                "PDF",
+                {
+                  "tag": "Indexing",
+                  "tone": "warn"
+                }
+              ]
+            ]
+          },
+          {
+            "kind": "chat",
+            "messages": [
+              {
+                "who": "ask",
+                "text": "Which contracts expire in the next three months?",
+                "sources": []
+              },
+              {
+                "who": "answer",
+                "text": "One. The maintenance contract expires in March and renews for a year unless 60 days' notice is given.",
+                "sources": [
+                  "[1] Maintenance contract 2026, p. 4"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From a folder of files <accent>to an answer.</accent>",
+        "steps": [
+          {
+            "title": "Upload your documents",
+            "text": "Organise them in collections and folders. Scans are read automatically."
+          },
+          {
+            "title": "Ask and verify",
+            "text": "Answers show the document they came from."
+          },
+          {
+            "title": "Share what you need",
+            "text": "Use temporary links you can revoke."
+          }
+        ],
+        "screen": {
+          "title": "Data · Vendas.xlsx",
+          "blocks": [
+            {
+              "kind": "chat",
+              "messages": [
+                {
+                  "who": "ask",
+                  "text": "What were total sales by region last quarter?",
+                  "sources": []
+                },
+                {
+                  "who": "answer",
+                  "text": "The North led, followed by the Centre. The South had the lowest sales.",
+                  "sources": [
+                    "Vendas.xlsx"
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Region",
+                "Sales",
+                "Change"
+              ],
+              "rows": [
+                [
+                  "North",
+                  "€412,000",
+                  {
+                    "tag": "+8%",
+                    "tone": "ok"
+                  }
+                ],
+                [
+                  "Centre",
+                  "€298,000",
+                  {
+                    "tag": "+3%",
+                    "tone": "ok"
+                  }
+                ],
+                [
+                  "South",
+                  "€187,000",
+                  {
+                    "tag": "-4%",
+                    "tone": "warn"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recrutamento",
+      "name": "Recruitment",
+      "title": "Turn CVs into organised profiles <accent>and keep candidates easy to find.</accent>",
+      "lead": "Upload CVs, get structured candidate profiles and track applicants by vacancy.",
+      "checks": [
+        "Turn CVs in PDF, Word or image format into editable profiles",
+        "Search by skills, experience, education, language and location",
+        "Find and merge duplicate candidates",
+        "CV exported to PDF, complete or with personal details hidden"
+      ],
+      "screen": {
+        "title": "Vacancy · Data Analyst",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Candidates",
+                "value": "214"
+              },
+              {
+                "label": "Open vacancies",
+                "value": "4"
+              },
+              {
+                "label": "In progress",
+                "value": "17"
+              }
+            ]
+          },
+          {
+            "kind": "board",
+            "lanes": [
+              {
+                "name": "Screening",
+                "cards": [
+                  {
+                    "title": "Candidate 031",
+                    "note": "Python · SQL"
+                  },
+                  {
+                    "title": "Candidate 044",
+                    "note": "Excel · Power BI"
+                  }
+                ]
+              },
+              {
+                "name": "Contacted",
+                "cards": [
+                  {
+                    "title": "Candidate 019",
+                    "note": "SQL · dbt"
+                  }
+                ]
+              },
+              {
+                "name": "Interview",
+                "cards": [
+                  {
+                    "title": "Candidate 007",
+                    "note": "Python · Statistics"
+                  },
+                  {
+                    "title": "Candidate 012",
+                    "note": "BI · SQL"
+                  }
+                ]
+              },
+              {
+                "name": "Offer",
+                "cards": [
+                  {
+                    "title": "Candidate 003",
+                    "note": "Data · Cloud"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From application <accent>to hire.</accent>",
+        "steps": [
+          {
+            "title": "Upload CVs",
+            "text": "Each CV becomes a structured profile you can edit."
+          },
+          {
+            "title": "Find the candidates you need",
+            "text": "Search by skills, experience, language or location."
+          },
+          {
+            "title": "Manage the hiring process",
+            "text": "Track screening, contact, interviews, offers and decisions for each vacancy."
+          }
+        ],
+        "screen": {
+          "title": "Candidates",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Skill: SQL",
+                "Language: English",
+                "Location: Lisboa"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Candidate",
+                "Specialism",
+                "Status",
+                "Received"
+              ],
+              "rows": [
+                [
+                  "Candidate 007",
+                  "Data analysis",
+                  {
+                    "tag": "Available",
+                    "tone": "ok"
+                  },
+                  "04/12"
+                ],
+                [
+                  "Candidate 012",
+                  "Business Intelligence",
+                  {
+                    "tag": "Available",
+                    "tone": "ok"
+                  },
+                  "01/12"
+                ],
+                [
+                  "Candidate 019",
+                  "Data engineering",
+                  {
+                    "tag": "Hired",
+                    "tone": ""
+                  },
+                  "22/11"
+                ],
+                [
+                  "Candidate 031",
+                  "Data analysis",
+                  {
+                    "tag": "Unavailable",
+                    "tone": "warn"
+                  },
+                  "15/11"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "financeiro",
+      "name": "Financial Control",
+      "title": "From SAF-T <accent>to a dashboard that's easy to read.</accent>",
+      "lead": "Analyse finances using SAF-T accounting files, with support for accountancy firms that manage multiple clients.",
+      "checks": [
+        "Financial results, cash position, customers, VAT, staff and ratios",
+        "Trends across financial years",
+        "Sector benchmarks using data from Banco de Portugal",
+        "A read-only client page protected by an access code"
+      ],
+      "screen": {
+        "title": "Overview · Financial year 2025",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Turnover",
+                "value": "€1.28m"
+              },
+              {
+                "label": "EBITDA",
+                "value": "€186,000"
+              },
+              {
+                "label": "Profit for the period",
+                "value": "€112,000"
+              },
+              {
+                "label": "Cash position",
+                "value": "€240,000"
+              }
+            ]
+          },
+          {
+            "kind": "chips",
+            "items": [
+              "Monthly income",
+              "Expenses by category",
+              "Sector (BdP)",
+              "Audit"
+            ]
+          },
+          {
+            "kind": "bars",
+            "items": [
+              {
+                "label": "Jan",
+                "height": 46
+              },
+              {
+                "label": "Feb",
+                "height": 52
+              },
+              {
+                "label": "Mar",
+                "height": 61
+              },
+              {
+                "label": "Apr",
+                "height": 55
+              },
+              {
+                "label": "May",
+                "height": 68
+              },
+              {
+                "label": "Jun",
+                "height": 74
+              },
+              {
+                "label": "Jul",
+                "height": 79
+              },
+              {
+                "label": "Aug",
+                "height": 48
+              },
+              {
+                "label": "Sep",
+                "height": 72
+              },
+              {
+                "label": "Oct",
+                "height": 83
+              },
+              {
+                "label": "Nov",
+                "height": 88
+              },
+              {
+                "label": "Dec",
+                "height": 96
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From the accounting file <accent>to a conversation with your client.</accent>",
+        "steps": [
+          {
+            "title": "Upload the SAF-T accounting file",
+            "text": "Use one or more financial years per company."
+          },
+          {
+            "title": "Review the dashboard",
+            "text": "Financial results, cash position, VAT, staff, ratios and an audit of accounting entries."
+          },
+          {
+            "title": "Share with your client",
+            "text": "Your client uses an access code to open a read-only page."
+          }
+        ],
+        "screen": {
+          "title": "Sector comparison",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Financial year 2025",
+                "Source: Banco de Portugal",
+                "Same CAE activity code"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Ratio",
+                "Company",
+                "Sector"
+              ],
+              "rows": [
+                [
+                  "EBITDA margin",
+                  {
+                    "tag": "14.5%",
+                    "tone": "ok"
+                  },
+                  "11.2%"
+                ],
+                [
+                  "Equity ratio",
+                  {
+                    "tag": "38%",
+                    "tone": "ok"
+                  },
+                  "34%"
+                ],
+                [
+                  "Current ratio",
+                  {
+                    "tag": "1.2",
+                    "tone": "warn"
+                  },
+                  "1.5"
+                ],
+                [
+                  "Average collection period",
+                  {
+                    "tag": "71 days",
+                    "tone": "warn"
+                  },
+                  "58 days"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "assistentes",
+      "name": "On-demand Assistants",
+      "title": "An assistant <accent>for every area of expertise.</accent>",
+      "lead": "Build assistants around your documents and set their tone and instructions. The legal assistant is ready to use.",
+      "checks": [
+        "Set up assistants using a document collection and sample questions",
+        "A legal assistant for Portuguese legislation and case law",
+        "Answers with cited sources",
+        "Private, searchable conversation history"
+      ],
+      "screen": {
+        "title": "Legal assistant",
+        "blocks": [
+          {
+            "kind": "chips",
+            "items": [
+              "Sources: legislation and judgments",
+              "Style: concise",
+              "Effort: medium"
+            ]
+          },
+          {
+            "kind": "chat",
+            "messages": [
+              {
+                "who": "ask",
+                "text": "Which recent rulings deal with the expiry of a tenancy agreement?",
+                "sources": []
+              },
+              {
+                "who": "answer",
+                "text": "I found three relevant rulings. The most recent summarises the criteria the court applied and refers to the rules in the Civil Code.",
+                "sources": [
+                  "[1] Judgment (example)",
+                  "[2] Civil Code"
+                ]
+              },
+              {
+                "who": "ask",
+                "text": "Summarise the first ruling in five lines.",
+                "sources": []
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "From your documents <accent>to an assistant.</accent>",
+        "steps": [
+          {
+            "title": "Choose the documents",
+            "text": "Use one collection per area, such as HR, quality or sales."
+          },
+          {
+            "title": "Decide how it answers",
+            "text": "Set the tone, instructions and sample questions."
+          },
+          {
+            "title": "Let your team ask questions",
+            "text": "They can check the sources behind each answer."
+          }
+        ],
+        "screen": {
+          "title": "Assistants",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Assistant",
+                "Collection",
+                "Tone"
+              ],
+              "rows": [
+                [
+                  "Internal policies",
+                  "Human Resources",
+                  "Accessible"
+                ],
+                [
+                  "Procedures",
+                  "Quality",
+                  "Concise"
+                ],
+                [
+                  "Sales support",
+                  "Proposals",
+                  "Formal"
+                ]
+              ]
+            },
+            {
+              "kind": "chips",
+              "items": [
+                "How do I book annual leave?",
+                "What's the returns procedure?",
+                "What references do we have in this sector?"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "turismo": {
+    "title": "Menos tareas repetidas, <accent>más tiempo para quien le visita.</accent>",
+    "lead": "Solicitudes, reservas e indicadores en un mismo lugar, para que el equipo se dedique a la acogida.",
+    "examples": [
+      {
+        "title": "Itinerarios por chat",
+        "text": "El visitante dice lo que busca y recibe sugerencias a partir de su oferta."
+      },
+      {
+        "title": "Respuesta a solicitudes",
+        "text": "Correos de reservas y grupos leídos y derivados, con una propuesta de respuesta para revisar."
+      },
+      {
+        "title": "Indicadores en un solo panel",
+        "text": "Ocupación, ingresos y canales de venta juntos, sin unir hojas de cálculo."
+      }
+    ]
+  },
+  "financeiro": {
+    "title": "Menos asientos a mano, <accent>más tiempo para analizar.</accent>",
+    "lead": "Documentos leídos y validados, y cuentas que se entienden a tiempo para decidir.",
+    "examples": [
+      {
+        "title": "Lectura de facturas",
+        "text": "Datos extraídos y validados, listos para contabilizar. Las excepciones quedan para el equipo."
+      },
+      {
+        "title": "Del SAF-T al panel",
+        "text": "Resultados, tesorería y ratios a partir del fichero contable portugués que ya genera."
+      },
+      {
+        "title": "Conciliación de documentos",
+        "text": "Facturas, pedidos y pagos cruzados, con las diferencias señaladas."
+      }
+    ]
+  },
+  "transportes": {
+    "title": "Cada viaje planificado, <accent>cada coste a la vista.</accent>",
+    "lead": "Rutas, flota y documentos de transporte conectados, para decidir con los números del día.",
+    "examples": [
+      {
+        "title": "Planificación de rutas",
+        "text": "Sugerencias que tienen en cuenta horarios, capacidad y distancia."
+      },
+      {
+        "title": "Costes de la flota",
+        "text": "Combustible, mantenimiento y peajes por vehículo en un solo panel."
+      },
+      {
+        "title": "Documentos de transporte",
+        "text": "Albaranes y justificantes de entrega leídos y asociados al servicio correcto."
+      }
+    ]
+  },
+  "administracao-publica": {
+    "title": "Cada solicitud en el servicio correcto, <accent>y su equipo decide.</accent>",
+    "lead": "Menos tiempo derivando y buscando, más tiempo para responder a los ciudadanos.",
+    "examples": [
+      {
+        "title": "Clasificación de solicitudes y quejas",
+        "text": "Por asunto y urgencia, validada por quien conoce el servicio."
+      },
+      {
+        "title": "Búsqueda en documentos",
+        "text": "Reglamentos, actas y expedientes consultados en lenguaje corriente, con la fuente indicada."
+      },
+      {
+        "title": "Indicadores de servicio",
+        "text": "Volúmenes, plazos y asuntos más frecuentes en un solo panel."
+      }
+    ]
+  },
+  "construcao": {
+    "title": "Presupuestar más rápido, <accent>con lo aprendido en obra.</accent>",
+    "lead": "El histórico de presupuestos, ofertas y obras ayuda en la próxima licitación.",
+    "examples": [
+      {
+        "title": "Presupuestos a partir del histórico",
+        "text": "Partidas y precios de obras anteriores sugeridos para cada medición."
+      },
+      {
+        "title": "Comparación de ofertas",
+        "text": "Ofertas de proveedores en la misma tabla, con omisiones y diferencias señaladas."
+      },
+      {
+        "title": "Documentación de obra",
+        "text": "Contratos, planos y actas organizados y fáciles de consultar."
+      }
+    ]
+  },
+  "industria": {
+    "title": "Producir con los datos <accent>que su ERP ya tiene.</accent>",
+    "lead": "Planificación, stock y compras apoyados en el histórico, en lugar de hojas de cálculo sueltas.",
+    "examples": [
+      {
+        "title": "Planificación de la producción",
+        "text": "Órdenes y recursos organizados a partir de los datos del ERP."
+      },
+      {
+        "title": "Previsión de stock y compras",
+        "text": "Necesidades estimadas a partir del consumo y de los pedidos."
+      },
+      {
+        "title": "Registro de pedidos",
+        "text": "Pedidos que llegan por correo o PDF preparados para entrar en el ERP."
+      }
+    ]
+  },
+  "retalho": {
+    "title": "Del pedido a la reposición, <accent>sin volver a teclear.</accent>",
+    "lead": "Pedidos, stock y ventas conectados, para que el equipo atienda a los clientes.",
+    "examples": [
+      {
+        "title": "Pedidos en el ERP",
+        "text": "Solicitudes recibidas por correo y WhatsApp interpretadas y listas para confirmar."
+      },
+      {
+        "title": "Reposición sugerida",
+        "text": "Cantidades propuestas por tienda o almacén a partir de las ventas."
+      },
+      {
+        "title": "Ventas por producto y cliente",
+        "text": "Márgenes, rotación y tendencias en un solo panel."
+      }
+    ]
+  },
+  "saude": {
+    "title": "Menos llamadas, <accent>más tiempo para los pacientes.</accent>",
+    "lead": "La parte administrativa de la clínica más ligera, con el equipo siempre al mando.",
+    "examples": [
+      {
+        "title": "Reserva de citas",
+        "text": "Solicitudes respondidas y horarios confirmados automáticamente."
+      },
+      {
+        "title": "Confirmaciones y recordatorios",
+        "text": "Mensajes antes de la cita y huecos reaprovechados cuando hay cancelaciones."
+      },
+      {
+        "title": "Documentos administrativos",
+        "text": "Volantes, facturas y formularios leídos y archivados en el expediente correcto."
+      }
+    ]
+  },
+  "juridico": {
+    "title": "Encontrar la respuesta, <accent>y mostrar la fuente.</accent>",
+    "lead": "Búsqueda en documentos y jurisprudencia, con la cita a la vista para comprobarla.",
+    "examples": [
+      {
+        "title": "Búsqueda con fuente citada",
+        "text": "Preguntas en lenguaje corriente sobre legislación, sentencias y sus propios documentos."
+      },
+      {
+        "title": "Revisión de contratos",
+        "text": "Cláusulas, plazos y diferencias entre versiones señalados para su análisis."
+      },
+      {
+        "title": "Archivo organizado",
+        "text": "Escritos y documentos clasificados por cliente y expediente."
+      }
+    ]
+  }
+}

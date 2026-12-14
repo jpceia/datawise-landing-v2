@@ -1,10 +1,10 @@
 import type {Metadata} from 'next';
-import {getTranslations} from 'next-intl/server';
+import {getTranslations, setRequestLocale} from 'next-intl/server';
 import type {BlogEntry} from '@/types/sanity';
 import {getPosts} from '@/lib/sanity/client';
 import {buildAlternates, localizedUrl, organizationSchema} from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
-import BlogIndexPageClient from './BlogIndexPageClient';
+import BlogIndex from './BlogIndex';
 
 export const revalidate = 3600;
 
@@ -35,7 +35,9 @@ export async function generateMetadata({params}: {params: {locale: string}}): Pr
   };
 }
 
-export default async function BlogIndexPage() {
+export default async function BlogIndexPage({params}: {params: {locale: string}}) {
+  setRequestLocale(params.locale);
+
   let posts: BlogEntry[];
   try {
     posts = await getPosts();
@@ -47,7 +49,7 @@ export default async function BlogIndexPage() {
   return (
     <>
       <JsonLd data={organizationSchema()} />
-      <BlogIndexPageClient posts={posts} />
+      <BlogIndex posts={posts} />
     </>
   );
 }

@@ -1,0 +1,1083 @@
+{
+  "ui": {
+    "example": "Exemplo ilustrativo",
+    "modules": "Módulos",
+    "module": "Módulo",
+    "seeModule": "Ver o módulo",
+    "shared": "Comum a todos os módulos",
+    "whatIs": "O que é o DATAWISE OS",
+    "whatIsTitle": "Módulos <accent>prontos a usar.</accent>",
+    "daily": "No dia a dia",
+    "others": "Outros módulos",
+    "moduleEndTitle": "Quer ver {name} <accent>com o seu caso?</accent>"
+  },
+  "intro": {
+    "title": "Uma plataforma, <accent>os módulos de que precisa.</accent>",
+    "lead": "Módulos já construídos, que liga conforme precisa, para ver resultados mais cedo.",
+    "endTitle": "Quer ver a plataforma <accent>com o seu caso?</accent>",
+    "endText": "Num diagnóstico gratuito percebemos como trabalham hoje e mostramos os módulos que fazem sentido."
+  },
+  "shared": [
+    {
+      "title": "Cada pessoa vê o que deve",
+      "text": "Perfis de acesso por organização e por módulo: sem acesso, consulta, edição ou administração."
+    },
+    {
+      "title": "Os módulos falam entre si",
+      "text": "Os documentos ficam junto do cliente, do concurso ou do candidato, e as tarefas nascem das mudanças de estado."
+    },
+    {
+      "title": "Ligação ao seu assistente de IA",
+      "text": "O Claude pode consultar Concursos, Clientes e Propostas, Recrutamento e Tarefas, com as permissões de cada utilizador."
+    }
+  ],
+  "modules": [
+    {
+      "id": "clientes-propostas",
+      "name": "Clientes e Propostas",
+      "title": "Cada proposta, <accent>do primeiro contacto à decisão.</accent>",
+      "lead": "Empresas, contactos e propostas no mesmo sítio, com o que foi dito e o que falta fazer.",
+      "checks": [
+        "Empresas e propostas por etapa, em lista ou em quadro",
+        "Prazos de envio, propostas sem resposta e motivos de perda",
+        "Registo de chamadas, reuniões, e-mails e notas numa cronologia",
+        "Documentos guardados por empresa, pessoa ou proposta"
+      ],
+      "screen": {
+        "title": "Propostas",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Valor em pipeline",
+                "value": "84 500 €"
+              },
+              {
+                "label": "Valor ganho",
+                "value": "132 000 €"
+              },
+              {
+                "label": "Taxa de sucesso",
+                "value": "46 %"
+              },
+              {
+                "label": "Prazos de envio",
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "kind": "board",
+            "lanes": [
+              {
+                "name": "Em preparação",
+                "cards": [
+                  {
+                    "title": "Portal de reservas",
+                    "note": "Empresa A · 18 000 €"
+                  },
+                  {
+                    "title": "Painel de vendas",
+                    "note": "Empresa B · 7 500 €"
+                  }
+                ]
+              },
+              {
+                "name": "Enviada",
+                "cards": [
+                  {
+                    "title": "Arquivo digital",
+                    "note": "Empresa C · 22 000 €"
+                  }
+                ]
+              },
+              {
+                "name": "Em negociação",
+                "cards": [
+                  {
+                    "title": "Previsão de stock",
+                    "note": "Empresa D · 24 000 €"
+                  },
+                  {
+                    "title": "Triagem de e-mails",
+                    "note": "Empresa E · 13 000 €"
+                  }
+                ]
+              },
+              {
+                "name": "Ganha",
+                "cards": [
+                  {
+                    "title": "Leitura de faturas",
+                    "note": "Empresa F · 16 000 €"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Do primeiro contacto <accent>ao fecho.</accent>",
+        "steps": [
+          {
+            "title": "Registe a empresa e a proposta",
+            "text": "Com a origem, o setor, o valor e o responsável."
+          },
+          {
+            "title": "Anote cada contacto",
+            "text": "Chamadas, reuniões, e-mails e notas ficam na cronologia do cliente."
+          },
+          {
+            "title": "Acompanhe o que está em curso",
+            "text": "Prazos de envio, valor em pipeline, valor ganho e taxa de sucesso."
+          }
+        ],
+        "screen": {
+          "title": "Cronologia · Empresa D",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Oportunidade",
+                "Origem: recomendação",
+                "Setor: indústria"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Data",
+                "Tipo",
+                "Registo"
+              ],
+              "rows": [
+                [
+                  "02/12",
+                  {
+                    "tag": "Reunião",
+                    "tone": ""
+                  },
+                  "Levantamento com a equipa de armazém"
+                ],
+                [
+                  "05/12",
+                  {
+                    "tag": "E-mail",
+                    "tone": ""
+                  },
+                  "Envio da proposta de previsão de stock"
+                ],
+                [
+                  "10/12",
+                  {
+                    "tag": "Chamada",
+                    "tone": "warn"
+                  },
+                  "Dúvidas sobre prazos; rever a fase 2"
+                ],
+                [
+                  "12/12",
+                  {
+                    "tag": "Nota",
+                    "tone": ""
+                  },
+                  "Decisão esperada em janeiro"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "concursos",
+      "name": "Concursos Públicos",
+      "title": "Os concursos certos, <accent>antes de o prazo apertar.</accent>",
+      "lead": "Encontre anúncios do Diário da República e acompanhe cada proposta até ao resultado.",
+      "checks": [
+        "Pesquisa por CPV, preço, distrito, entidade e critérios, com filtros guardados",
+        "Pipeline em lista ou quadro, com notas e histórico",
+        "Análise de mercado por volume, entidade, CPV e distrito",
+        "Importação das peças públicas das plataformas acinGov, anoGov e Vortal"
+      ],
+      "screen": {
+        "title": "Próximos prazos do pipeline",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Em acompanhamento",
+                "value": "12"
+              },
+              {
+                "label": "Valor em jogo",
+                "value": "1,4 M€"
+              },
+              {
+                "label": "Taxa de sucesso",
+                "value": "38 %"
+              },
+              {
+                "label": "Prazos em 7 dias",
+                "value": "4"
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "head": [
+              "Designação",
+              "Entidade",
+              "Preço base",
+              "Prazo"
+            ],
+            "rows": [
+              [
+                "Plataforma de gestão documental",
+                "Município Exemplo",
+                "140 000 €",
+                {
+                  "tag": "2 dias",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "Serviços de análise de dados",
+                "Instituto Exemplo",
+                "75 000 €",
+                {
+                  "tag": "5 dias",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "Manutenção de sistema de informação",
+                "Hospital Exemplo",
+                "210 000 €",
+                {
+                  "tag": "12 dias",
+                  "tone": ""
+                }
+              ],
+              [
+                "Portal de atendimento",
+                "Freguesia Exemplo",
+                "38 000 €",
+                {
+                  "tag": "19 dias",
+                  "tone": ""
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Do anúncio <accent>ao resultado.</accent>",
+        "steps": [
+          {
+            "title": "Guarde os seus critérios",
+            "text": "CPV, distrito, preço e entidades que interessam à empresa."
+          },
+          {
+            "title": "Passe o concurso para o pipeline",
+            "text": "Importe as peças públicas e junte notas e responsáveis."
+          },
+          {
+            "title": "Acompanhe até ao fim",
+            "text": "Análise, orçamentação, proposta, submissão e resultado."
+          }
+        ],
+        "screen": {
+          "title": "Mercado · Último trimestre",
+          "blocks": [
+            {
+              "kind": "kpis",
+              "items": [
+                {
+                  "label": "Anúncios publicados",
+                  "value": "486"
+                },
+                {
+                  "label": "Valor total publicado",
+                  "value": "92 M€"
+                },
+                {
+                  "label": "Entidades distintas",
+                  "value": "213"
+                }
+              ]
+            },
+            {
+              "kind": "chips",
+              "items": [
+                "Volume ao longo do tempo",
+                "Top entidades",
+                "Top CPV",
+                "Por distrito"
+              ]
+            },
+            {
+              "kind": "bars",
+              "items": [
+                {
+                  "label": "Set",
+                  "height": 58
+                },
+                {
+                  "label": "Out",
+                  "height": 76
+                },
+                {
+                  "label": "Nov",
+                  "height": 92
+                },
+                {
+                  "label": "Dez",
+                  "height": 64
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "operacoes",
+      "name": "Gestão de Operações",
+      "title": "Saber quem faz o quê, <accent>com o quê e quando.</accent>",
+      "lead": "Agenda de atividades, equipas, viaturas, salas e equipamentos, e as tarefas de cada pessoa.",
+      "checks": [
+        "Atividades em lista, calendário, mapa e cronograma diário",
+        "Aviso quando um recurso ou uma pessoa ficam marcados em duplicado",
+        "Tarefas com prazo, prioridade e responsável, ligadas a clientes, concursos ou candidatos",
+        "Regras que criam tarefas quando um registo muda de estado"
+      ],
+      "screen": {
+        "title": "Agenda de hoje",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Atividades de hoje",
+                "value": "9"
+              },
+              {
+                "label": "Recursos disponíveis",
+                "value": "6/8"
+              },
+              {
+                "label": "Agentes",
+                "value": "5"
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "head": [
+              "Hora",
+              "Atividade",
+              "Recurso",
+              "Estado"
+            ],
+            "rows": [
+              [
+                "09:00 – 10:30",
+                "Entrega · Empresa A",
+                "Carrinha 2",
+                {
+                  "tag": "Concluída",
+                  "tone": "ok"
+                }
+              ],
+              [
+                "10:00 – 12:00",
+                "Visita técnica · Empresa B",
+                "Viatura 1",
+                {
+                  "tag": "Em curso",
+                  "tone": ""
+                }
+              ],
+              [
+                "11:30 – 12:30",
+                "Reunião de arranque",
+                "Sala 1",
+                {
+                  "tag": "Confirmada",
+                  "tone": ""
+                }
+              ],
+              [
+                "14:00 – 17:00",
+                "Instalação · Empresa C",
+                "Carrinha 1",
+                {
+                  "tag": "Agendada",
+                  "tone": "warn"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Do agendamento <accent>ao que fica por fazer.</accent>",
+        "steps": [
+          {
+            "title": "Registe recursos, pessoas e clientes",
+            "text": "Viaturas, salas e equipamentos, com as competências e horários da equipa."
+          },
+          {
+            "title": "Agende as atividades",
+            "text": "A plataforma avisa quando há sobreposição."
+          },
+          {
+            "title": "Distribua o que falta",
+            "text": "Tarefas criadas à mão ou por regra, com prazo e responsável."
+          }
+        ],
+        "screen": {
+          "title": "Tarefas",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "As minhas",
+                "Todas",
+                "Concluídas"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Tarefa",
+                "Ligada a",
+                "Prioridade",
+                "Prazo"
+              ],
+              "rows": [
+                [
+                  "Enviar proposta revista",
+                  "Empresa D",
+                  {
+                    "tag": "Alta",
+                    "tone": "warn"
+                  },
+                  "Hoje"
+                ],
+                [
+                  "Confirmar peças do concurso",
+                  "Município Exemplo",
+                  {
+                    "tag": "Alta",
+                    "tone": "warn"
+                  },
+                  "Amanhã"
+                ],
+                [
+                  "Marcar entrevista",
+                  "Candidato 007",
+                  {
+                    "tag": "Média",
+                    "tone": ""
+                  },
+                  "18/12"
+                ],
+                [
+                  "Rever contrato",
+                  "Empresa A",
+                  {
+                    "tag": "Baixa",
+                    "tone": "ok"
+                  },
+                  "22/12"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "documentos",
+      "name": "Gestão Documental",
+      "title": "Pergunte aos seus documentos <accent>e veja de onde vem a resposta.</accent>",
+      "lead": "Coleções e pastas com pesquisa no conteúdo, incluindo documentos digitalizados.",
+      "checks": [
+        "PDF, Word, PowerPoint, Excel, imagens e texto, com leitura de digitalizações",
+        "Respostas com citações que pode verificar",
+        "Ficheiros Excel e CSV consultados em linguagem corrente",
+        "Ligações de partilha temporárias, que pode revogar"
+      ],
+      "screen": {
+        "title": "Coleção · Contratos",
+        "blocks": [
+          {
+            "kind": "table",
+            "head": [
+              "Nome",
+              "Tipo",
+              "Estado"
+            ],
+            "rows": [
+              [
+                "Contrato de manutenção 2026",
+                "PDF",
+                {
+                  "tag": "Pronto",
+                  "tone": "ok"
+                }
+              ],
+              [
+                "Adenda de preços",
+                "DOCX",
+                {
+                  "tag": "Pronto",
+                  "tone": "ok"
+                }
+              ],
+              [
+                "Anexo digitalizado",
+                "PDF",
+                {
+                  "tag": "A indexar",
+                  "tone": "warn"
+                }
+              ]
+            ]
+          },
+          {
+            "kind": "chat",
+            "messages": [
+              {
+                "who": "ask",
+                "text": "Que contratos terminam nos próximos três meses?",
+                "sources": []
+              },
+              {
+                "who": "answer",
+                "text": "Um: o contrato de manutenção, que termina em março e renova por um ano se não houver aviso com 60 dias.",
+                "sources": [
+                  "[1] Contrato de manutenção 2026, p. 4"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Da pasta de ficheiros <accent>à resposta.</accent>",
+        "steps": [
+          {
+            "title": "Carregue os documentos",
+            "text": "Organize por coleções e pastas; as digitalizações são lidas automaticamente."
+          },
+          {
+            "title": "Pergunte e confirme",
+            "text": "As respostas indicam o documento de onde vieram."
+          },
+          {
+            "title": "Partilhe o que for preciso",
+            "text": "Com ligações temporárias, que pode revogar."
+          }
+        ],
+        "screen": {
+          "title": "Dados · Vendas.xlsx",
+          "blocks": [
+            {
+              "kind": "chat",
+              "messages": [
+                {
+                  "who": "ask",
+                  "text": "Total de vendas por região no último trimestre?",
+                  "sources": []
+                },
+                {
+                  "who": "answer",
+                  "text": "O Norte lidera, seguido do Centro. O Sul tem o valor mais baixo.",
+                  "sources": [
+                    "Vendas.xlsx"
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Região",
+                "Vendas",
+                "Variação"
+              ],
+              "rows": [
+                [
+                  "Norte",
+                  "412 000 €",
+                  {
+                    "tag": "+8 %",
+                    "tone": "ok"
+                  }
+                ],
+                [
+                  "Centro",
+                  "298 000 €",
+                  {
+                    "tag": "+3 %",
+                    "tone": "ok"
+                  }
+                ],
+                [
+                  "Sul",
+                  "187 000 €",
+                  {
+                    "tag": "-4 %",
+                    "tone": "warn"
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recrutamento",
+      "name": "Recrutamento",
+      "title": "CVs lidos e organizados, <accent>candidatos sempre à mão.</accent>",
+      "lead": "Carregue os CVs, receba uma ficha estruturada e acompanhe cada candidato por vaga.",
+      "checks": [
+        "Leitura de CVs em PDF, Word ou imagem para uma ficha editável",
+        "Pesquisa por competências, experiência, formação, língua e localidade",
+        "Deteção e fusão de candidatos duplicados",
+        "CV exportado em PDF, completo ou com os dados pessoais ocultos"
+      ],
+      "screen": {
+        "title": "Vaga · Analista de dados",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Candidatos",
+                "value": "214"
+              },
+              {
+                "label": "Vagas abertas",
+                "value": "4"
+              },
+              {
+                "label": "Em processo",
+                "value": "17"
+              }
+            ]
+          },
+          {
+            "kind": "board",
+            "lanes": [
+              {
+                "name": "Triagem",
+                "cards": [
+                  {
+                    "title": "Candidato 031",
+                    "note": "Python · SQL"
+                  },
+                  {
+                    "title": "Candidato 044",
+                    "note": "Excel · Power BI"
+                  }
+                ]
+              },
+              {
+                "name": "Contactado",
+                "cards": [
+                  {
+                    "title": "Candidato 019",
+                    "note": "SQL · dbt"
+                  }
+                ]
+              },
+              {
+                "name": "Entrevista",
+                "cards": [
+                  {
+                    "title": "Candidato 007",
+                    "note": "Python · estatística"
+                  },
+                  {
+                    "title": "Candidato 012",
+                    "note": "BI · SQL"
+                  }
+                ]
+              },
+              {
+                "name": "Proposta",
+                "cards": [
+                  {
+                    "title": "Candidato 003",
+                    "note": "Dados · cloud"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Da candidatura <accent>à contratação.</accent>",
+        "steps": [
+          {
+            "title": "Carregue os CVs",
+            "text": "Cada um passa a uma ficha estruturada, que pode corrigir."
+          },
+          {
+            "title": "Encontre quem procura",
+            "text": "Pesquise por competências, experiência, língua ou localidade."
+          },
+          {
+            "title": "Conduza o processo",
+            "text": "Triagem, contacto, entrevista, proposta e decisão, por vaga."
+          }
+        ],
+        "screen": {
+          "title": "Candidatos",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Competência: SQL",
+                "Língua: inglês",
+                "Localidade: Lisboa"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Candidato",
+                "Especialização",
+                "Estado",
+                "Recebido em"
+              ],
+              "rows": [
+                [
+                  "Candidato 007",
+                  "Análise de dados",
+                  {
+                    "tag": "Disponível",
+                    "tone": "ok"
+                  },
+                  "04/12"
+                ],
+                [
+                  "Candidato 012",
+                  "Business Intelligence",
+                  {
+                    "tag": "Disponível",
+                    "tone": "ok"
+                  },
+                  "01/12"
+                ],
+                [
+                  "Candidato 019",
+                  "Engenharia de dados",
+                  {
+                    "tag": "Contratado",
+                    "tone": ""
+                  },
+                  "22/11"
+                ],
+                [
+                  "Candidato 031",
+                  "Análise de dados",
+                  {
+                    "tag": "Indisponível",
+                    "tone": "warn"
+                  },
+                  "15/11"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "financeiro",
+      "name": "Controlo Financeiro",
+      "title": "Do SAF-T <accent>a um painel que se lê.</accent>",
+      "lead": "Análise financeira a partir do SAF-T de contabilidade, pensada também para gabinetes com vários clientes.",
+      "checks": [
+        "Resultados, tesouraria, clientes, IVA, pessoal e rácios",
+        "Evolução ao longo de vários exercícios",
+        "Comparação com o setor, com dados do Banco de Portugal",
+        "Página só de leitura para o cliente, protegida por código"
+      ],
+      "screen": {
+        "title": "Visão geral · Exercício 2025",
+        "blocks": [
+          {
+            "kind": "kpis",
+            "items": [
+              {
+                "label": "Volume de negócios",
+                "value": "1,28 M€"
+              },
+              {
+                "label": "EBITDA",
+                "value": "186 k€"
+              },
+              {
+                "label": "Resultado do período",
+                "value": "112 k€"
+              },
+              {
+                "label": "Tesouraria",
+                "value": "240 k€"
+              }
+            ]
+          },
+          {
+            "kind": "chips",
+            "items": [
+              "Rendimentos mensais",
+              "Gastos por categoria",
+              "Setor (BdP)",
+              "Auditoria"
+            ]
+          },
+          {
+            "kind": "bars",
+            "items": [
+              {
+                "label": "Jan",
+                "height": 46
+              },
+              {
+                "label": "Fev",
+                "height": 52
+              },
+              {
+                "label": "Mar",
+                "height": 61
+              },
+              {
+                "label": "Abr",
+                "height": 55
+              },
+              {
+                "label": "Mai",
+                "height": 68
+              },
+              {
+                "label": "Jun",
+                "height": 74
+              },
+              {
+                "label": "Jul",
+                "height": 79
+              },
+              {
+                "label": "Ago",
+                "height": 48
+              },
+              {
+                "label": "Set",
+                "height": 72
+              },
+              {
+                "label": "Out",
+                "height": 83
+              },
+              {
+                "label": "Nov",
+                "height": 88
+              },
+              {
+                "label": "Dez",
+                "height": 96
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Do ficheiro <accent>à conversa com o cliente.</accent>",
+        "steps": [
+          {
+            "title": "Carregue o SAF-T de contabilidade",
+            "text": "Um ou vários exercícios por empresa."
+          },
+          {
+            "title": "Leia o painel",
+            "text": "Resultados, tesouraria, IVA, pessoal, rácios e auditoria de lançamentos."
+          },
+          {
+            "title": "Partilhe",
+            "text": "O cliente consulta numa página só de leitura, com código de acesso."
+          }
+        ],
+        "screen": {
+          "title": "Comparação com o setor",
+          "blocks": [
+            {
+              "kind": "chips",
+              "items": [
+                "Exercício 2025",
+                "Fonte: Banco de Portugal",
+                "Mesmo CAE"
+              ]
+            },
+            {
+              "kind": "table",
+              "head": [
+                "Rácio",
+                "Empresa",
+                "Setor"
+              ],
+              "rows": [
+                [
+                  "Margem EBITDA",
+                  {
+                    "tag": "14,5 %",
+                    "tone": "ok"
+                  },
+                  "11,2 %"
+                ],
+                [
+                  "Autonomia financeira",
+                  {
+                    "tag": "38 %",
+                    "tone": "ok"
+                  },
+                  "34 %"
+                ],
+                [
+                  "Liquidez geral",
+                  {
+                    "tag": "1,2",
+                    "tone": "warn"
+                  },
+                  "1,5"
+                ],
+                [
+                  "Prazo médio de recebimento",
+                  {
+                    "tag": "71 dias",
+                    "tone": "warn"
+                  },
+                  "58 dias"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "assistentes",
+      "name": "Assistentes on Demand",
+      "title": "Um assistente <accent>para cada área de conhecimento.</accent>",
+      "lead": "Assistentes sobre os seus documentos, com o tom e as instruções que definir. O assistente jurídico já vem preparado.",
+      "checks": [
+        "Assistentes configurados sobre uma coleção, com perguntas de exemplo",
+        "Assistente jurídico sobre legislação e jurisprudência portuguesas",
+        "Respostas com as fontes citadas",
+        "Histórico privado de conversas, com pesquisa"
+      ],
+      "screen": {
+        "title": "Assistente jurídico",
+        "blocks": [
+          {
+            "kind": "chips",
+            "items": [
+              "Fontes: legislação e acórdãos",
+              "Estilo: conciso",
+              "Esforço: médio"
+            ]
+          },
+          {
+            "kind": "chat",
+            "messages": [
+              {
+                "who": "ask",
+                "text": "Que decisões recentes tratam a caducidade do contrato de arrendamento?",
+                "sources": []
+              },
+              {
+                "who": "answer",
+                "text": "Encontrei três decisões relevantes. A mais recente resume os critérios aplicados e remete para o regime do Código Civil.",
+                "sources": [
+                  "[1] Acórdão (exemplo)",
+                  "[2] Código Civil"
+                ]
+              },
+              {
+                "who": "ask",
+                "text": "Resume a primeira em cinco linhas.",
+                "sources": []
+              }
+            ]
+          }
+        ]
+      },
+      "flow": {
+        "title": "Dos documentos <accent>ao assistente.</accent>",
+        "steps": [
+          {
+            "title": "Escolha os documentos",
+            "text": "Uma coleção por área: recursos humanos, qualidade, comercial."
+          },
+          {
+            "title": "Defina como responde",
+            "text": "Tom, instruções e perguntas de exemplo."
+          },
+          {
+            "title": "Ponha a equipa a perguntar",
+            "text": "Com as fontes à vista para confirmar."
+          }
+        ],
+        "screen": {
+          "title": "Assistentes",
+          "blocks": [
+            {
+              "kind": "table",
+              "head": [
+                "Assistente",
+                "Coleção",
+                "Tom"
+              ],
+              "rows": [
+                [
+                  "Regras internas",
+                  "Recursos Humanos",
+                  "Acessível"
+                ],
+                [
+                  "Procedimentos",
+                  "Qualidade",
+                  "Conciso"
+                ],
+                [
+                  "Apoio comercial",
+                  "Propostas",
+                  "Formal"
+                ]
+              ]
+            },
+            {
+              "kind": "chips",
+              "items": [
+                "Como marco férias?",
+                "Qual é o procedimento de devolução?",
+                "Que referências temos no setor?"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

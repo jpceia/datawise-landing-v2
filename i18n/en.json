@@ -1,5 +1,5 @@
 {
-      "Metadata": {
+  "Metadata": {
     "title": "DATAWISE | Partners in AI for your company",
     "description": "We combine artificial intelligence and business knowledge to transform your company's data and processes into growth engines.",
     "ogTitle": "DATAWISE | Partners in AI for your company",
@@ -8,221 +8,269 @@
   "TopBanner": {
     "message": "Only {slots} {slots, plural, one {spot remaining} other {spots remaining}} → reserve yours this month!"
   },
-    "Navbar": {
-      "aboutUs": "About Us",
-      "services": "Services",
-      "successCases": "Success Cases",
-      "contactUs": "Contact Us"
+  "Navbar": {
+    "aboutUs": "About Us",
+    "services": "Services",
+    "successCases": "Success Cases",
+    "contactUs": "Contact Us"
+  },
+  "Hero": {
+    "title": "Partners in AI for your company",
+    "subtitle": "We combine <strong>artificial intelligence</strong> and <strong>business knowledge</strong> to transform your company's data and processes into growth engines.",
+    "ctaSchedule": "Schedule a Free Diagnostic",
+    "ctaMethodology": "How we work",
+    "scrollToExplore": "Scroll to explore"
+  },
+  "ClientLogos": {
+    "title": "Trusted by leading companies and organizations"
+  },
+  "TransformBusiness": {
+    "badge": "VALUE PROPOSITION",
+    "title": "Transform Your Business",
+    "subtitle": "Discover how investing in customized AI solutions can drive results with ROI above 100%.",
+    "productivity": {
+      "title": "Accelerate results",
+      "description": "See tangible results in just 3-6 weeks with high-impact MVPs, developed and validated in partnership with your team."
     },
-    "Hero": {
-      "title": "Partners in AI for your company",
-      "subtitle": "We combine <strong>artificial intelligence</strong> and <strong>business knowledge</strong> to transform your company's data and processes into growth engines.",
-      "ctaSchedule": "Schedule a Free Diagnostic",
-      "ctaMethodology": "How we work",
-      "scrollToExplore": "Scroll to explore"
+    "decisions": {
+      "title": "Increase Productivity",
+      "description": "Automate processes and eliminate repetitive tasks, freeing your team to focus on what really matters for the business."
     },
-    "ClientLogos": {
-      "title": "Trusted by leading companies and organizations"
+    "costs": {
+      "title": "Lead through differentiation",
+      "description": "Stand out in the market with investment in custom AI solutions that will make your business truly differentiated in the sector."
     },
-    "TransformBusiness": {
-      "badge": "VALUE PROPOSITION",
-      "title": "Transform Your Business",
-      "subtitle": "Discover how investing in customized AI solutions can drive results with ROI above 100%.",
-      "productivity": {
-        "title": "Accelerate results",
-        "description": "See tangible results in just 3-6 weeks with high-impact MVPs, developed and validated in partnership with your team."
+    "scheduleMeeting": "Schedule a meeting"
+  },
+  "Services": {
+    "badge": "OUR SERVICES",
+    "title": "Services",
+    "subtitle": "We develop tailored solutions to optimize your operations and drive tangible results through data science and artificial intelligence.",
+    "ctaText": "Contact us and discover where AI can drive the highest impact for your business.",
+    "ctaContactUs": "Contact us",
+    "items": [
+      {
+        "title": "Predictive Models",
+        "description": "Models that anticipate trends and behaviors based on historical patterns, enabling proactive decisions: identification of customers at risk of churn, sales forecasting and preventive maintenance."
       },
-      "decisions": {
-        "title": "Increase Productivity",
-        "description": "Automate processes and eliminate repetitive tasks, freeing your team to focus on what really matters for the business."
+      {
+        "title": "Competitive Intelligence and Media Monitoring",
+        "description": "Automatic collection and analysis of information about competitors, market trends and public sentiment through continuous monitoring of digital sources for more informed decisions."
       },
-      "costs": {
-        "title": "Lead through differentiation",
-        "description": "Stand out in the market with investment in custom AI solutions that will make your business truly differentiated in the sector."
+      {
+        "title": "Workflow Automation",
+        "description": "Automated systems that orchestrate complex processes, connecting different departments and applications to eliminate bottlenecks and ensure efficient and error-free workflows."
       },
-      "scheduleMeeting": "Schedule a meeting"
-    },
-    "Services": {
-      "badge": "OUR SERVICES",
-      "title": "Services",
-      "subtitle": "We develop tailored solutions to optimize your operations and drive tangible results through data science and artificial intelligence.",
-      "ctaText": "Contact us and discover where AI can drive the highest impact for your business.",
-      "ctaContactUs": "Contact us",
-      "items": [
-        {
-          "title": "Predictive Models",
-          "description": "Models that anticipate trends and behaviors based on historical patterns, enabling proactive decisions: identification of customers at risk of churn, sales forecasting and preventive maintenance."
-        },
-        {
-          "title": "Competitive Intelligence and Media Monitoring",
-          "description": "Automatic collection and analysis of information about competitors, market trends and public sentiment through continuous monitoring of digital sources for more informed decisions."
-        },
-        {
-          "title": "Workflow Automation",
-          "description": "Automated systems that orchestrate complex processes, connecting different departments and applications to eliminate bottlenecks and ensure efficient and error-free workflows."
-        },
-        {
-          "title": "Operational Optimization",
-          "description": "We optimize delivery routes, team planning, resource scheduling and workload distribution. Intelligent solutions that find the best way to increasing operational efficiency."
-        },
-        {
-          "title": "Intelligent Classification and Information Organization",
-          "description": "Automatic organization of documents, emails, CVs or orders, directing or grouping according to context, theme or priority."
-        },
-        {
-          "title": "Structure and Normalization",
-          "description": "Standardization of data and automatic extraction of relevant information from documents in multiple formats and sources, creating consistent databases ready for analysis."
-        }
-      ]
-    },
-    "SuccessCases": {
-      "badge": "REAL RESULTS",
-      "title": "Success Cases",
-      "subtitle": "Real business transformations through successful partnerships with our team.",
-      "readFullArticle": "Read full article",
-      "stats": {
-        "increase": "Increase",
-        "decrease": "Reduction",
-        "improvement": "Improvement",
-        "profitability": "Profitability",
-        "logisticCosts": "Logistics costs",
-        "occupancyRate": "Occupancy rate",
-        "deliveryTime": "Delivery time",
-        "fuelSavings": "Savings",
-        "customerSatisfaction": "Customer satisfaction",
-        "fuelLabel": "Fuel",
-        "perDriverProfitability": "Profitability per driver",
-        "workHoursOptimization": "Work hours",
-        "operationalCosts": "Operational costs"
+      {
+        "title": "Operational Optimization",
+        "description": "We optimize delivery routes, team planning, resource scheduling and workload distribution. Intelligent solutions that find the best way to increasing operational efficiency."
       },
-      "cases": [
-        {
-          "title": "Motorhome Rental Company",
-          "subtitle": "One-Way Fee Optimization",
-          "description": "This is a success story of a motorhome rental company, where we managed to optimize the fleet management process and consequently improve their operational results.",
-          "stats": [
-            { "value": "Higher", "symbol": "+", "label": "Profitability" },
-            { "value": "Reduction", "symbol": "-", "label": "Logistics costs" },
-            { "value": "Improvement", "symbol": "+", "label": "Occupancy rate" }
-          ],
-          "tags": ["Data analysis", "Machine Learning", "Python"]
-        },
-        {
-          "title": "Last-Mile Delivery Carrier",
-          "subtitle": "Route Planning",
-          "description": "Another success story with a carrier specialized in last-mile delivery, where we helped solve a very specific operational challenge.",
-          "stats": [
-            { "value": "Reduction", "symbol": "-", "label": "Delivery time" },
-            { "value": "Savings", "symbol": "-", "label": "Fuel" },
-            { "value": "Increase", "symbol": "+", "label": "Customer satisfaction" }
-          ],
-          "tags": ["Optimization", "Georeferencing", "Python"]
-        },
-        {
-          "title": "Ride-Hailing Company",
-          "subtitle": "Profitability Dashboard",
-          "description": "The story of how we helped a ride-hailing company solve a critical challenge related to profitability visibility.",
-          "stats": [
-            { "value": "Increase", "symbol": "+", "label": "Profitability per driver" },
-            { "value": "Optimization", "symbol": "+", "label": "Work hours" },
-            { "value": "Reduction", "symbol": "-", "label": "Operational costs" }
-          ],
-          "tags": ["Management Control", "Analytical Accounting", "PowerBI"]
-        }
-      ]
+      {
+        "title": "Intelligent Classification and Information Organization",
+        "description": "Automatic organization of documents, emails, CVs or orders, directing or grouping according to context, theme or priority."
+      },
+      {
+        "title": "Structure and Normalization",
+        "description": "Standardization of data and automatic extraction of relevant information from documents in multiple formats and sources, creating consistent databases ready for analysis."
+      }
+    ]
+  },
+  "SuccessCases": {
+    "badge": "REAL RESULTS",
+    "title": "Success Cases",
+    "subtitle": "Real business transformations through successful partnerships with our team.",
+    "readFullArticle": "Read full article",
+    "stats": {
+      "increase": "Increase",
+      "decrease": "Reduction",
+      "improvement": "Improvement",
+      "profitability": "Profitability",
+      "logisticCosts": "Logistics costs",
+      "occupancyRate": "Occupancy rate",
+      "deliveryTime": "Delivery time",
+      "fuelSavings": "Savings",
+      "customerSatisfaction": "Customer satisfaction",
+      "fuelLabel": "Fuel",
+      "perDriverProfitability": "Profitability per driver",
+      "workHoursOptimization": "Work hours",
+      "operationalCosts": "Operational costs"
     },
-    "TechMaturity": {
-      "badge": "OUR METHODOLOGY",
-      "title": "Technological Maturity",
-      "subtitle": "We accompany your company through each stage of digital transformation, from data organization to intelligent automation, ensuring measurable results at every phase.",
-      "phase": "Phase",
-      "of": "of",
-      "stages": [
-        {
-          "title": "Data",
-          "subtitle": "Sources, Collection and Storage",
-          "description": "In this phase, we focus on identifying and organizing relevant Data Sources for the business. These may include operational, financial, customer data, among others.",
-          "features": [
-            "Data source mapping",
-            "Systems integration",
-            "Storage infrastructure",
-            "Data quality assurance"
-          ]
-        },
-        {
-          "title": "Research",
-          "subtitle": "Analytics and Descriptive Statistics",
-          "description": "From this stage, we begin exploring the data we've collected. Through Analytics and Descriptive Statistics, we discover patterns and trends, helping us identify areas for improvement and optimization within the operation.",
-          "features": [
-            "Exploratory data analysis",
-            "Advanced visualization",
-            "Pattern and correlation detection",
-            "Interactive reports"
-          ]
-        },
-        {
-          "title": "Automation",
-          "subtitle": "Artificial Intelligence and Algorithms",
-          "description": "Through Artificial Intelligence, Algorithms, and Optimization, we ensure maximum results with minimum resources, guaranteeing operational efficiency and better results for our clients.",
-          "features": [
-            "Machine learning algorithms",
-            "Automated decision systems",
-            "Continuous optimization",
-            "Integration with existing systems"
-          ]
-        }
-      ]
-    },
-    "OurProcess": {
-      "badge": "OUR METHODOLOGY",
-      "title": "How we work with you",
-      "subtitle": "Every project starts by understanding your business. We follow a structured process that guarantees fast, measurable results aligned with your objectives.",
-      "ctaText": "Let's turn this process into measurable results for your company.",
-      "ctaContactUs": "Contact us",
-      "phase": "Phase",
-      "of": "of",
-      "stages": [
-        {
-          "title": "Strategic Diagnosis",
-          "subtitle": "Assessment, Analysis and Recommendations",
-          "description": "We start by deeply understanding the business — processes, systems and available data. We identify opportunities, prioritize use cases and deliver a clear roadmap with estimated impact.",
-          "features": [
-            "Interviews with leadership and team managers",
-            "Analysis of processes, systems and documentation",
-            "Mapping of pain-points and needs",
-            "Use case prioritization and ROI estimation"
-          ]
-        },
-        {
-          "title": "Tailored Development",
-          "subtitle": "Analysis, Modelling and Integration",
-          "description": "We build the solutions — predictive models, AI algorithms and automations — in short iterative cycles. The client validates throughout the process, ensuring the final result is aligned with the business reality.",
-          "features": [
-            "Rapid prototyping and continuous validation",
-            "Models and algorithms adapted to the business",
-            "Intelligent process automation",
-            "Integration with existing systems"
-          ]
-        },
-        {
-          "title": "Support and Evolution",
-          "subtitle": "Implementation, Training and Evolution",
-          "description": "After delivery, we don't disappear. We monitor, adjust and evolve solutions — and we arrive before the problem appears. Client success is our main metric.",
-          "features": [
-            "Deployment and production integration",
-            "Internal team training",
-            "Continuous performance monitoring",
-            "Solution evolution with the business"
-          ]
-        }
-      ]
-    },
-    "MissionValues": {
-      "badge": "OUR IDENTITY",
-      "title": "The Pillars that Define Us",
-      "subtitle": "We build our identity on three fundamental pillars that guide all our actions and decisions.",
-      "pillars": [
-              {
+    "cases": [
+      {
+        "title": "Motorhome Rental Company",
+        "subtitle": "One-Way Fee Optimization",
+        "description": "This is a success story of a motorhome rental company, where we managed to optimize the fleet management process and consequently improve their operational results.",
+        "stats": [
+          {
+            "value": "Higher",
+            "symbol": "+",
+            "label": "Profitability"
+          },
+          {
+            "value": "Reduction",
+            "symbol": "-",
+            "label": "Logistics costs"
+          },
+          {
+            "value": "Improvement",
+            "symbol": "+",
+            "label": "Occupancy rate"
+          }
+        ],
+        "tags": [
+          "Data analysis",
+          "Machine Learning",
+          "Python"
+        ]
+      },
+      {
+        "title": "Last-Mile Delivery Carrier",
+        "subtitle": "Route Planning",
+        "description": "Another success story with a carrier specialized in last-mile delivery, where we helped solve a very specific operational challenge.",
+        "stats": [
+          {
+            "value": "Reduction",
+            "symbol": "-",
+            "label": "Delivery time"
+          },
+          {
+            "value": "Savings",
+            "symbol": "-",
+            "label": "Fuel"
+          },
+          {
+            "value": "Increase",
+            "symbol": "+",
+            "label": "Customer satisfaction"
+          }
+        ],
+        "tags": [
+          "Optimization",
+          "Georeferencing",
+          "Python"
+        ]
+      },
+      {
+        "title": "Ride-Hailing Company",
+        "subtitle": "Profitability Dashboard",
+        "description": "The story of how we helped a ride-hailing company solve a critical challenge related to profitability visibility.",
+        "stats": [
+          {
+            "value": "Increase",
+            "symbol": "+",
+            "label": "Profitability per driver"
+          },
+          {
+            "value": "Optimization",
+            "symbol": "+",
+            "label": "Work hours"
+          },
+          {
+            "value": "Reduction",
+            "symbol": "-",
+            "label": "Operational costs"
+          }
+        ],
+        "tags": [
+          "Management Control",
+          "Analytical Accounting",
+          "PowerBI"
+        ]
+      }
+    ]
+  },
+  "TechMaturity": {
+    "badge": "OUR METHODOLOGY",
+    "title": "Technological Maturity",
+    "subtitle": "We accompany your company through each stage of digital transformation, from data organization to intelligent automation, ensuring measurable results at every phase.",
+    "phase": "Phase",
+    "of": "of",
+    "stages": [
+      {
+        "title": "Data",
+        "subtitle": "Sources, Collection and Storage",
+        "description": "In this phase, we focus on identifying and organizing relevant Data Sources for the business. These may include operational, financial, customer data, among others.",
+        "features": [
+          "Data source mapping",
+          "Systems integration",
+          "Storage infrastructure",
+          "Data quality assurance"
+        ]
+      },
+      {
+        "title": "Research",
+        "subtitle": "Analytics and Descriptive Statistics",
+        "description": "From this stage, we begin exploring the data we've collected. Through Analytics and Descriptive Statistics, we discover patterns and trends, helping us identify areas for improvement and optimization within the operation.",
+        "features": [
+          "Exploratory data analysis",
+          "Advanced visualization",
+          "Pattern and correlation detection",
+          "Interactive reports"
+        ]
+      },
+      {
+        "title": "Automation",
+        "subtitle": "Artificial Intelligence and Algorithms",
+        "description": "Through Artificial Intelligence, Algorithms, and Optimization, we ensure maximum results with minimum resources, guaranteeing operational efficiency and better results for our clients.",
+        "features": [
+          "Machine learning algorithms",
+          "Automated decision systems",
+          "Continuous optimization",
+          "Integration with existing systems"
+        ]
+      }
+    ]
+  },
+  "OurProcess": {
+    "badge": "OUR METHODOLOGY",
+    "title": "How we work with you",
+    "subtitle": "Every project starts by understanding your business. We follow a structured process that guarantees fast, measurable results aligned with your objectives.",
+    "ctaText": "Let's turn this process into measurable results for your company.",
+    "ctaContactUs": "Contact us",
+    "phase": "Phase",
+    "of": "of",
+    "stages": [
+      {
+        "title": "Strategic Diagnosis",
+        "subtitle": "Assessment, Analysis and Recommendations",
+        "description": "We start by deeply understanding the business — processes, systems and available data. We identify opportunities, prioritize use cases and deliver a clear roadmap with estimated impact.",
+        "features": [
+          "Interviews with leadership and team managers",
+          "Analysis of processes, systems and documentation",
+          "Mapping of pain-points and needs",
+          "Use case prioritization and ROI estimation"
+        ]
+      },
+      {
+        "title": "Tailored Development",
+        "subtitle": "Analysis, Modelling and Integration",
+        "description": "We build the solutions — predictive models, AI algorithms and automations — in short iterative cycles. The client validates throughout the process, ensuring the final result is aligned with the business reality.",
+        "features": [
+          "Rapid prototyping and continuous validation",
+          "Models and algorithms adapted to the business",
+          "Intelligent process automation",
+          "Integration with existing systems"
+        ]
+      },
+      {
+        "title": "Support and Evolution",
+        "subtitle": "Implementation, Training and Evolution",
+        "description": "After delivery, we don't disappear. We monitor, adjust and evolve solutions — and we arrive before the problem appears. Client success is our main metric.",
+        "features": [
+          "Deployment and production integration",
+          "Internal team training",
+          "Continuous performance monitoring",
+          "Solution evolution with the business"
+        ]
+      }
+    ]
+  },
+  "MissionValues": {
+    "badge": "OUR IDENTITY",
+    "title": "The Pillars that Define Us",
+    "subtitle": "We build our identity on three fundamental pillars that guide all our actions and decisions.",
+    "pillars": [
+      {
         "title": "100% European",
         "description": "A Portuguese company, with Portuguese DNA, focused on the European market and the specific needs of European companies.",
         "features": [
@@ -231,141 +279,149 @@
           "Proximity to the customer"
         ]
       },
-        {
-          "title": "Agility",
-          "description": "We adapt quickly to market changes and each client's specific needs.",
-          "features": [
-            "Agile methodologies",
-            "Quick responses",
-            "Customized solutions"
-          ]
-        },
-        {
-          "title": "Commitment to Results",
-          "description": "Our clients' success is our success. We focus on delivering real and measurable value.",
-          "features": [
-            "Measurable objectives",
-            "Proven results",
-            "Long-term partnership"
-          ]
-        }
-      ]
-    },
-    "Recruitment": {
-      "badge": "JOIN US",
-      "title": "Want to work with us?",
-      "subtitle": "We're looking for talents passionate about data and analytics who want to be part of an innovative team.",
-      "sendCV": "Send us your CV",
-      "cultureTitle": "A culture of excellence",
-      "cultureDescription": "We value creativity, collaboration, and continuous learning in all our teams.",
-      "benefits": [
-        {
-          "title": "Innovative Environment",
-          "description": "Work with the latest technologies in data science and machine learning."
-        },
-        {
-          "title": "Continuous Development",
-          "description": "We offer constant training and learning opportunities for your evolution."
-        },
-        {
-          "title": "Challenging Projects",
-          "description": "Participate in challenging projects with real impact across various industries."
-        },
-        {
-          "title": "Exceptional Team",
-          "description": "Join a diverse group of talented and passionate professionals."
-        }
-      ]
-    },
-    "Technologies": {
-      "badge": "OUR TOOLS",
-      "title": "The technologies that enable us to deliver exceptional results",
-      "subtitle": "Cutting-edge technologies for exceptional results.",
-      "features": {
-        "secure": {
-          "title": "Secure Solutions",
-          "description": "We guarantee the highest level of security for your data and applications."
-        },
-        "performance": {
-          "title": "High Performance",
-          "description": "Optimized technologies to ensure speed and efficiency in analyses."
-        },
-        "scalability": {
-          "title": "Scalability",
-          "description": "Solutions that grow with your business, adapting to your needs."
-        }
+      {
+        "title": "Agility",
+        "description": "We adapt quickly to market changes and each client's specific needs.",
+        "features": [
+          "Agile methodologies",
+          "Quick responses",
+          "Customized solutions"
+        ]
+      },
+      {
+        "title": "Commitment to Results",
+        "description": "Our clients' success is our success. We focus on delivering real and measurable value.",
+        "features": [
+          "Measurable objectives",
+          "Proven results",
+          "Long-term partnership"
+        ]
       }
-    },
-    "CallToAction": {
-      "title": "Your next step starts here",
-      "subtitle": "Discover, with no commitment, how artificial intelligence can solve the concrete challenges of your business.",
-      "buttonText": "Book a free analysis"
-    },
-    "Footer": {
-      "description": "We transform data into strategic decisions, empowering our clients to operate with maximum efficiency.",
-      "company": "Company",
-      "services": "Services",
+    ]
+  },
+  "Recruitment": {
+    "badge": "JOIN US",
+    "title": "Want to work with us?",
+    "subtitle": "We're looking for talents passionate about data and analytics who want to be part of an innovative team.",
+    "sendCV": "Send us your CV",
+    "cultureTitle": "A culture of excellence",
+    "cultureDescription": "We value creativity, collaboration, and continuous learning in all our teams.",
+    "benefits": [
+      {
+        "title": "Innovative Environment",
+        "description": "Work with the latest technologies in data science and machine learning."
+      },
+      {
+        "title": "Continuous Development",
+        "description": "We offer constant training and learning opportunities for your evolution."
+      },
+      {
+        "title": "Challenging Projects",
+        "description": "Participate in challenging projects with real impact across various industries."
+      },
+      {
+        "title": "Exceptional Team",
+        "description": "Join a diverse group of talented and passionate professionals."
+      }
+    ]
+  },
+  "Technologies": {
+    "badge": "OUR TOOLS",
+    "title": "The technologies that enable us to deliver exceptional results",
+    "subtitle": "Cutting-edge technologies for exceptional results.",
+    "features": {
+      "secure": {
+        "title": "Secure Solutions",
+        "description": "We guarantee the highest level of security for your data and applications."
+      },
+      "performance": {
+        "title": "High Performance",
+        "description": "Optimized technologies to ensure speed and efficiency in analyses."
+      },
+      "scalability": {
+        "title": "Scalability",
+        "description": "Solutions that grow with your business, adapting to your needs."
+      }
+    }
+  },
+  "CallToAction": {
+    "title": "Your next step starts here",
+    "subtitle": "Discover, with no commitment, how artificial intelligence can solve the concrete challenges of your business.",
+    "buttonText": "Book a free analysis"
+  },
+  "Footer": {
+    "description": "We transform data into strategic decisions, empowering our clients to operate with maximum efficiency.",
+    "company": "Company",
+    "services": "Services",
     "servicesList": [
-  "Predictive Models",
-  "Competitive Intelligence",
-  "Workflow Automation",
-  "Operational Optimization",
-  "Intelligent Classification",
-  "Data Normalization"
-],
-      "contact": "Contact",
-      "allRightsReserved": "All rights reserved.",
-      "fundedBy": "Co-funded by:",
-      "links": {
-        "aboutUs": "About us",
-        "services": "Services",
-        "successCases": "Success Cases",
-        "blog": "Blog",
-        "careers": "Careers",
-        "privacyPolicy": "Privacy Policy",
-        "termsOfUse": "Terms of Use",
-        "complaintsBook": "Complaints Book",
-        "projectSheet": "PRR Project Sheet"
-      }
+      "Predictive Models",
+      "Competitive Intelligence",
+      "Workflow Automation",
+      "Operational Optimization",
+      "Intelligent Classification",
+      "Data Normalization"
+    ],
+    "contact": "Contact",
+    "allRightsReserved": "All rights reserved.",
+    "fundedBy": "Co-funded by:",
+    "links": {
+      "aboutUs": "About us",
+      "services": "Services",
+      "successCases": "Success Cases",
+      "blog": "Blog",
+      "careers": "Careers",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfUse": "Terms of Use",
+      "complaintsBook": "Complaints Book",
+      "projectSheet": "PRR Project Sheet"
+    }
+  },
+  "Blog": {
+    "title": "Blog",
+    "description": "Articles, guides and news about data science, machine learning and Datawise success cases.",
+    "ogDescription": "Insights and knowledge about data science and artificial intelligence",
+    "heading": "Ideas to put your information <accent>to work.</accent>",
+    "intro": "Guides, examples by sector and case studies on data and artificial intelligence in business.",
+    "breadcrumbHome": "Home",
+    "readMore": "Read article",
+    "noResults": "No articles right now",
+    "noResultsDescription": "The articles could not be loaded. Please try again later.",
+    "readingTime": "min read",
+    "ctaTitle": "Want to apply this <accent>in your company?</accent>",
+    "ctaDescription": "Book a free assessment with one of our specialists.",
+    "eyebrow": "Blog",
+    "all": "All",
+    "filterLabel": "Filter by category",
+    "categories": {
+      "Serviços": "Services",
+      "Setores": "Sectors",
+      "Casos de Sucesso": "Success Cases",
+      "Legal": "Legal information"
     },
-    "Blog": {
-      "title": "Blog | Datawise",
-      "description": "Articles, guides and news about data science, machine learning and Datawise success cases.",
-      "ogDescription": "Insights and knowledge about data science and artificial intelligence",
-      "heading": "Datawise Blog",
-      "intro": "Insights, guides and success stories on data science, machine learning and artificial intelligence.",
-      "breadcrumbHome": "Home",
-      "featured": "FEATURED",
-      "readFullArticle": "Read full article",
-      "readMore": "Read more",
-      "noResults": "No results found",
-      "noResultsDescription": "We couldn't find any articles that match your search criteria.",
-      "clearFilters": "Clear filters",
-      "backToBlog": "Back to blog",
-      "readingTime": "reading time",
-      "share": "Share:",
-      "previous": "Previous",
-      "next": "Next",
-      "contactUs": "Contact us",
-      "ctaTitle": "Want to implement AI solutions in your company?",
-      "ctaDescription": "Schedule a free diagnostic consultation with one of our specialists now.",
-      "articleNotFound": "Article not found"
-    },
-    "Privacy": {
-      "title": "Privacy Policy | Datawise",
-      "description": "Learn about our privacy policy and personal data protection.",
-      "headerTitle": "Privacy Policy and Data Protection",
-      "headerSubtitle": "Transparency and security in the treatment of your data",
-      "lastUpdated": "Last updated"
-    },
-    "TermsOfUse": {
-      "title": "Terms of Use | Datawise",
-      "description": "Learn about our terms of use for the Datawise website and services.",
-      "headerTitle": "Terms of Use",
-      "headerSubtitle": "General conditions of use for the Datawise website and services",
-      "lastUpdated": "Last updated"
-    },
-    "ProductEmails": {
+    "inThisArticle": "In this article",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied",
+    "copyFailed": "Copy the address from the bar",
+    "related": "Keep reading",
+    "portugueseOnly": "This text is only available in Portuguese.",
+    "indexCtaTitle": "Do you recognise your company <accent>in any of these topics?</accent>",
+    "indexCtaText": "We start with a free assessment: we listen to management and teams and tell you where it is worth starting."
+  },
+  "Privacy": {
+    "title": "Privacy Policy | Datawise",
+    "description": "Learn about our privacy policy and personal data protection.",
+    "headerTitle": "Privacy Policy and Data Protection",
+    "headerSubtitle": "Transparency and security in the treatment of your data",
+    "lastUpdated": "Last updated"
+  },
+  "TermsOfUse": {
+    "title": "Terms of Use | Datawise",
+    "description": "Learn about our terms of use for the Datawise website and services.",
+    "headerTitle": "Terms of Use",
+    "headerSubtitle": "General conditions of use for the Datawise website and services",
+    "lastUpdated": "Last updated"
+  },
+  "ProductEmails": {
     "meta": {
       "title": "AI-Powered Email Management for Businesses | Datawise",
       "description": "Automate and organize your company's inbox with artificial intelligence. Automatic classification, smart replies, and real-time insights."
@@ -489,19 +545,18 @@
     }
   },
   "Error404": {
-      "title": "404 - Page not found | DATAWISE",
-      "description": "The page you are looking for was not found. Return to the Datawise homepage.",
-      "ogTitle": "404 - Page not found | DATAWISE",
-      "ogDescription": "The page you are looking for was not found. Return to the Datawise homepage.",
-      "pageTitle": "Oops! Page not found",
-      "pageDescription": "The page you are looking for doesn't exist or has been moved. Don't worry, we're here to help you find what you need.",
-      "backButton": "← Go back",
-      "homeButton": "Go to homepage"
+    "title": "404 - Page not found | DATAWISE",
+    "description": "The page you are looking for was not found. Return to the Datawise homepage.",
+    "ogTitle": "404 - Page not found | DATAWISE",
+    "ogDescription": "The page you are looking for was not found. Return to the Datawise homepage.",
+    "pageTitle": "This page does not exist.",
+    "pageDescription": "The address may have changed. Go back to the home page or browse the blog.",
+    "homeButton": "Go to the home page"
   },
   "ContactForm": {
-    "title": "Leave your contact",
+    "title": "Leave your contact details",
     "subtitle": "Have questions or want to learn more before scheduling? Leave your details and we'll get in touch.",
-    "name": "Nome",
+    "name": "Name",
     "company": "Company",
     "email": "Email",
     "phone": "Phone number",
@@ -521,7 +576,7 @@
   "Home": {
     "metadata": {
       "title": "DATAWISE · Artificial intelligence for your company",
-      "description": "We organise your company's information and put it to work: diagnostic, ready-to-use modules, custom development and ongoing support."
+      "description": "We organise your company's information and put it to work: assessment, ready-to-use modules, custom development and ongoing support."
     },
     "skip": "Skip the animation",
     "nav": {
@@ -531,13 +586,13 @@
       "approach": "How we work",
       "sectors": "Sectors",
       "faq": "Questions",
-      "cta": "Free diagnostic"
+      "cta": "Free assessment"
     },
     "hero": {
       "label": "From scattered information to information at work",
       "title": "Your company's information <accent>is worth more than you think.</accent>",
       "text": "Years of customers, orders and experience: an asset your competitors don't have.",
-      "cta": "Book a free diagnostic",
+      "cta": "Book a free assessment",
       "secondary": "How we work",
       "outcomeTitle": "Once organised, it starts <accent>working for you.</accent>",
       "outcomeText": "Fewer repetitive tasks and decisions based on data.",
@@ -548,7 +603,7 @@
         },
         {
           "from": "Invoices",
-          "to": "Posted without retyping"
+          "to": "Ready to post"
         },
         {
           "from": "Spreadsheets",
@@ -580,7 +635,7 @@
       "items": [
         {
           "title": "The team spends hours copying data from one place to another.",
-          "text": "We connect departments and applications so work flows without manual steps.",
+          "text": "We connect departments and applications so work flows with fewer manual steps.",
           "service": "Process automation"
         },
         {
@@ -612,13 +667,13 @@
     },
     "approach": {
       "eyebrow": "How we work",
-      "title": "We start by listening. <accent>We stay to evolve.</accent>",
-      "lead": "Every project starts by understanding your business. First results arrive in 3 to 6 weeks, with a first version validated by your team.",
+      "title": "We start by listening. <accent>We stay to keep improving.</accent>",
+      "lead": "Every project starts by understanding your business. First results usually arrive in 3 to 6 weeks, with a first version validated by your team.",
       "steps": [
         {
-          "name": "01 · Diagnostic",
+          "name": "01 · Assessment",
           "eyebrow": "",
-          "title": "Diagnostic",
+          "title": "Assessment",
           "text": "We get to know the business in depth: processes, systems and available data. We identify opportunities and prioritise what is worth most.",
           "ticks": [
             "Conversations with management and teams",
@@ -671,7 +726,7 @@
       ],
       "board": {
         "findings": [
-          "Repeated hours",
+          "Repeated tasks",
           "Duplicate data",
           "Lost information"
         ],
@@ -730,17 +785,18 @@
       "more": "Your sector is not here?",
       "moreLink": "Talk to us.",
       "previous": "Previous sectors",
-      "next": "Next sectors"
+      "next": "Next sectors",
+      "open": "View sector"
     },
     "faq": {
       "eyebrow": "Frequently asked questions",
       "title": "Before <accent>we talk.</accent>",
       "lead": "Another question?",
-      "leadLink": "We will answer it in the free diagnostic.",
+      "leadLink": "We will answer it in the free assessment.",
       "items": [
         {
           "question": "Where do I start?",
-          "answer": "With a free diagnostic. We listen to management and the teams, and deliver a roadmap of priorities."
+          "answer": "With a free assessment. We listen to management and the teams, and deliver a roadmap of priorities."
         },
         {
           "question": "Does my data need to be organised?",
@@ -748,7 +804,7 @@
         },
         {
           "question": "Do I have to change the software I already use?",
-          "answer": "The idea is to integrate with what you already have. If a system does not allow it, we will tell you in the diagnostic."
+          "answer": "The idea is to integrate with what you already have. If a system does not allow it, we will tell you in the assessment."
         },
         {
           "question": "When will I see results?",
@@ -757,10 +813,10 @@
       ]
     },
     "closing": {
-      "eyebrow": "Free diagnostic",
+      "eyebrow": "Free assessment",
       "title": "Your next step <accent>starts here.</accent>",
       "lead": "Find out, with no commitment, where artificial intelligence can have the most impact on your business.",
-      "cta": "Book a free diagnostic"
+      "cta": "Book a free assessment"
     },
     "footer": {
       "tagline": "Artificial intelligence partners for your company.",
@@ -773,6 +829,14 @@
       "funding": "Co-funding",
       "prrAlt": "Recovery and Resilience Plan, Portuguese Republic and European Union (NextGenerationEU)"
     }
+  },
+  "SectorPage": {
+    "examples": "Examples of what is possible",
+    "others": "Other sectors",
+    "tag": "Sector",
+    "formTitle": "Talk to us about your case",
+    "formText": "Tell us what weighs most on your day to day. We will get in touch to schedule the free assessment.",
+    "submit": "Request contact",
+    "privacy": "We use these details to answer your request. See the"
   }
 }
-

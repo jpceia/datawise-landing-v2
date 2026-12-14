@@ -4,9 +4,10 @@ import {useLocale, useTranslations} from 'next-intl';
 import ContactData from '@/lib/data/ContactData';
 import {showEmpreendeXXI} from '@/lib/featureFlags';
 import {cx} from './cx';
-import {localePath, SERVICE_PATHS} from './links';
+import {localePath, OS_PATH, SERVICE_PATHS} from './links';
 
-export default function HomeFooter() {
+/** `home` is the address of the landing page, empty on the landing itself. */
+export default function HomeFooter({home = ''}: {home?: string}) {
   const t = useTranslations('Home.footer');
   const nav = useTranslations('Home.nav');
   const shared = useTranslations('Footer');
@@ -24,10 +25,11 @@ export default function HomeFooter() {
           </div>
           <nav className={cx('foot-col')} aria-label={t('navigate')}>
             <p className={cx('eyebrow')}>{t('navigate')}</p>
-            <a href="#about">{t('about')}</a>
-            <a href="#solutions">{nav('solutions')}</a>
-            <a href="#approach">{nav('approach')}</a>
-            <a href="#sectors">{nav('sectors')}</a>
+            <Link href={`${home}#about`}>{t('about')}</Link>
+            <Link href={`${home}#solutions`}>{nav('solutions')}</Link>
+            <Link href={`${home}#approach`}>{nav('approach')}</Link>
+            <Link href={localePath(locale, OS_PATH)}>DATAWISE OS</Link>
+            <Link href={`${home}#sectors`}>{nav('sectors')}</Link>
             <Link href={localePath(locale, '/blog')}>{shared('links.blog')}</Link>
             <Link href={`${localePath(locale)}#careers`}>{shared('links.careers')}</Link>
           </nav>

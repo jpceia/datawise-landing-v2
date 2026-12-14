@@ -2,17 +2,18 @@
 
 import {useEffect, useRef, useState} from 'react';
 import Image from 'next/image';
-import {useTranslations} from 'next-intl';
+import Link from 'next/link';
+import {useLocale, useTranslations} from 'next-intl';
+import {SECTORS} from '@/lib/data/sectors';
 import BookingButton from './BookingButton';
 import SectionHead from './SectionHead';
 import {cx} from './cx';
+import {localePath, sectorPath} from './links';
 
-/** One photograph per sector, in the order of `Home.sectors.items`. */
-const PHOTOS = ['turismo', 'financeiro', 'transportes', 'publica', 'construcao', 'industria', 'retalho', 'saude', 'juridico'];
-
-/** Examples of use by sector, not a list of past projects. */
+/** Examples of use by sector, not a list of past projects. Each card opens the page of its sector. */
 export default function Sectors() {
   const t = useTranslations('Home.sectors');
+  const locale = useLocale();
   const track = useRef<HTMLUListElement>(null);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
@@ -43,12 +44,15 @@ export default function Sectors() {
         <div className={cx('reveal')}>
           <ul ref={track} id="sectors-track" className={cx('sectors')} tabIndex={0} aria-label={t('label')} onScroll={updateArrows}>
             {(t.raw('items') as {name: string; text: string}[]).map((sector, i) => (
-              <li key={PHOTOS[i]} className={cx('sector-card')}>
-                <Image src={`/images/home/sector-${PHOTOS[i]}.webp`} alt="" width={512} height={768} sizes="312px" />
-                <div className={cx('sector-body')}>
-                  <h3>{sector.name}</h3>
-                  <p>{sector.text}</p>
-                </div>
+              <li key={SECTORS[i].slug} className={cx('sector-item')}>
+                <Link className={cx('sector-card')} href={localePath(locale, sectorPath(SECTORS[i].slug))}>
+                  <Image src={`/images/home/sector-${SECTORS[i].photo}.webp`} alt="" width={512} height={768} sizes="312px" />
+                  <div className={cx('sector-body')}>
+                    <h3>{sector.name}</h3>
+                    <p>{sector.text}</p>
+                    <span className={cx('more')}>{t('open')}</span>
+                  </div>
+                </Link>
               </li>
             ))}
           </ul>

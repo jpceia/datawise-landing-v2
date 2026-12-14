@@ -1,7 +1,7 @@
 import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
-import {getTranslations} from 'next-intl/server';
-import BlogPostPageClient from './BlogPostPageClient';
+import {getTranslations, setRequestLocale} from 'next-intl/server';
+import Article from './Article';
 import {getAllPostSlugs, getFullPostBySlug, getPosts} from '@/lib/sanity/client';
 import {routing} from '@/i18n/routing';
 import {blogPostingSchema, breadcrumbSchema, buildAlternates, localizedUrl} from '@/lib/seo';
@@ -35,7 +35,7 @@ export async function generateMetadata({
 
   if (!post) {
     return {
-      title: 'Artigo não encontrado | Blog Datawise'
+      title: 'Artigo não encontrado'
     };
   }
 
@@ -44,7 +44,7 @@ export async function generateMetadata({
   const images = post.coverImage ? [post.coverImage] : [];
 
   return {
-    title: `${post.title} | Blog Datawise`,
+    title: post.title,
     description: post.excerpt,
     authors: [{name: ContactData.general.companyName}],
     alternates: buildAlternates(params.locale, path),
@@ -70,6 +70,7 @@ export default async function BlogPostPage({
 }: {
   params: {locale: string; slug: string};
 }) {
+  setRequestLocale(params.locale);
   const post = await getFullPostBySlug(params.slug);
 
   if (!post) {
@@ -92,29 +93,14 @@ export default async function BlogPostPage({
     {name: post.title, path: `/${post.slug.current}`}
   ]);
 
-  const allPosts = await getPosts();
-  const currentIndex = allPosts.findIndex(p => p.slug.current === params.slug);
-
-  const nextPost =
-    currentIndex >= 0 && currentIndex < allPosts.length - 1
-      ? {
-          slug: allPosts[currentIndex + 1].slug.current,
-          title: allPosts[currentIndex + 1].title
-        }
-      : null;
-
-  const prevPost =
-    currentIndex > 0
-      ? {
-          slug: allPosts[currentIndex - 1].slug.current,
-          title: allPosts[currentIndex - 1].title
-        }
-      : null;
+  const others = (await getPosts()).filter(({slug}) => slug.current !== params.slug);
+  const sameCategory = others.filter(({category}) => category === post.category);
+  const related = sameCategory.concat(others.filter(({category}) => category !== post.category)).slice(0, 3);
 
   return (
     <>
       <JsonLd data={[postSchema, breadcrumb]} />
-      <BlogPostPageClient post={post} nextPost={nextPost} prevPost={prevPost} />
+      <Article post={post} related={related} />
     </>
   );
 }

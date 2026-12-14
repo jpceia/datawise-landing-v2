@@ -65,6 +65,7 @@
 .root .nav-links a, .root .nav-cta { font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: #fff; transition: color .3s, border-color .3s; }
 .root .nav-links a { opacity: .8; }
 .root .nav-links a:hover { opacity: 1; }
+.root .nav-links a[aria-current="page"] { opacity: 1; box-shadow: 0 2px 0 var(--blue); padding-bottom: 6px; margin-bottom: -6px; }
 .root .nav-cta { border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px; padding: 11px 18px; }
 .root .nav-cta:hover { border-color: #fff; }
 .root .nav.on-light .brand-light { opacity: 0; }
@@ -142,8 +143,9 @@
 /* ---------- Pixel dissolve between paper and ink (the logo's checker) ---------- */
 .root .dissolve { position: absolute; left: 0; right: 0; height: var(--tile-band, 66px); pointer-events: none; z-index: 1; }
 .root .dissolve svg { display: block; width: 100%; height: 100%; }
-.root .dissolve-top { bottom: 100%; }
-.root .dissolve-bottom { top: 100%; }
+/* One pixel of overlap hides the seam at fractional heights. */
+.root .dissolve-top { bottom: calc(100% - 1px); }
+.root .dissolve-bottom { top: calc(100% - 1px); }
 
 /* ---------- 4. How we work ---------- */
 .root .approach { background: var(--ink); color: #fff; }
@@ -171,14 +173,21 @@
 .root .chips li { font: 500 12px/1 var(--mono); letter-spacing: .06em; border: 1px solid rgba(255, 255, 255, .22); padding: 9px 12px; color: #e6eaf5; }
 .root .method-step .note { margin-top: 14px; font-size: 13px; color: #8f99b8; }
 
+.root .chips a { text-decoration: none; }
+.root .chips li:has(a) { padding: 0; }
+.root .chips li a { display: block; padding: 9px 12px; }
+.root .chips li:has(a):hover { border-color: var(--blue); }
+
 /* ---------- 4. Sectors: a carousel of photographs ---------- */
 .root .sectors { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
 .root .sectors::-webkit-scrollbar { display: none; }
-.root .sector-card { position: relative; flex: 0 0 clamp(248px, 23vw, 312px); scroll-snap-align: start; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 2 / 3; overflow: hidden; background: var(--ink); color: #dbe0ef; border-radius: 12px; }
+.root .sector-item { flex: 0 0 clamp(248px, 23vw, 312px); scroll-snap-align: start; }
+.root .sector-card { position: relative; text-decoration: none; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 2 / 3; overflow: hidden; background: var(--ink); color: #dbe0ef; border-radius: 12px; }
 .root .sector-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
 .root .sector-card:hover img { transform: scale(1.04); }
 .root .sector-body { position: relative; display: grid; gap: 8px; padding: 88px 20px 22px; background: linear-gradient(rgba(7,9,22,0), rgba(7,9,22,.78) 48%, rgba(7,9,22,.92)); }
 .root .sector-body h3 { color: var(--white); }
+.root .sector-body .more { margin-top: 8px; font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--blue-soft); }
 .root .sector-body p { font-size: 14.5px; line-height: 1.5; }
 .root .carousel-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px; }
 .root .sectors-more { color: var(--muted); font-size: 15.5px; }

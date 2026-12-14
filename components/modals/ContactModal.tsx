@@ -6,6 +6,15 @@ import { sendGTMEvent } from "@next/third-parties/google";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { CheckCircle } from "lucide-react";
 import { ensureCalendlyLoaded } from "@/lib/calendly";
+import {
+  EMAIL_REGEX,
+  EMPTY_LEAD,
+  hasLeadForm,
+  LeadData,
+  LeadErrors,
+  submitLead,
+  validateLead,
+} from "@/lib/leadForm";
 
 interface ContactModalProps {
   open: boolean;
@@ -15,27 +24,6 @@ interface ContactModalProps {
   subtitle?: string;
 }
 
-const HUBSPOT_PORTAL_ID = process.env.NEXT_PUBLIC_HUBSPOT_PORTAL_ID;
-const HUBSPOT_FORM_ID = process.env.NEXT_PUBLIC_HUBSPOT_FORM_ID;
-
-type FormData = {
-  name: string;
-  company: string;
-  email: string;
-  phone: string;
-  message: string;
-};
-
-type FormErrors = Partial<Record<keyof FormData, string>>;
-
-const INITIAL_FORM: FormData = {
-  name: "",
-  company: "",
-  email: "",
-  phone: "",
-  message: "",
-};
-
 export default function ContactModal({
   open,
   onOpenChange,
@@ -44,34 +32,15 @@ export default function ContactModal({
   subtitle,
 }: ContactModalProps) {
   const t = useTranslations("ContactForm");
-  const [form, setForm] = useState<FormData>(INITIAL_FORM);
-  const [errors, setErrors] = useState<FormErrors>({});
+  const [form, setForm] = useState<LeadData>(EMPTY_LEAD);
+  const [errors, setErrors] = useState<LeadErrors>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const lastPartialEmailRef = useRef<string | null>(null);
 
   const calendlyUrl = process.env.NEXT_PUBLIC_CALENDLY_URL || "";
 
-  const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  if (!enabled || !HUBSPOT_PORTAL_ID || !HUBSPOT_FORM_ID) {
+  if (!enabled || !hasLeadForm) {
     return null;
-  }
-
-  function validate(): FormErrors {
-    const errs: FormErrors = {};
-    if (!form.name.trim()) errs.name = t("requiredField");
-    if (!form.company.trim()) errs.company = t("requiredField");
-    if (!form.email.trim()) {
-      errs.email = t("requiredField");
-    } else if (!EMAIL_REGEX.test(form.email)) {
-      errs.email = t("invalidEmail");
-    }
-    if (!form.phone.trim()) {
-      errs.phone = t("requiredField");
-    } else if (!/^\+?[\d\s()-]{7,}$/.test(form.phone)) {
-      errs.phone = t("invalidPhone");
-    }
-    return errs;
   }
 
   async function submitPartialToHubspot() {
@@ -81,7 +50,7 @@ export default function ContactModal({
     lastPartialEmailRef.current = email;
 
     try {
-      const ok = await submitToHubspot();
+      const ok = await submitLead(form);
       if (ok) {
         sendGTMEvent({ event: "lead_partial", value: 1 });
       } else {
@@ -92,44 +61,20 @@ export default function ContactModal({
     }
   }
 
-  async function submitToHubspot(): Promise<boolean> {
-    const res = await fetch(
-      `https://api.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL_ID}/${HUBSPOT_FORM_ID}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          fields: [
-            { name: "firstname", value: form.name },
-            { name: "company", value: form.company },
-            { name: "email", value: form.email },
-            { name: "phone", value: form.phone },
-            { name: "message", value: form.message },
-          ],
-          context: {
-            pageUri: window.location.href,
-            pageName: document.title,
-          },
-        }),
-      }
-    );
-    return res.ok;
-  }
-
   async function handleContactSubmit(e: FormEvent) {
     e.preventDefault();
-    const errs = validate();
+    const errs = validateLead(form, t);
     setErrors(errs);
     if (Object.keys(errs).length > 0) return;
 
     setStatus("submitting");
 
     try {
-      const ok = await submitToHubspot();
+      const ok = await submitLead(form);
       if (!ok) throw new Error("Submit failed");
       sendGTMEvent({ event: "lead_contact", value: 1 });
       setStatus("success");
-      setForm(INITIAL_FORM);
+      setForm(EMPTY_LEAD);
       lastPartialEmailRef.current = null;
     } catch {
       setStatus("error");
@@ -137,14 +82,14 @@ export default function ContactModal({
   }
 
   async function handleScheduleSubmit() {
-    const errs = validate();
+    const errs = validateLead(form, t);
     setErrors(errs);
     if (Object.keys(errs).length > 0) return;
     if (!calendlyUrl) return;
 
     setStatus("submitting");
 
-    submitToHubspot().catch(() => {
+    submitLead(form).catch(() => {
       // Fire-and-forget: don't block scheduling on HubSpot errors.
     });
 
@@ -165,7 +110,7 @@ export default function ContactModal({
         },
       });
 
-      setForm(INITIAL_FORM);
+      setForm(EMPTY_LEAD);
       setStatus("idle");
       onOpenChange(false);
     } catch {
@@ -173,7 +118,7 @@ export default function ContactModal({
     }
   }
 
-  function handleChange(field: keyof FormData, value: string) {
+  function handleChange(field: keyof LeadData, value: string) {
     setForm((prev) => ({ ...prev, [field]: value }));
     if (errors[field]) {
       setErrors((prev) => {
@@ -193,7 +138,7 @@ export default function ContactModal({
     onOpenChange(nextOpen);
   }
 
-  const inputClass = (field: keyof FormData) =>
+  const inputClass = (field: keyof LeadData) =>
     `w-full rounded-lg border px-4 py-3 text-sm text-gray-900 outline-none transition-colors placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 ${
       errors[field] ? "border-red-400" : "border-gray-300"
     }`;

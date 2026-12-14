@@ -1,0 +1,164 @@
+{
+  "turismo": {
+    "title": "Menos tarefas repetidas, <accent>mais tempo para quem o visita.</accent>",
+    "lead": "Pedidos, reservas e indicadores no mesmo sítio, para a equipa se dedicar ao acolhimento.",
+    "examples": [
+      {
+        "title": "Roteiros por conversa",
+        "text": "O visitante diz o que procura e recebe sugestões a partir da sua oferta."
+      },
+      {
+        "title": "Resposta a pedidos",
+        "text": "E-mails de reservas e grupos lidos e encaminhados, com uma proposta de resposta para rever."
+      },
+      {
+        "title": "Indicadores num só painel",
+        "text": "Ocupação, receitas e canais de venda lado a lado, sem juntar folhas de cálculo."
+      }
+    ]
+  },
+  "financeiro": {
+    "title": "Menos lançamentos à mão, <accent>mais tempo para analisar.</accent>",
+    "lead": "Documentos lidos e validados, e contas que se percebem a tempo de decidir.",
+    "examples": [
+      {
+        "title": "Leitura de faturas",
+        "text": "Dados extraídos e validados, prontos a lançar. As exceções ficam para a equipa."
+      },
+      {
+        "title": "Do SAF-T ao painel",
+        "text": "Resultados, tesouraria e rácios a partir do ficheiro que já produz."
+      },
+      {
+        "title": "Conferência de documentos",
+        "text": "Faturas, encomendas e pagamentos cruzados, com as diferenças assinaladas."
+      }
+    ]
+  },
+  "transportes": {
+    "title": "Cada viagem planeada, <accent>cada custo à vista.</accent>",
+    "lead": "Rotas, frota e documentos de transporte ligados, para decidir com os números do dia.",
+    "examples": [
+      {
+        "title": "Planeamento de rotas",
+        "text": "Sugestões que têm em conta horários, capacidade e distância."
+      },
+      {
+        "title": "Custos da frota",
+        "text": "Combustível, manutenção e portagens por viatura num só painel."
+      },
+      {
+        "title": "Documentos de transporte",
+        "text": "Guias e comprovativos de entrega lidos e associados ao serviço certo."
+      }
+    ]
+  },
+  "administracao-publica": {
+    "title": "Cada pedido no serviço certo, <accent>com a sua equipa a decidir.</accent>",
+    "lead": "Menos tempo a encaminhar e a procurar, mais tempo para responder aos cidadãos.",
+    "examples": [
+      {
+        "title": "Triagem de pedidos e queixas",
+        "text": "Classificação por assunto e urgência, validada por quem conhece o serviço."
+      },
+      {
+        "title": "Pesquisa em documentos",
+        "text": "Regulamentos, atas e processos consultados em linguagem corrente, com a fonte indicada."
+      },
+      {
+        "title": "Indicadores de serviço",
+        "text": "Volumes, prazos e assuntos mais frequentes num só painel."
+      }
+    ]
+  },
+  "construcao": {
+    "title": "Orçamentar mais depressa, <accent>com o que já aprendeu em obra.</accent>",
+    "lead": "O histórico de orçamentos, propostas e obras passa a ajudar no próximo concurso.",
+    "examples": [
+      {
+        "title": "Orçamentos a partir do histórico",
+        "text": "Artigos e preços de obras anteriores sugeridos para cada mapa de quantidades."
+      },
+      {
+        "title": "Comparação de propostas",
+        "text": "Ofertas de fornecedores na mesma grelha, com omissões e diferenças assinaladas."
+      },
+      {
+        "title": "Documentação de obra",
+        "text": "Contratos, peças e autos organizados e fáceis de consultar."
+      }
+    ]
+  },
+  "industria": {
+    "title": "Produzir com os dados <accent>que o ERP já tem.</accent>",
+    "lead": "Planeamento, stocks e compras apoiados no histórico, em vez de folhas de cálculo soltas.",
+    "examples": [
+      {
+        "title": "Planeamento da produção",
+        "text": "Ordens e recursos organizados a partir dos dados do ERP."
+      },
+      {
+        "title": "Previsão de stocks e compras",
+        "text": "Necessidades estimadas a partir do consumo e das encomendas."
+      },
+      {
+        "title": "Registo de encomendas",
+        "text": "Pedidos que chegam por e-mail ou PDF preparados para entrar no ERP."
+      }
+    ]
+  },
+  "retalho": {
+    "title": "Da encomenda à reposição, <accent>sem voltar a digitar.</accent>",
+    "lead": "Encomendas, stocks e vendas ligados, para a equipa tratar dos clientes.",
+    "examples": [
+      {
+        "title": "Encomendas no ERP",
+        "text": "Pedidos recebidos por e-mail e WhatsApp interpretados e prontos a confirmar."
+      },
+      {
+        "title": "Reposição sugerida",
+        "text": "Quantidades propostas por loja ou armazém a partir das vendas."
+      },
+      {
+        "title": "Vendas por produto e cliente",
+        "text": "Margens, rotação e tendências num só painel."
+      }
+    ]
+  },
+  "saude": {
+    "title": "Menos telefonemas, <accent>mais tempo para os utentes.</accent>",
+    "lead": "A parte administrativa da clínica mais leve, com a equipa sempre no controlo.",
+    "examples": [
+      {
+        "title": "Marcação de consultas",
+        "text": "Pedidos respondidos e horários confirmados automaticamente."
+      },
+      {
+        "title": "Confirmações e lembretes",
+        "text": "Mensagens antes da consulta e vagas reaproveitadas quando há desistências."
+      },
+      {
+        "title": "Documentos administrativos",
+        "text": "Requisições, faturas e formulários lidos e arquivados no processo certo."
+      }
+    ]
+  },
+  "juridico": {
+    "title": "Encontrar a resposta, <accent>e mostrar a fonte.</accent>",
+    "lead": "Pesquisa em documentos e jurisprudência, com a citação à vista para confirmar.",
+    "examples": [
+      {
+        "title": "Pesquisa com fonte citada",
+        "text": "Perguntas em linguagem corrente sobre legislação, acórdãos e os seus documentos."
+      },
+      {
+        "title": "Revisão de contratos",
+        "text": "Cláusulas, prazos e diferenças entre versões assinalados para a sua análise."
+      },
+      {
+        "title": "Arquivo organizado",
+        "text": "Peças e documentos classificados por cliente e processo."
+      }
+    ]
+  }
+}

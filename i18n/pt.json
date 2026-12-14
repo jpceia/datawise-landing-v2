@@ -101,9 +101,21 @@
         "subtitle": "Otimização de One-Way Fees",
         "description": "Este é um exemplo de sucesso de uma empresa de aluguer de auto-caravanas, onde conseguimos otimizar o processo de gestão de frota e, consequentemente, melhorar os seus resultados operacionais.",
         "stats": [
-          { "value": "Maior", "symbol": "+", "label": "Rentabilidade" },
-          { "value": "Redução", "symbol": "-", "label": "Custos logísticos" },
-          { "value": "Melhoria", "symbol": "+", "label": "Taxa de ocupação" }
+          {
+            "value": "Maior",
+            "symbol": "+",
+            "label": "Rentabilidade"
+          },
+          {
+            "value": "Redução",
+            "symbol": "-",
+            "label": "Custos logísticos"
+          },
+          {
+            "value": "Melhoria",
+            "symbol": "+",
+            "label": "Taxa de ocupação"
+          }
         ],
         "tags": [
           "Análise de dados",
@@ -116,9 +128,21 @@
         "subtitle": "Planeamento de Rotas",
         "description": "Mais um caso de sucesso com uma transportadora especializada em last-mile delivery, onde ajudámos a resolver um desafio operacional bastante específico.",
         "stats": [
-          { "value": "Redução", "symbol": "-", "label": "Tempo de entrega" },
-          { "value": "Economia", "symbol": "-", "label": "Combustível" },
-          { "value": "Aumento", "symbol": "+", "label": "Satisfação do cliente" }
+          {
+            "value": "Redução",
+            "symbol": "-",
+            "label": "Tempo de entrega"
+          },
+          {
+            "value": "Economia",
+            "symbol": "-",
+            "label": "Combustível"
+          },
+          {
+            "value": "Aumento",
+            "symbol": "+",
+            "label": "Satisfação do cliente"
+          }
         ],
         "tags": [
           "Otimização",
@@ -131,9 +155,21 @@
         "subtitle": "Dashboard de Rentabilidade",
         "description": "A história de como auxiliámos uma empresa de TVDE a resolver um desafio crítico relacionado com a visibilidade da rentabilidade.",
         "stats": [
-          { "value": "Aumento", "symbol": "+", "label": "Rentabilidade por motorista" },
-          { "value": "Otimização", "symbol": "+", "label": "Horas de trabalho" },
-          { "value": "Redução", "symbol": "-", "label": "Custos operacionais" }
+          {
+            "value": "Aumento",
+            "symbol": "+",
+            "label": "Rentabilidade por motorista"
+          },
+          {
+            "value": "Otimização",
+            "symbol": "+",
+            "label": "Horas de trabalho"
+          },
+          {
+            "value": "Redução",
+            "symbol": "-",
+            "label": "Custos operacionais"
+          }
         ],
         "tags": [
           "Controlo de Gestão",
@@ -299,27 +335,35 @@
     }
   },
   "Blog": {
-    "title": "Blog | Datawise",
+    "title": "Blog",
     "description": "Artigos, guias e notícias sobre ciência de dados, machine learning e casos de sucesso da Datawise.",
     "ogDescription": "Insights e conhecimentos sobre ciência de dados e inteligência artificial",
-    "heading": "Blog Datawise",
-    "intro": "Insights, guias e casos de sucesso sobre ciência de dados, machine learning e inteligência artificial.",
+    "heading": "Ideias para pôr a informação <accent>a trabalhar.</accent>",
+    "intro": "Guias, exemplos por setor e casos sobre dados e inteligência artificial nas empresas.",
     "breadcrumbHome": "Início",
-    "featured": "EM DESTAQUE",
-    "readFullArticle": "Ler artigo completo",
-    "readMore": "Ler mais",
-    "noResults": "Nenhum resultado encontrado",
-    "noResultsDescription": "Não encontrámos nenhum artigo que corresponda aos seus critérios de pesquisa.",
-    "clearFilters": "Limpar filtros",
-    "backToBlog": "Voltar ao blog",
-    "readingTime": "de leitura",
-    "share": "Partilhar:",
-    "previous": "Anterior",
-    "next": "Próximo",
-    "contactUs": "Contacte-nos",
-    "ctaTitle": "Quer implementar soluções de IA na sua empresa?",
-    "ctaDescription": "Marque agora um diagnóstico gratuito com um dos nossos especialistas.",
-    "articleNotFound": "Artigo não encontrado"
+    "readMore": "Ler artigo",
+    "noResults": "Sem artigos de momento",
+    "noResultsDescription": "Não foi possível carregar os artigos. Tente novamente mais tarde.",
+    "readingTime": "min de leitura",
+    "ctaTitle": "Quer aplicar isto <accent>na sua empresa?</accent>",
+    "ctaDescription": "Marque um diagnóstico gratuito com um dos nossos especialistas.",
+    "eyebrow": "Blogue",
+    "all": "Todos",
+    "filterLabel": "Filtrar por categoria",
+    "categories": {
+      "Serviços": "Serviços",
+      "Setores": "Setores",
+      "Casos de Sucesso": "Casos de Sucesso",
+      "Legal": "Informação legal"
+    },
+    "inThisArticle": "Neste artigo",
+    "copyLink": "Copiar ligação",
+    "linkCopied": "Ligação copiada",
+    "copyFailed": "Copie o endereço da barra",
+    "related": "Continue a ler",
+    "portugueseOnly": "Texto disponível apenas em português.",
+    "indexCtaTitle": "Reconhece a sua empresa <accent>nalgum destes temas?</accent>",
+    "indexCtaText": "Começamos por um diagnóstico gratuito: ouvimos a direção e as equipas e dizemos por onde vale a pena começar."
   },
   "Privacy": {
     "title": "Política de Privacidade | Datawise",
@@ -463,10 +507,9 @@
     "description": "A página que procura não foi encontrada. Volte à página inicial da Datawise.",
     "ogTitle": "404 - Página não encontrada | DATAWISE",
     "ogDescription": "A página que procura não foi encontrada. Volte à página inicial da Datawise.",
-    "pageTitle": "Ops! Página não encontrada",
-    "pageDescription": "A página que procura não existe ou foi movida. Não se preocupe, estamos aqui para ajudar a encontrar o que precisa.",
-    "backButton": "← Voltar atrás",
-    "homeButton": "Ir para página inicial"
+    "pageTitle": "Esta página não existe.",
+    "pageDescription": "O endereço pode ter mudado. Volte ao início ou procure no blogue.",
+    "homeButton": "Ir para o início"
   },
   "ContactForm": {
     "title": "Deixe o seu contacto",
@@ -518,7 +561,7 @@
         },
         {
           "from": "Faturas",
-          "to": "Lançadas sem redigitar"
+          "to": "Prontas a lançar"
         },
         {
           "from": "Folhas de cálculo",
@@ -550,7 +593,7 @@
       "items": [
         {
           "title": "A equipa passa horas a copiar dados de um lado para o outro.",
-          "text": "Ligamos departamentos e aplicações para o trabalho seguir sem passos manuais.",
+          "text": "Ligamos departamentos e aplicações para o trabalho seguir com menos passos manuais.",
           "service": "Automação de processos"
         },
         {
@@ -560,7 +603,7 @@
         },
         {
           "title": "Cada folha de cálculo conta uma história diferente.",
-          "text": "Informação extraída e padronizada numa base consistente, pronta a analisar.",
+          "text": "Informação extraída e normalizada numa base consistente, pronta a analisar.",
           "service": "Normalização de dados"
         },
         {
@@ -583,7 +626,7 @@
     "approach": {
       "eyebrow": "Como trabalhamos",
       "title": "Começamos por ouvir. <accent>Ficamos para evoluir.</accent>",
-      "lead": "Cada projeto começa por perceber o seu negócio. Os primeiros resultados chegam em 3 a 6 semanas, com uma primeira versão validada pela sua equipa.",
+      "lead": "Cada projeto começa por perceber o seu negócio. Os primeiros resultados costumam chegar em 3 a 6 semanas, com uma primeira versão validada pela sua equipa.",
       "steps": [
         {
           "name": "01 · Diagnóstico",
@@ -641,7 +684,7 @@
       ],
       "board": {
         "findings": [
-          "Horas repetidas",
+          "Tarefas repetidas",
           "Dados duplicados",
           "Informação perdida"
         ],
@@ -700,7 +743,8 @@
       "more": "O seu setor não está aqui?",
       "moreLink": "Fale connosco.",
       "previous": "Setores anteriores",
-      "next": "Setores seguintes"
+      "next": "Setores seguintes",
+      "open": "Ver setor"
     },
     "faq": {
       "eyebrow": "Perguntas frequentes",
@@ -743,6 +787,14 @@
       "funding": "Cofinanciamento",
       "prrAlt": "Plano de Recuperação e Resiliência, República Portuguesa e União Europeia (NextGenerationEU)"
     }
+  },
+  "SectorPage": {
+    "examples": "Exemplos do que é possível",
+    "others": "Outros setores",
+    "tag": "Setor",
+    "formTitle": "Fale connosco sobre o seu caso",
+    "formText": "Conte-nos o que mais pesa no dia a dia. Entramos em contacto para marcar o diagnóstico gratuito.",
+    "submit": "Pedir contacto",
+    "privacy": "Usamos estes dados para responder ao seu pedido. Ver"
   }
 }
-

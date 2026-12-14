@@ -101,33 +101,81 @@
         "subtitle": "Optimización de tarifas one-way",
         "description": "Un ejemplo de éxito de una empresa de alquiler de autocaravanas, en la que conseguimos optimizar el proceso de gestión de la flota y, en consecuencia, mejorar sus resultados operativos.",
         "stats": [
-          { "value": "Mayor", "symbol": "+", "label": "Rentabilidad" },
-          { "value": "Reducción", "symbol": "-", "label": "Costes logísticos" },
-          { "value": "Mejora", "symbol": "+", "label": "Tasa de ocupación" }
+          {
+            "value": "Mayor",
+            "symbol": "+",
+            "label": "Rentabilidad"
+          },
+          {
+            "value": "Reducción",
+            "symbol": "-",
+            "label": "Costes logísticos"
+          },
+          {
+            "value": "Mejora",
+            "symbol": "+",
+            "label": "Tasa de ocupación"
+          }
         ],
-        "tags": ["Análisis de datos", "Machine Learning", "Python"]
+        "tags": [
+          "Análisis de datos",
+          "Machine Learning",
+          "Python"
+        ]
       },
       {
         "title": "Transportista de última milla",
         "subtitle": "Planificación de rutas",
         "description": "Otro caso de éxito con una empresa de transporte especializada en entregas de última milla, a la que ayudamos a resolver un reto operativo muy específico.",
         "stats": [
-          { "value": "Reducción", "symbol": "-", "label": "Tiempo de entrega" },
-          { "value": "Ahorro", "symbol": "-", "label": "Combustible" },
-          { "value": "Aumento", "symbol": "+", "label": "Satisfacción del cliente" }
+          {
+            "value": "Reducción",
+            "symbol": "-",
+            "label": "Tiempo de entrega"
+          },
+          {
+            "value": "Ahorro",
+            "symbol": "-",
+            "label": "Combustible"
+          },
+          {
+            "value": "Aumento",
+            "symbol": "+",
+            "label": "Satisfacción del cliente"
+          }
         ],
-        "tags": ["Optimización", "Georreferenciación", "Python"]
+        "tags": [
+          "Optimización",
+          "Georreferenciación",
+          "Python"
+        ]
       },
       {
         "title": "Empresa de VTC",
         "subtitle": "Panel de rentabilidad",
         "description": "La historia de cómo ayudamos a una empresa de VTC a resolver un reto crítico relacionado con la visibilidad de la rentabilidad.",
         "stats": [
-          { "value": "Aumento", "symbol": "+", "label": "Rentabilidad por conductor" },
-          { "value": "Optimización", "symbol": "+", "label": "Horas de trabajo" },
-          { "value": "Reducción", "symbol": "-", "label": "Costes operativos" }
+          {
+            "value": "Aumento",
+            "symbol": "+",
+            "label": "Rentabilidad por conductor"
+          },
+          {
+            "value": "Optimización",
+            "symbol": "+",
+            "label": "Horas de trabajo"
+          },
+          {
+            "value": "Reducción",
+            "symbol": "-",
+            "label": "Costes operativos"
+          }
         ],
-        "tags": ["Control de gestión", "Contabilidad analítica", "PowerBI"]
+        "tags": [
+          "Control de gestión",
+          "Contabilidad analítica",
+          "PowerBI"
+        ]
       }
     ]
   },
@@ -183,17 +231,29 @@
       {
         "title": "100 % portuguesa",
         "description": "Una empresa portuguesa, con ADN portugués, centrada en el mercado nacional y en las necesidades específicas de las empresas portuguesas.",
-        "features": ["Conocimiento profundo del mercado local", "Soporte técnico en portugués", "Cercanía con el cliente"]
+        "features": [
+          "Conocimiento profundo del mercado local",
+          "Soporte técnico en portugués",
+          "Cercanía con el cliente"
+        ]
       },
       {
         "title": "Agilidad",
         "description": "Nos adaptamos rápidamente a los cambios del mercado y a las necesidades específicas de cada cliente.",
-        "features": ["Metodologías ágiles", "Respuestas rápidas", "Soluciones personalizadas"]
+        "features": [
+          "Metodologías ágiles",
+          "Respuestas rápidas",
+          "Soluciones personalizadas"
+        ]
       },
       {
         "title": "Compromiso con los resultados",
         "description": "El éxito de nuestros clientes es nuestro éxito. Nos centramos en aportar valor real y medible.",
-        "features": ["Objetivos medibles", "Resultados demostrados", "Colaboración a largo plazo"]
+        "features": [
+          "Objetivos medibles",
+          "Resultados demostrados",
+          "Colaboración a largo plazo"
+        ]
       }
     ]
   },
@@ -275,27 +335,35 @@
     }
   },
   "Blog": {
-    "title": "Blog | Datawise",
+    "title": "Blog",
     "description": "Artículos, guías y noticias sobre ciencia de datos, machine learning y casos de éxito de Datawise.",
     "ogDescription": "Ideas y conocimientos sobre ciencia de datos e inteligencia artificial",
-    "heading": "Blog de Datawise",
-    "intro": "Ideas, guías y casos de éxito sobre ciencia de datos, machine learning e inteligencia artificial.",
+    "heading": "Ideas para poner la información <accent>a trabajar.</accent>",
+    "intro": "Guías, ejemplos por sector y casos sobre datos e inteligencia artificial en las empresas.",
     "breadcrumbHome": "Inicio",
-    "featured": "DESTACADO",
-    "readFullArticle": "Leer el artículo completo",
-    "readMore": "Leer más",
-    "noResults": "No se han encontrado resultados",
-    "noResultsDescription": "No hemos encontrado ningún artículo que coincida con sus criterios de búsqueda.",
-    "clearFilters": "Borrar filtros",
-    "backToBlog": "Volver al blog",
-    "readingTime": "de lectura",
-    "share": "Compartir:",
-    "previous": "Anterior",
-    "next": "Siguiente",
-    "contactUs": "Contáctenos",
-    "ctaTitle": "¿Quiere implantar soluciones de IA en su empresa?",
-    "ctaDescription": "Reserve ahora un diagnóstico gratuito con uno de nuestros especialistas.",
-    "articleNotFound": "Artículo no encontrado"
+    "readMore": "Leer artículo",
+    "noResults": "No hay artículos por ahora",
+    "noResultsDescription": "No se han podido cargar los artículos. Inténtelo de nuevo más tarde.",
+    "readingTime": "min de lectura",
+    "ctaTitle": "¿Quiere aplicar esto <accent>en su empresa?</accent>",
+    "ctaDescription": "Reserve un diagnóstico gratuito con uno de nuestros especialistas.",
+    "eyebrow": "Blog",
+    "all": "Todos",
+    "filterLabel": "Filtrar por categoría",
+    "categories": {
+      "Serviços": "Servicios",
+      "Setores": "Sectores",
+      "Casos de Sucesso": "Casos de éxito",
+      "Legal": "Información legal"
+    },
+    "inThisArticle": "En este artículo",
+    "copyLink": "Copiar enlace",
+    "linkCopied": "Enlace copiado",
+    "copyFailed": "Copie la dirección de la barra",
+    "related": "Siga leyendo",
+    "portugueseOnly": "Texto disponible solo en portugués.",
+    "indexCtaTitle": "¿Reconoce a su empresa <accent>en alguno de estos temas?</accent>",
+    "indexCtaText": "Empezamos con un diagnóstico gratuito: escuchamos a la dirección y a los equipos y le decimos por dónde vale la pena empezar."
   },
   "Privacy": {
     "title": "Política de privacidad | Datawise",
@@ -395,9 +463,18 @@
       "subtitle": "Empresas que utilizan nuestra solución de gestión del correo con IA.",
       "cta": "Quiero estos resultados",
       "stats": [
-        { "value": "70%", "label": "Reducción del tiempo dedicado al correo" },
-        { "value": "3×", "label": "Más rapidez al responder a los clientes" },
-        { "value": "95%", "label": "Precisión en la clasificación automática" }
+        {
+          "value": "70%",
+          "label": "Reducción del tiempo dedicado al correo"
+        },
+        {
+          "value": "3×",
+          "label": "Más rapidez al responder a los clientes"
+        },
+        {
+          "value": "95%",
+          "label": "Precisión en la clasificación automática"
+        }
       ]
     },
     "contactForm": {
@@ -430,10 +507,9 @@
     "description": "No se ha encontrado la página que busca. Vuelva a la página de inicio de Datawise.",
     "ogTitle": "404 - Página no encontrada | DATAWISE",
     "ogDescription": "No se ha encontrado la página que busca. Vuelva a la página de inicio de Datawise.",
-    "pageTitle": "¡Vaya! Página no encontrada",
-    "pageDescription": "La página que busca no existe o se ha movido. No se preocupe, estamos aquí para ayudarle a encontrar lo que necesita.",
-    "backButton": "← Volver atrás",
-    "homeButton": "Ir a la página de inicio"
+    "pageTitle": "Esta página no existe.",
+    "pageDescription": "Es posible que la dirección haya cambiado. Vuelva al inicio o consulte el blog.",
+    "homeButton": "Ir al inicio"
   },
   "ContactForm": {
     "title": "Déjenos sus datos de contacto",
@@ -449,7 +525,7 @@
     "submitSchedule": "Concertar una reunión",
     "submitting": "Enviando...",
     "successTitle": "¡Mensaje enviado!",
-    "successMessage": "Gracias por su contacto. Nos pondremos en contacto con usted en breve.",
+    "successMessage": "Gracias por escribirnos. Nos pondremos en contacto con usted en breve.",
     "errorMessage": "Se ha producido un error al enviar. Inténtelo de nuevo.",
     "requiredField": "Este campo es obligatorio",
     "invalidEmail": "Correo electrónico no válido",
@@ -479,12 +555,30 @@
       "outcomeTitle": "Organizada, empieza a <accent>trabajar para usted.</accent>",
       "outcomeText": "Menos tareas repetidas y decisiones basadas en datos.",
       "labels": [
-        { "from": "Correos", "to": "Pedidos registrados" },
-        { "from": "Facturas", "to": "Contabilizadas sin reescribir" },
-        { "from": "Hojas de cálculo", "to": "Un solo panel" },
-        { "from": "Proveedores", "to": "Ofertas comparadas" },
-        { "from": "Pedidos", "to": "ROI" },
-        { "from": "Clientes", "to": "" }
+        {
+          "from": "Correos",
+          "to": "Pedidos registrados"
+        },
+        {
+          "from": "Facturas",
+          "to": "Listas para contabilizar"
+        },
+        {
+          "from": "Hojas de cálculo",
+          "to": "Un solo panel"
+        },
+        {
+          "from": "Proveedores",
+          "to": "Ofertas comparadas"
+        },
+        {
+          "from": "Pedidos",
+          "to": "ROI"
+        },
+        {
+          "from": "Clientes",
+          "to": ""
+        }
       ]
     },
     "about": {
@@ -497,25 +591,53 @@
       "title": "¿Reconoce alguna <accent>de estas situaciones?</accent>",
       "lead": "Díganos qué es lo que más pesa en su empresa. Empezamos por ahí.",
       "items": [
-        { "title": "El equipo pasa horas copiando datos de un lado a otro.", "text": "Conectamos departamentos y aplicaciones para que el trabajo avance sin pasos manuales.", "service": "Automatización de procesos" },
-        { "title": "Nadie encuentra el documento correcto a la primera.", "text": "Documentos, correos, CV y solicitudes organizados y dirigidos automáticamente.", "service": "Clasificación inteligente" },
-        { "title": "Cada hoja de cálculo cuenta una historia diferente.", "text": "Información extraída y estandarizada en una base coherente, lista para analizar.", "service": "Normalización de datos" },
-        { "title": "Decidimos por intuición y, a veces, tarde.", "text": "Previsiones a partir de sus datos, para actuar a tiempo.", "service": "Modelos predictivos" },
-        { "title": "Los turnos y la planificación aún se hacen a mano.", "text": "Equipos, tareas y recursos distribuidos de forma más eficiente.", "service": "Optimización operativa" },
-        { "title": "Sabemos lo que hizo la competencia cuando ya es tarde.", "text": "Competidores, tendencias y opinión pública bajo seguimiento continuo.", "service": "Inteligencia competitiva" }
+        {
+          "title": "El equipo pasa horas copiando datos de un lado a otro.",
+          "text": "Conectamos departamentos y aplicaciones para que el trabajo avance con menos pasos manuales.",
+          "service": "Automatización de procesos"
+        },
+        {
+          "title": "Nadie encuentra el documento correcto a la primera.",
+          "text": "Documentos, correos, CV y solicitudes organizados y dirigidos automáticamente.",
+          "service": "Clasificación inteligente"
+        },
+        {
+          "title": "Cada hoja de cálculo cuenta una historia diferente.",
+          "text": "Información extraída y estandarizada en una base coherente, lista para analizar.",
+          "service": "Normalización de datos"
+        },
+        {
+          "title": "Decidimos por intuición y, a veces, tarde.",
+          "text": "Previsiones a partir de sus datos, para actuar a tiempo.",
+          "service": "Modelos predictivos"
+        },
+        {
+          "title": "Los turnos y la planificación aún se hacen a mano.",
+          "text": "Equipos, tareas y recursos distribuidos de forma más eficiente.",
+          "service": "Optimización operativa"
+        },
+        {
+          "title": "Sabemos lo que hizo la competencia cuando ya es tarde.",
+          "text": "Competidores, tendencias y opinión pública bajo seguimiento continuo.",
+          "service": "Inteligencia competitiva"
+        }
       ]
     },
     "approach": {
       "eyebrow": "Cómo trabajamos",
       "title": "Empezamos por escuchar. <accent>Nos quedamos para evolucionar.</accent>",
-      "lead": "Cada proyecto empieza por entender su negocio. Los primeros resultados llegan en 3 a 6 semanas, con una primera versión validada por su equipo.",
+      "lead": "Cada proyecto empieza por entender su negocio. Los primeros resultados suelen llegar en 3 a 6 semanas, con una primera versión validada por su equipo.",
       "steps": [
         {
           "name": "01 · Diagnóstico",
           "eyebrow": "",
           "title": "Diagnóstico",
           "text": "Comprendemos el negocio en profundidad: procesos, sistemas y datos disponibles. Identificamos oportunidades y priorizamos lo que más valor aporta.",
-          "ticks": ["Conversaciones con la dirección y los equipos", "Análisis de procesos, sistemas y documentos", "Hoja de ruta de prioridades, con el impacto estimado"],
+          "ticks": [
+            "Conversaciones con la dirección y los equipos",
+            "Análisis de procesos, sistemas y documentos",
+            "Hoja de ruta de prioridades, con el impacto estimado"
+          ],
           "chips": []
         },
         {
@@ -524,14 +646,27 @@
           "title": "Módulos listos para usar",
           "text": "Módulos ya construidos, que activa según los necesita, para ver resultados antes.",
           "ticks": [],
-          "chips": ["Clientes y Propuestas", "Licitaciones Públicas", "Gestión de Operaciones", "Gestión Documental", "Inventario y Stock", "Selección de Personal", "Control Financiero", "Asistentes on Demand"]
+          "chips": [
+            "Clientes y Propuestas",
+            "Licitaciones Públicas",
+            "Gestión de Operaciones",
+            "Gestión Documental",
+            "Inventario y Stock",
+            "Selección de Personal",
+            "Control Financiero",
+            "Asistentes on Demand"
+          ]
         },
         {
           "name": "03 · A medida",
           "eyebrow": "",
           "title": "Desarrollo a medida",
-          "text": "Las reglas, los precios y la forma de trabajar que le distinguen no se compran en la estantería. Esa parte la diseñamos con usted y la conectamos a los sistemas que ya utiliza.",
-          "ticks": ["Análisis y modelado de lo que es específico", "Integración con sus sistemas", "Protección de lo que le diferencia"],
+          "text": "Las reglas, los precios y la forma de trabajar que le distinguen no se compran ya hechos. Esa parte la diseñamos con usted y la conectamos a los sistemas que ya utiliza.",
+          "ticks": [
+            "Análisis y modelado de lo que es específico",
+            "Integración con sus sistemas",
+            "Protección de lo que le diferencia"
+          ],
           "chips": []
         },
         {
@@ -539,13 +674,26 @@
           "eyebrow": "",
           "title": "Acompañamiento",
           "text": "La solución entra en el día a día del equipo y sigue mejorando después de la entrega.",
-          "ticks": ["Implementación", "Formación del equipo", "Soporte y evolución continua"],
+          "ticks": [
+            "Implementación",
+            "Formación del equipo",
+            "Soporte y evolución continua"
+          ],
           "chips": []
         }
       ],
       "board": {
-        "findings": ["Horas repetidas", "Datos duplicados", "Información perdida"],
-        "modules": ["Clientes y Propuestas", "Gestión Documental", "Gestión de Operaciones", "Control Financiero"],
+        "findings": [
+          "Tareas repetidas",
+          "Datos duplicados",
+          "Información perdida"
+        ],
+        "modules": [
+          "Clientes y Propuestas",
+          "Gestión Documental",
+          "Gestión de Operaciones",
+          "Control Financiero"
+        ],
         "custom": "Su módulo"
       }
     },
@@ -555,20 +703,48 @@
       "lead": "Algunos ejemplos de lo que la inteligencia artificial puede hacer en cada área.",
       "label": "Sectores de actividad",
       "items": [
-        { "name": "Turismo", "text": "Itinerarios por chat para visitantes e indicadores en un solo panel." },
-        { "name": "Finanzas y Contabilidad", "text": "Documentos leídos, validados y listos para contabilizar." },
-        { "name": "Transportes", "text": "Rutas planificadas y costes de la flota en un solo panel." },
-        { "name": "Administración Pública", "text": "Clasificación de solicitudes y quejas, validada por su equipo." },
-        { "name": "Construcción e Ingeniería", "text": "Presupuestar a partir del histórico y comparar ofertas de proveedores." },
-        { "name": "Industria", "text": "Planificar la producción con los datos del ERP y prever stock y compras." },
-        { "name": "Comercio y Distribución", "text": "Pedidos por correo y WhatsApp en el ERP y reposición de stock sugerida." },
-        { "name": "Salud", "text": "Citas reservadas y confirmadas automáticamente." },
-        { "name": "Jurídico", "text": "Buscar en documentos y jurisprudencia, con la fuente citada." }
+        {
+          "name": "Turismo",
+          "text": "Itinerarios por chat para visitantes e indicadores en un solo panel."
+        },
+        {
+          "name": "Finanzas y Contabilidad",
+          "text": "Documentos leídos, validados y listos para contabilizar."
+        },
+        {
+          "name": "Transportes",
+          "text": "Rutas planificadas y costes de la flota en un solo panel."
+        },
+        {
+          "name": "Administración Pública",
+          "text": "Clasificación de solicitudes y quejas, validada por su equipo."
+        },
+        {
+          "name": "Construcción e Ingeniería",
+          "text": "Presupuestar a partir del histórico y comparar ofertas de proveedores."
+        },
+        {
+          "name": "Industria",
+          "text": "Planificar la producción con los datos del ERP y prever stock y compras."
+        },
+        {
+          "name": "Comercio y Distribución",
+          "text": "Pedidos por correo y WhatsApp en el ERP y reposición de stock sugerida."
+        },
+        {
+          "name": "Salud",
+          "text": "Citas reservadas y confirmadas automáticamente."
+        },
+        {
+          "name": "Jurídico",
+          "text": "Buscar en documentos y jurisprudencia, con la fuente citada."
+        }
       ],
       "more": "¿Su sector no está aquí?",
       "moreLink": "Hable con nosotros.",
       "previous": "Sectores anteriores",
-      "next": "Sectores siguientes"
+      "next": "Sectores siguientes",
+      "open": "Ver sector"
     },
     "faq": {
       "eyebrow": "Preguntas frecuentes",
@@ -576,10 +752,22 @@
       "lead": "¿Otra duda?",
       "leadLink": "Se la aclaramos en el diagnóstico gratuito.",
       "items": [
-        { "question": "¿Por dónde empiezo?", "answer": "Por un diagnóstico gratuito. Escuchamos a la dirección y a los equipos y entregamos una hoja de ruta de prioridades." },
-        { "question": "¿Necesito tener los datos organizados?", "answer": "No. Organizar y estructurar la información forma parte del trabajo." },
-        { "question": "¿Tengo que cambiar los programas que ya uso?", "answer": "La idea es integrar con lo que ya tiene. Si algún sistema no lo permite, se lo diremos en el diagnóstico." },
-        { "question": "¿Cuándo veré resultados?", "answer": "Una primera versión suele mostrar resultados en 3 a 6 semanas." }
+        {
+          "question": "¿Por dónde empiezo?",
+          "answer": "Por un diagnóstico gratuito. Escuchamos a la dirección y a los equipos y entregamos una hoja de ruta de prioridades."
+        },
+        {
+          "question": "¿Necesito tener los datos organizados?",
+          "answer": "No. Organizar y estructurar la información forma parte del trabajo."
+        },
+        {
+          "question": "¿Tengo que cambiar los programas que ya uso?",
+          "answer": "La idea es integrar con lo que ya tiene. Si algún sistema no lo permite, se lo diremos en el diagnóstico."
+        },
+        {
+          "question": "¿Cuándo veré resultados?",
+          "answer": "Una primera versión suele mostrar resultados en 3 a 6 semanas."
+        }
       ]
     },
     "closing": {
@@ -599,5 +787,14 @@
       "funding": "Cofinanciación",
       "prrAlt": "Plan de Recuperación y Resiliencia, República Portuguesa y Unión Europea (NextGenerationEU)"
     }
+  },
+  "SectorPage": {
+    "examples": "Ejemplos de lo que es posible",
+    "others": "Otros sectores",
+    "tag": "Sector",
+    "formTitle": "Hable con nosotros sobre su caso",
+    "formText": "Cuéntenos qué es lo que más pesa en el día a día. Nos pondremos en contacto para concertar el diagnóstico gratuito.",
+    "submit": "Solicitar contacto",
+    "privacy": "Usamos estos datos para responder a su solicitud. Ver la"
   }
 }

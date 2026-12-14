@@ -21,9 +21,11 @@ export default function Statement({text}: {text: string}) {
   const total = words.length;
 
   useEffect(() => {
+    // Captured here: a scroll during a page change can still call `update` after the ref is cleared.
+    const paragraph = element.current!;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const update = () => {
-      const {top} = element.current!.getBoundingClientRect();
+      const {top} = paragraph.getBoundingClientRect();
       const vh = window.innerHeight;
       const progress = reducedMotion ? 1 : clamp((vh * 0.95 - top) / (vh * 0.4));
       setLit(Math.round(progress * total));

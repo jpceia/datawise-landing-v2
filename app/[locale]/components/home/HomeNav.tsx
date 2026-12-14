@@ -2,6 +2,7 @@
 
 import {useEffect, useRef, useState} from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import {useTranslations} from 'next-intl';
 import BookingButton from './BookingButton';
 import {cx} from './cx';
@@ -14,22 +15,33 @@ const THEME_CLASSES: Record<NavTheme, string> = {
   light: 'nav solid on-light'
 };
 
-/** Header that follows the hero, then the `data-theme` of the section beneath it. */
-export default function HomeNav() {
+interface HomeNavProps {
+  home: string;
+  links: {href: string; label: string; current?: boolean}[];
+}
+
+/** Header that follows the landing hero, if there is one, then the `data-theme` of the section beneath it. */
+export default function HomeNav({home, links}: HomeNavProps) {
   const t = useTranslations('Home.nav');
   const nav = useRef<HTMLElement>(null);
   const [theme, setTheme] = useState<NavTheme>('clear');
 
   useEffect(() => {
-    const hero = document.getElementById('hero')!;
+    // Captured here: a scroll during a page change can still call `update` after the ref is cleared.
+    const header = nav.current!;
+    const hero = document.getElementById('hero');
     const themed = Array.from(document.querySelectorAll<HTMLElement>('[data-theme]'));
 
     const update = () => {
-      const probe = nav.current!.offsetHeight / 2;
-      const heroBottom = hero.getBoundingClientRect().bottom;
+      const probe = header.offsetHeight / 2;
+      const heroBottom = hero?.getBoundingClientRect().bottom ?? 0;
       if (heroBottom > probe) {
         // Clear while the hero is pinned, solid ink as soon as its content starts to leave.
         setTheme(heroBottom < window.innerHeight - 4 ? 'dark' : 'clear');
+        return;
+      }
+      if (!hero && window.scrollY <= 8) {
+        setTheme('clear');
         return;
       }
       const current = themed.find(element => {
@@ -50,15 +62,14 @@ export default function HomeNav() {
 
   return (
     <header ref={nav} className={cx(THEME_CLASSES[theme])}>
-      <a className={cx('brand')} href="#top" aria-label={t('home')}>
+      <Link className={cx('brand')} href={home} aria-label={t('home')}>
         <Image className={cx('brand-light')} src="/Datawise_Secundario.png" alt="" width={2664} height={341} sizes="172px" priority />
         <Image className={cx('brand-color')} src="/Datawise_Principal.png" alt="" width={2664} height={341} sizes="172px" priority />
-      </a>
+      </Link>
       <nav className={cx('nav-links')} aria-label={t('label')}>
-        <a href="#solutions">{t('solutions')}</a>
-        <a href="#approach">{t('approach')}</a>
-        <a href="#sectors">{t('sectors')}</a>
-        <a href="#faq">{t('faq')}</a>
+        {links.map(({href, label, current}) => (
+          <Link key={href} href={href} aria-current={current ? 'page' : undefined}>{label}</Link>
+        ))}
       </nav>
       <BookingButton look="nav-cta">{t('cta')}</BookingButton>
     </header>

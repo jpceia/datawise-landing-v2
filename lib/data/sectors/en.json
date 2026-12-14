@@ -1,0 +1,164 @@
+{
+  "turismo": {
+    "title": "Fewer repetitive tasks, <accent>more time for your visitors.</accent>",
+    "lead": "Enquiries, bookings and indicators in one place, so the team can focus on hospitality.",
+    "examples": [
+      {
+        "title": "Itineraries by chat",
+        "text": "Visitors say what they are looking for and get suggestions based on what you offer."
+      },
+      {
+        "title": "Answering enquiries",
+        "text": "Booking and group e-mails read and routed, with a draft reply to review."
+      },
+      {
+        "title": "Indicators on one dashboard",
+        "text": "Occupancy, revenue and sales channels side by side, with no spreadsheets to merge."
+      }
+    ]
+  },
+  "financeiro": {
+    "title": "Less manual data entry, <accent>more time for analysis.</accent>",
+    "lead": "Documents read and validated, and accounts you can understand in time to decide.",
+    "examples": [
+      {
+        "title": "Invoice reading",
+        "text": "Data extracted and validated, ready to post. Exceptions are left to your team."
+      },
+      {
+        "title": "From SAF-T to dashboard",
+        "text": "Results, cash and ratios from the Portuguese accounting file you already produce."
+      },
+      {
+        "title": "Document matching",
+        "text": "Invoices, orders and payments cross-checked, with differences flagged."
+      }
+    ]
+  },
+  "transportes": {
+    "title": "Every trip planned, <accent>every cost in view.</accent>",
+    "lead": "Routes, fleet and transport documents connected, so you decide on today's numbers.",
+    "examples": [
+      {
+        "title": "Route planning",
+        "text": "Suggestions that take schedules, capacity and distance into account."
+      },
+      {
+        "title": "Fleet costs",
+        "text": "Fuel, maintenance and tolls per vehicle on a single dashboard."
+      },
+      {
+        "title": "Transport documents",
+        "text": "Delivery notes and proofs of delivery read and linked to the right job."
+      }
+    ]
+  },
+  "administracao-publica": {
+    "title": "Every request in the right department, <accent>with your team deciding.</accent>",
+    "lead": "Less time routing and searching, more time answering citizens.",
+    "examples": [
+      {
+        "title": "Triage of requests and complaints",
+        "text": "Sorted by subject and urgency, validated by people who know the service."
+      },
+      {
+        "title": "Document search",
+        "text": "Regulations, minutes and case files searched in plain language, with the source shown."
+      },
+      {
+        "title": "Service indicators",
+        "text": "Volumes, deadlines and most frequent subjects on a single dashboard."
+      }
+    ]
+  },
+  "construcao": {
+    "title": "Faster estimates, <accent>built on what you learned on site.</accent>",
+    "lead": "Your history of estimates, quotes and projects starts helping with the next tender.",
+    "examples": [
+      {
+        "title": "Estimates from past projects",
+        "text": "Items and prices from earlier works suggested for each bill of quantities."
+      },
+      {
+        "title": "Quote comparison",
+        "text": "Supplier quotes on the same grid, with omissions and differences flagged."
+      },
+      {
+        "title": "Site documentation",
+        "text": "Contracts, drawings and records organised and easy to consult."
+      }
+    ]
+  },
+  "industria": {
+    "title": "Production planned with the data <accent>your ERP already has.</accent>",
+    "lead": "Planning, stock and purchasing based on history instead of scattered spreadsheets.",
+    "examples": [
+      {
+        "title": "Production planning",
+        "text": "Orders and resources organised from your ERP data."
+      },
+      {
+        "title": "Stock and purchasing forecasts",
+        "text": "Needs estimated from consumption and orders."
+      },
+      {
+        "title": "Order entry",
+        "text": "Orders that arrive by e-mail or PDF prepared for the ERP."
+      }
+    ]
+  },
+  "retalho": {
+    "title": "From order to restocking, <accent>without retyping.</accent>",
+    "lead": "Orders, stock and sales connected, so your team can look after customers.",
+    "examples": [
+      {
+        "title": "Orders into the ERP",
+        "text": "Requests received by e-mail and WhatsApp interpreted and ready to confirm."
+      },
+      {
+        "title": "Suggested restocking",
+        "text": "Quantities proposed per store or warehouse, based on sales."
+      },
+      {
+        "title": "Sales by product and customer",
+        "text": "Margins, turnover and trends on a single dashboard."
+      }
+    ]
+  },
+  "saude": {
+    "title": "Fewer phone calls, <accent>more time for patients.</accent>",
+    "lead": "Lighter admin work for the clinic, with your team always in control.",
+    "examples": [
+      {
+        "title": "Appointment booking",
+        "text": "Requests answered and times confirmed automatically."
+      },
+      {
+        "title": "Confirmations and reminders",
+        "text": "Messages before the appointment, and freed slots offered again after cancellations."
+      },
+      {
+        "title": "Administrative documents",
+        "text": "Requisitions, invoices and forms read and filed in the right record."
+      }
+    ]
+  },
+  "juridico": {
+    "title": "Find the answer, <accent>and show the source.</accent>",
+    "lead": "Search across documents and case law, with the citation in view so you can check it.",
+    "examples": [
+      {
+        "title": "Search with cited sources",
+        "text": "Questions in plain language about legislation, rulings and your own documents."
+      },
+      {
+        "title": "Contract review",
+        "text": "Clauses, deadlines and differences between versions flagged for your analysis."
+      },
+      {
+        "title": "Organised archive",
+        "text": "Filings and documents classified by client and case."
+      }
+    ]
+  }
+}

@@ -3,6 +3,8 @@ import {getPosts} from '@/lib/sanity/client';
 import {BlogEntry} from '@/types/sanity';
 import {routing} from '@/i18n/routing';
 import {localizedUrl} from '@/lib/seo';
+import {MODULE_IDS} from '@/lib/data/datawiseOs';
+import {SECTORS} from '@/lib/data/sectors';
 
 export const revalidate = 3600;
 
@@ -41,6 +43,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: SitemapEntry[] = [
     {path: '', changeFrequency: 'daily', priority: 1.0},
     {path: '/blog', changeFrequency: 'daily', priority: 0.9},
+    ...['/datawise-os', ...MODULE_IDS.map(id => `/datawise-os/${id}`), ...SECTORS.map(({slug}) => `/setores/${slug}`)].map(path => ({
+      path,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8
+    })),
     ...blogPosts.map(post => ({
       path: `/${post.slug.current}`,
       changeFrequency: 'monthly' as const,

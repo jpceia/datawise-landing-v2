@@ -1,4 +1,3 @@
-import {IBM_Plex_Mono, Inter_Tight} from 'next/font/google';
 import {useTranslations} from 'next-intl';
 import About from './About';
 import Approach from './Approach';
@@ -11,29 +10,17 @@ import HomeRoot from './HomeRoot';
 import Problems from './Problems';
 import Sectors from './Sectors';
 import {cx} from './cx';
-
-const interTight = Inter_Tight({
-  subsets: ['latin'],
-  weight: ['500', '600'],
-  variable: '--font-inter-tight',
-  display: 'swap'
-});
-
-const plexMono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: '500',
-  variable: '--font-plex-mono',
-  display: 'swap'
-});
+import {fontClassName} from './fonts';
 
 /** New landing page, with its own header and footer (see `SiteFrame`). */
 export default function HomeLanding() {
   const t = useTranslations('Home');
+  const links = ['solutions', 'approach', 'sectors', 'faq'].map(id => ({href: `#${id}`, label: t(`nav.${id}`)}));
 
   return (
-    <HomeRoot fontClassName={`${interTight.variable} ${plexMono.variable}`}>
+    <HomeRoot fontClassName={fontClassName}>
       <a className={cx('skip')} href="#about">{t('skip')}</a>
-      <HomeNav />
+      <HomeNav home="#top" links={links} />
       <main id="top">
         <HomeHero />
         <About />
