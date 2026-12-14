@@ -43,7 +43,7 @@ Miden campañas, permiten mostrarle anuncios nuestros en otros sitios e identifi
 
 - **Vercel**, donde está alojado el sitio, cuenta visitas y mide la rapidez de las páginas sin guardar cookies en su dispositivo.
 - **HubSpot** recibe los datos que escribe en los formularios, cuando los envía.
-- **Calendly** solo se carga si pide reservar una reunión. A partir de ahí, puede guardar sus propias cookies, según la [política de privacidad de Calendly](https://calendly.com/legal/privacy-notice).
+- **Cal.com** solo se carga si pide reservar una reunión. A partir de ahí, puede guardar sus propias cookies, según la [política de privacidad de Cal.com](https://cal.com/privacy).
 
 ## Quién recibe los datos
 

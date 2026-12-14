@@ -30,7 +30,7 @@ Careers/hiring section.
 Tech stack logos gallery.
 
 ## CallToAction.tsx
-Final conversion CTA with light/dark variant prop. Calendly popup button.
+Final conversion CTA with light/dark variant prop. Cal.com booking popup button.
 
 ## Conventions
 - Translations via `useTranslations()` with section-specific namespace

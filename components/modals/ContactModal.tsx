@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { sendGTMEvent } from "@next/third-parties/google";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { CheckCircle } from "lucide-react";
-import { ensureCalendlyLoaded } from "@/lib/calendly";
+import { openCalBooking } from "@/lib/cal";
 import {
   EMPTY_LEAD,
   hasLeadForm,
@@ -38,7 +38,7 @@ export default function ContactModal({
 
   const lastPartialEmail = useRef("");
 
-  const calendlyUrl = process.env.NEXT_PUBLIC_CALENDLY_URL || "";
+  const calUrl = process.env.NEXT_PUBLIC_CAL_URL || "";
 
   if (!enabled || !hasLeadForm) {
     return null;
@@ -75,7 +75,7 @@ export default function ContactModal({
     const errs = validateLead(form, t);
     setErrors(errs);
     if (Object.keys(errs).length > 0) return;
-    if (!calendlyUrl) return;
+    if (!calUrl) return;
 
     setStatus("submitting");
 
@@ -84,21 +84,13 @@ export default function ContactModal({
     });
 
     try {
-      await ensureCalendlyLoaded();
-      if (!window.Calendly) {
-        setStatus("error");
-        return;
-      }
+      await openCalBooking(calUrl, {
+        name: form.name,
+        email: form.email,
+        notes: form.message,
+      });
 
       sendGTMEvent({ event: "lead_schedule", value: 1 });
-
-      window.Calendly.initPopupWidget({
-        url: calendlyUrl,
-        prefill: {
-          name: form.name,
-          email: form.email,
-        },
-      });
 
       setForm(EMPTY_LEAD);
       setStatus("idle");
@@ -219,7 +211,7 @@ export default function ContactModal({
                   <button
                     type="button"
                     onClick={handleScheduleSubmit}
-                    disabled={status === "submitting" || !calendlyUrl}
+                    disabled={status === "submitting" || !calUrl}
                     className="rounded-lg bg-[#EF4444] px-7 py-3.5 text-base font-semibold text-white shadow-md shadow-[#EF4444]/40 transition-all hover:-translate-y-0.5 hover:bg-[#DC2626] hover:shadow-lg hover:shadow-[#DC2626]/50 disabled:opacity-60"
                   >
                     {t("submitSchedule")}
