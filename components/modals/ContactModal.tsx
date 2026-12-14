@@ -1,13 +1,12 @@
 "use client";
 
-import { useRef, useState, FormEvent } from "react";
+import { useState, FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { sendGTMEvent } from "@next/third-parties/google";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { CheckCircle } from "lucide-react";
 import { ensureCalendlyLoaded } from "@/lib/calendly";
 import {
-  EMAIL_REGEX,
   EMPTY_LEAD,
   hasLeadForm,
   LeadData,
@@ -35,30 +34,11 @@ export default function ContactModal({
   const [form, setForm] = useState<LeadData>(EMPTY_LEAD);
   const [errors, setErrors] = useState<LeadErrors>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
-  const lastPartialEmailRef = useRef<string | null>(null);
 
   const calendlyUrl = process.env.NEXT_PUBLIC_CALENDLY_URL || "";
 
   if (!enabled || !hasLeadForm) {
     return null;
-  }
-
-  async function submitPartialToHubspot() {
-    const email = form.email.trim();
-    if (!email || !EMAIL_REGEX.test(email)) return;
-    if (lastPartialEmailRef.current === email) return;
-    lastPartialEmailRef.current = email;
-
-    try {
-      const ok = await submitLead(form);
-      if (ok) {
-        sendGTMEvent({ event: "lead_partial", value: 1 });
-      } else {
-        lastPartialEmailRef.current = null;
-      }
-    } catch {
-      lastPartialEmailRef.current = null;
-    }
   }
 
   async function handleContactSubmit(e: FormEvent) {
@@ -75,7 +55,6 @@ export default function ContactModal({
       sendGTMEvent({ event: "lead_contact", value: 1 });
       setStatus("success");
       setForm(EMPTY_LEAD);
-      lastPartialEmailRef.current = null;
     } catch {
       setStatus("error");
     }
@@ -133,7 +112,6 @@ export default function ContactModal({
     if (!nextOpen) {
       setStatus("idle");
       setErrors({});
-      lastPartialEmailRef.current = null;
     }
     onOpenChange(nextOpen);
   }
@@ -190,7 +168,6 @@ export default function ContactModal({
                     type="email"
                     value={form.email}
                     onChange={(e) => handleChange("email", e.target.value)}
-                    onBlur={submitPartialToHubspot}
                     className={inputClass("email")}
                   />
                 </Field>

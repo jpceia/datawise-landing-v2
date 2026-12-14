@@ -21,7 +21,7 @@ export default function Closing() {
           </div>
         </div>
         <div className={cx('closing-art')}>
-          <Image src="/images/home/closing-module.webp" alt="" width={760} height={760} sizes="(max-width: 720px) 84vw, 42vw" />
+          <Image src="/images/home/closing-module.webp" alt="" width={1160} height={900} quality={92} sizes="(max-width: 720px) 84vw, 42vw" />
         </div>
       </div>
     </section>

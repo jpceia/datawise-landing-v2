@@ -23,7 +23,7 @@ function isLandingPath(pathname: string): boolean {
 }
 
 /** Pages still in the previous design. All the others bring their own header and footer. */
-const PREVIOUS_DESIGN = ['automacao-financeira', 'landing-cvs', 'landing-emails', 'landing-lex', 'lp', 'proposta-topo'];
+const PREVIOUS_DESIGN = ['lp', 'proposta-topo'];
 
 function hasOwnFrame(pathname: string): boolean {
   const [first] = pageSegments(pathname);

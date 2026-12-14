@@ -363,7 +363,7 @@
     "related": "Continue a ler",
     "portugueseOnly": "Texto disponível apenas em português.",
     "indexCtaTitle": "Reconhece a sua empresa <accent>nalgum destes temas?</accent>",
-    "indexCtaText": "Começamos por um diagnóstico gratuito: ouvimos a direção e as equipas e dizemos por onde vale a pena começar."
+    "indexCtaText": "Começamos por um diagnóstico gratuito: uma reunião de 30 minutos para ouvir o seu caso e dizer por onde vale a pena começar."
   },
   "Privacy": {
     "title": "Política de Privacidade | Datawise",
@@ -378,129 +378,6 @@
     "headerTitle": "Termos de Utilização",
     "headerSubtitle": "Condições gerais de utilização do website e serviços da Datawise",
     "lastUpdated": "Última atualização"
-  },
-  "ProductEmails": {
-    "meta": {
-      "title": "Gestão Inteligente de Emails com IA | Datawise",
-      "description": "Automatize e organize a sua caixa de entrada com inteligência artificial. Classificação automática, respostas inteligentes e insights em tempo real."
-    },
-    "hero": {
-      "badge": "Produto IA — Emails",
-      "title": "A caixa de entrada da sua empresa, <span class=\"text-primary\">gerida por IA</span>",
-      "subtitle": "Automatize a triagem, classificação e resposta de emails com inteligência artificial. Reduza o tempo gasto em email e foque-se no que realmente importa.",
-      "ctaPrimary": "Quero uma demonstração",
-      "ctaSecondary": "Ver como funciona",
-      "inbox": {
-        "title": "A minha caixa de entrada",
-        "aiLabel": "IA ativa",
-        "email1": {
-          "sender": "João Silva — Cliente VIP",
-          "tag": "Urgente",
-          "subject": "Proposta para renovação de contrato — resposta necessária"
-        },
-        "email2": {
-          "sender": "newsletter@fornecedor.pt",
-          "tag": "Newsletter",
-          "subject": "Novidades de março: promoções e novos produtos"
-        },
-        "email3": {
-          "sender": "rh@empresa.pt",
-          "tag": "Interno",
-          "subject": "Lembrete: avaliação de desempenho trimestral"
-        },
-        "aiSummary": "IA resumiu 3 emails prioritários para si"
-      }
-    },
-    "demo": {
-      "title": "Veja como funciona",
-      "subtitle": "Uma demonstração prática de como a IA organiza e responde aos seus emails automaticamente.",
-      "placeholder": "Demonstração em breve",
-      "cta": "Quero acesso antecipado"
-    },
-    "features": {
-      "title": "Tudo o que precisa para <span class=\"text-primary\">dominar a sua caixa de entrada</span>",
-      "subtitle": "Funcionalidades pensadas para equipas que recebem centenas de emails por dia.",
-      "cta": "Experimentar agora",
-      "items": [
-        {
-          "title": "Classificação Inteligente",
-          "description": "A IA lê, interpreta e categoriza automaticamente cada email recebido — urgente, informativo, newsletter ou spam — sem qualquer configuração manual."
-        },
-        {
-          "title": "Respostas Automáticas",
-          "description": "Gere rascunhos de resposta personalizados com base no contexto do email, prontos a enviar com um clique."
-        },
-        {
-          "title": "Analytics de Email",
-          "description": "Dashboards com métricas de volume, tempo de resposta e tópicos mais frequentes para otimizar a comunicação da sua equipa."
-        }
-      ]
-    },
-    "process": {
-      "title": "Como <span class=\"text-primary\">começar em 3 passos</span>",
-      "subtitle": "Integração simples e rápida, sem necessidade de conhecimentos técnicos.",
-      "cta": "Começar agora",
-      "steps": [
-        {
-          "title": "Ligação",
-          "subtitle": "Conecte a sua caixa de entrada",
-          "description": "Integração com Gmail, Outlook ou qualquer servidor IMAP em menos de 5 minutos."
-        },
-        {
-          "title": "Configuração",
-          "subtitle": "Defina as suas regras",
-          "description": "Personalize categorias, prioridades e regras de resposta automática de acordo com o seu negócio."
-        },
-        {
-          "title": "Resultados",
-          "subtitle": "A IA trata do resto",
-          "description": "A partir daí, a IA classifica, resume e sugere respostas automaticamente — 24 horas por dia."
-        }
-      ]
-    },
-    "socialProof": {
-      "title": "Resultados que falam por si",
-      "subtitle": "Empresas que usam a nossa solução de gestão de email com IA.",
-      "cta": "Quero estes resultados",
-      "stats": [
-        {
-          "value": "70%",
-          "label": "Redução no tempo gasto em email"
-        },
-        {
-          "value": "3×",
-          "label": "Mais rápido a responder a clientes"
-        },
-        {
-          "value": "95%",
-          "label": "Precisão na classificação automática"
-        }
-      ]
-    },
-    "contactForm": {
-      "title": "Solicite uma demonstração",
-      "subtitle": "Deixe os seus dados e entraremos em contacto para mostrar como a solução funciona no seu contexto.",
-      "submit": "Enviar pedido",
-      "privacy": "Os seus dados são tratados com confidencialidade e nunca partilhados com terceiros.",
-      "fields": {
-        "name": "Nome",
-        "email": "Email profissional",
-        "company": "Empresa",
-        "phone": "Telefone (opcional)",
-        "message": "Mensagem"
-      },
-      "placeholders": {
-        "name": "O seu nome",
-        "email": "nome@empresa.pt",
-        "company": "Nome da empresa",
-        "phone": "+351 900 000 000",
-        "message": "Descreva brevemente o seu caso de uso..."
-      },
-      "success": {
-        "title": "Pedido recebido!",
-        "message": "A nossa equipa irá contactá-lo em breve para agendar a demonstração."
-      }
-    }
   },
   "Error404": {
     "title": "404 - Página não encontrada | DATAWISE",
@@ -632,7 +509,7 @@
           "name": "01 · Diagnóstico",
           "eyebrow": "",
           "title": "Diagnóstico",
-          "text": "Compreendemos o negócio em profundidade: processos, sistemas e dados disponíveis. Identificamos oportunidades e priorizamos o que vale mais.",
+          "text": "Depois da primeira reunião, compreendemos o negócio em profundidade: processos, sistemas e dados disponíveis. Identificamos oportunidades e priorizamos o que vale mais.",
           "ticks": [
             "Conversas com a direção e as equipas",
             "Análise de processos, sistemas e documentos",
@@ -754,7 +631,7 @@
       "items": [
         {
           "question": "Por onde começo?",
-          "answer": "Por um diagnóstico gratuito. Ouvimos a direção e as equipas e entregamos um roteiro de prioridades."
+          "answer": "Por um diagnóstico gratuito: uma reunião de 30 minutos em que ouvimos o seu caso e dizemos por onde vale a pena começar."
         },
         {
           "question": "Preciso de ter os dados organizados?",
@@ -773,7 +650,7 @@
     "closing": {
       "eyebrow": "Diagnóstico gratuito",
       "title": "O seu próximo passo <accent>começa aqui.</accent>",
-      "lead": "Descubra, sem compromisso, onde a inteligência artificial pode ter mais impacto no seu negócio.",
+      "lead": "Uma reunião de 30 minutos, sem compromisso, para perceber onde a inteligência artificial pode ter mais impacto no seu negócio.",
       "cta": "Agende um diagnóstico gratuito"
     },
     "footer": {

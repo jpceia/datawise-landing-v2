@@ -216,8 +216,9 @@
 .root .contact .lead { color: var(--muted-dark); }
 .root .closing { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px; align-items: center; }
 .root .closing .actions { margin-top: 40px; }
-.root .closing-art { position: relative; margin-right: calc(var(--pad) * -1); }
-.root .closing-art img { width: 100%; height: auto; -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
+/* The picture has the same ink background as the section, so it needs no mask. */
+.root .closing-art { position: relative; }
+.root .closing-art img { width: 100%; height: auto; }
 
 /* ---------- Footer ---------- */
 .root .foot { background: var(--ink); color: #c3cbe0; }
