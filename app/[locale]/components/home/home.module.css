@@ -91,6 +91,8 @@
 .root .chapter.opening h1 { font-size: clamp(40px, 4.8vw, 74px); line-height: 1; letter-spacing: -.034em; margin-bottom: 26px; }
 .root .chapter.outcome { max-width: min(600px, 42vw); }
 .root .chapter.outcome h2 { font-size: clamp(40px, 4.8vw, 74px); line-height: 1; letter-spacing: -.034em; margin-bottom: 26px; }
+/* Short lines, so the text stays clear of the board. */
+.root .chapter.outcome p { max-width: min(420px, 30vw); }
 .root .chapter.opening { opacity: 1; pointer-events: auto; }
 .root .chapter.opening .eyebrow { color: #c3cbe0; }
 .root .chapter .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; margin-top: 34px; }
@@ -272,6 +274,7 @@
   .root .chapter .eyebrow { font-size: 11px; letter-spacing: .1em; }
   .root .chapter h2 { font-size: 28px; margin-bottom: 12px; }
   .root .chapter p { font-size: 16px; }
+  .root .chapter.outcome p { max-width: none; }
   .root .chapter.outcome h2 { font-size: clamp(36px, 10vw, 56px); margin-bottom: 18px; }
   .root .chapter.opening h1 { font-size: clamp(36px, 10vw, 56px); margin-bottom: 18px; }
   .root .chapter .actions { margin-top: 24px; }

@@ -467,12 +467,12 @@
     },
     "hero": {
       "label": "From scattered information to information at work",
-      "title": "Your company's information <accent>is worth more than you think.</accent>",
-      "text": "Years of customers, orders and experience: an asset your competitors don't have.",
+      "title": "Your information <accent>is worth more than you think.</accent>",
+      "text": "We use artificial intelligence to organise the data you have built up on customers, orders and operations.",
       "cta": "Book a free assessment",
       "secondary": "How we work",
-      "outcomeTitle": "Once organised, it starts <accent>working for you.</accent>",
-      "outcomeText": "Fewer repetitive tasks and decisions based on data.",
+      "outcomeTitle": "Once organised, it puts your company <accent>one step ahead.</accent>",
+      "outcomeText": "Less repetitive work, answers on the spot and decisions made in time.",
       "labels": [
         {
           "from": "E-mails",
@@ -502,7 +502,7 @@
     },
     "about": {
       "eyebrow": "DATAWISE",
-      "statement": "<key>Artificial intelligence</key> will <key>revolutionise business.</key> We are the partner that reinvents yours for the <key>AI era.</key>",
+      "statement": "<key>Artificial intelligence</key> is already changing how companies compete. We are the partner that prepares yours to <key>lead that change.</key>",
       "clients": "Companies and organisations that trust us"
     },
     "problems": {

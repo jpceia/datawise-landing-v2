@@ -425,12 +425,12 @@
     },
     "hero": {
       "label": "Da informação dispersa à informação a trabalhar",
-      "title": "A informação da sua empresa <accent>vale mais do que pensa.</accent>",
-      "text": "Anos de clientes, encomendas e experiência: um ativo que os seus concorrentes não têm.",
+      "title": "A sua informação <accent>vale mais do que pensa.</accent>",
+      "text": "Usamos inteligência artificial para organizar os dados que acumulou sobre clientes, encomendas e operações.",
       "cta": "Agende um diagnóstico gratuito",
       "secondary": "Como trabalhamos",
-      "outcomeTitle": "Organizada, passa a <accent>trabalhar para si.</accent>",
-      "outcomeText": "Menos tarefas repetidas e decisões com base em dados.",
+      "outcomeTitle": "Organizada, põe a sua empresa <accent>um passo à frente.</accent>",
+      "outcomeText": "Menos trabalho repetido, respostas na hora e decisões tomadas a tempo.",
       "labels": [
         {
           "from": "E-mails",
@@ -460,7 +460,7 @@
     },
     "about": {
       "eyebrow": "A DATAWISE",
-      "statement": "A <key>inteligência artificial</key> vai <key>revolucionar os negócios</key>. Somos o parceiro que reinventa o seu para a <key>era da IA.</key>",
+      "statement": "A <key>inteligência artificial</key> já está a mudar a forma como as empresas competem. Somos o parceiro que prepara a sua para <key>liderar essa mudança.</key>",
       "clients": "Empresas e organizações que confiam em nós"
     },
     "problems": {
