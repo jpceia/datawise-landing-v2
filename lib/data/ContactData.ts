@@ -21,7 +21,7 @@ export const ContactData = {
     // Social media
     social: {
       facebook: "https://www.facebook.com/profile.php?id=61557098815225",
-      linkedin: "https://www.linkedin.com/company/datawise-dev/",
+      linkedin: "https://www.linkedin.com/company/datawisept/",
     }
   };
   

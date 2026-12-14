@@ -48,7 +48,7 @@ Portuguese (default), English (/en) and Spanish (/es).
 ## Contact
 
 - Email: geral@datawise.pt
-- LinkedIn: https://www.linkedin.com/company/datawise-dev/
+- LinkedIn: https://www.linkedin.com/company/datawisept/
 
 ## Optional
 
