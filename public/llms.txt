@@ -1,8 +1,9 @@
 # DATAWISE
 
-> DATAWISE is a Portuguese company, based in Elvas, that uses artificial intelligence to organise
-> companies' information and automate repetitive work. It offers ready-to-use modules (DATAWISE OS),
-> custom development and ongoing support. A first version usually shows results in 3 to 6 weeks.
+> DATAWISE (DATAWISE Unipessoal Lda) is a Portuguese company that uses artificial intelligence to
+> organise companies' information and automate repetitive work. It works remotely with companies across
+> Portugal and Spain, with ready-to-use modules (DATAWISE OS), custom development and ongoing support.
+> A first version usually shows results in 3 to 6 weeks.
 
 The first step is a free assessment: a 30-minute meeting to hear the company's case. The site is in
 Portuguese (default), English (/en) and Spanish (/es).
