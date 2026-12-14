@@ -644,7 +644,7 @@
         },
         {
           "question": "¿Dónde se guardan mis datos y quién accede a ellos?",
-          "answer": "En DATAWISE OS, la base de datos está en Madrid, en Microsoft Azure, y cada persona ve solo lo que le permiten sus permisos. Usamos inteligencia artificial a través del servicio de Microsoft, que no entrena modelos con sus datos sin autorización. En los proyectos a medida, el lugar de alojamiento y los accesos se acuerdan por escrito antes de empezar."
+          "answer": "Sus datos se guardan en centros de datos de la Unión Europea y cada persona ve solo lo que le permiten sus permisos."
         },
         {
           "question": "¿Cuándo veré resultados?",

@@ -686,7 +686,7 @@
         },
         {
           "question": "Where is my data kept and who can access it?",
-          "answer": "In DATAWISE OS, the database is in Madrid, on Microsoft Azure, and each person sees only what their permissions allow. We use artificial intelligence through Microsoft's service, which does not train models on your data without permission. In custom projects, where the data is hosted and who has access are agreed in writing before we start."
+          "answer": "Your data is stored in data centres in the European Union, and each person sees only what their permissions allow."
         },
         {
           "question": "When will I see results?",
