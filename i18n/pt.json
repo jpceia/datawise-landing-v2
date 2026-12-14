@@ -644,7 +644,7 @@
         },
         {
           "question": "Onde ficam os meus dados e quem lhes acede?",
-          "answer": "É das primeiras coisas que combinamos consigo. Antes de trabalharmos com os seus dados, fica escrito onde são guardados, quem lhes acede, para que servem e o que lhes acontece quando o projeto termina."
+          "answer": "No DATAWISE OS, a base de dados está em Madrid, no Microsoft Azure, e cada pessoa vê apenas o que as suas permissões autorizam. Usamos inteligência artificial através do serviço da Microsoft, que não treina modelos com os seus dados sem autorização. Nos projetos à medida, o local de alojamento e os acessos ficam acordados por escrito antes de começarmos."
         },
         {
           "question": "Quando vejo resultados?",

@@ -8,7 +8,7 @@ cover: /images/blog/information-normalization.webp
 tags: ["texto", "documentos", "inteligencia articificial"]
 ---
 
-Nas empresas, há um problema silencioso mas devastador que afecta organizações de todo o mundo: a ineficiência na gestão documental. Estima-se que as empresas, globalmente, perdem até 1 trilião de dólares por ano devido ao processamento manual dos seus documentos. Os colaboradores gastam, em média, duas horas diárias à procura de informação, enquanto gestores chegam a perder um mês por ano apenas em pesquisas de documentos mal arquivados. Acresce que 67% dos documentos armazenados estão obsoletos e cada documento é fotocopiado, em média, 19 vezes antes de ser devidamente arquivado.
+Nas empresas, há um problema silencioso mas devastador que afecta organizações de todo o mundo: a ineficiência na gestão documental. Estima-se que as empresas, globalmente, perdem até 1 bilião de dólares por ano devido ao processamento manual dos seus documentos. Os colaboradores gastam, em média, duas horas diárias à procura de informação, enquanto gestores chegam a perder um mês por ano apenas em pesquisas de documentos mal arquivados. Acresce que 67% dos documentos armazenados estão obsoletos e cada documento é fotocopiado, em média, 19 vezes antes de ser devidamente arquivado.
 
 A imensa maioria da informação das empresas (entre 80% e 90%) existe em formato não estruturado: contratos, facturas, relatórios, formulários, e-mails e muito mais. Este volume gigantesco de dados não é facilmente analisável, o que dificulta uma tomada de decisão rápida e informada.
 

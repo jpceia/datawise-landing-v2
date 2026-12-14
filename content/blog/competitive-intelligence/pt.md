@@ -52,7 +52,7 @@ Organizações públicas documentam ROI de 150-300% [5] focando em inteligência
 
 ### Retorno sobre Investimento
 
-A McKinsey & Company revela que 78% das organizações já utilizam inteligência artificial em pelo menos uma função de negócio [1], com organizações a alcançarem potencial de crescimento de produtividade de $4.4 triliões através de implementações estratégicas de IA [2]. Especificamente na inteligência competitiva, a investigação da Nucleus Research documenta retornos consistentes de $13.01 por cada dólar investido em soluções de gestão de dados [3].
+A McKinsey & Company revela que 78% das organizações já utilizam inteligência artificial em pelo menos uma função de negócio [1], com organizações a alcançarem potencial de crescimento de produtividade de 4,4 biliões de dólares através de implementações estratégicas de IA [2]. Especificamente na inteligência competitiva, a investigação da Nucleus Research documenta retornos consistentes de $13.01 por cada dólar investido em soluções de gestão de dados [3].
 
 ### Eficiências Operacionais Mensuráveis
 
