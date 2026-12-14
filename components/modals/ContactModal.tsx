@@ -83,14 +83,16 @@ export default function ContactModal({
       // Fire-and-forget: don't block scheduling on HubSpot errors.
     });
 
+    // The details are already on their way to HubSpot, so this counts as a lead
+    // even if the Cal.com popup fails to load or the booking is never finished.
+    sendGTMEvent({ event: "lead_schedule", value: 1 });
+
     try {
       await openCalBooking(calUrl, {
         name: form.name,
         email: form.email,
         notes: form.message,
       });
-
-      sendGTMEvent({ event: "lead_schedule", value: 1 });
 
       setForm(EMPTY_LEAD);
       setStatus("idle");
