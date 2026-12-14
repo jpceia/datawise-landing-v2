@@ -1,6 +1,6 @@
 ---
-title: "How Datawise Helped a Motorhome Rental Company Maximise Occupancy and Revenue"
-description: "Datawise's mission is to help companies optimise their operations and turn challenges into opportunities through data-driven solutions."
+title: "Motorhome rental: pricing that balances the fleet"
+description: "Case study: a European motorhome rental company priced by regional demand, spent less moving vehicles and grew revenue 2% the following quarter."
 category: Casos de Sucesso
 publishedAt: 2024-07-16T22:40:00Z
 cover: /images/blog/auto-caravanas.jpg

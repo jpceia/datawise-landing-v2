@@ -1,6 +1,6 @@
 ---
-title: "How Datawise Turned a Ride-Hailing Company's Data into Insights"
-description: "At Datawise, we help companies turn their data into strategic decisions that drive growth and profitability."
+title: "Ride-hailing: profitability by vehicle and driver"
+description: "Case study: a ride-hailing company saw costs and revenue by vehicle, driver and client in one dashboard, and linked driver bonuses to profitability."
 category: Casos de Sucesso
 publishedAt: 2025-07-09T01:36:00Z
 cover: /images/blog/tvde.jpg

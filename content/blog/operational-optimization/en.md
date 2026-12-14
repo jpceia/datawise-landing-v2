@@ -1,7 +1,7 @@
 ---
-title: "Operational Optimisation"
+title: "Operational optimisation: routes, stock and teams"
 subtitle: "From Complexity to Intelligent Growth"
-description: "Operational optimisation uses advanced mathematical algorithms to find the best operational solutions within specific constraints."
+description: "How optimisation algorithms cut costs in routes, stock, production and staff schedules, with results by sector and steps to put them in place."
 category: Serviços
 publishedAt: 2025-08-06T12:37:00Z
 cover: /images/blog/operational-optimization.webp

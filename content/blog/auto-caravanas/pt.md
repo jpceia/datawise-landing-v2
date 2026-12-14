@@ -1,6 +1,6 @@
 ---
-title: "Como a Datawise Ajudou uma Empresa de Aluguer de Auto-Caravanas a Maximizar a Ocupação e Aumentar as Receitas"
-description: "A Datawise tem como missão ajudar as empresas a otimizar as suas operações e a transformar os desafios em oportunidades através de soluções baseadas em dados."
+title: "Autocaravanas: preços que equilibram a frota"
+description: "Caso de estudo: uma empresa europeia de aluguer de autocaravanas ajustou os preços à procura de cada região e faturou mais 2% no trimestre seguinte."
 category: Casos de Sucesso
 publishedAt: 2024-07-16T22:40:00Z
 cover: /images/blog/auto-caravanas.jpg

@@ -1,7 +1,7 @@
 ---
-title: "Workflow Automation"
+title: "Workflow automation: examples and gains"
 subtitle: "From Manual Overload to Intelligent Flow"
-description: "Workflow automation represents a fundamental shift, creating systems that work quietly in the background while you focus on the work that truly matters."
+description: "Approvals, reminders and data copied between systems: what workflow automation solves, with results by sector and good practices to start with."
 category: Serviços
 publishedAt: 2025-08-06T12:09:00Z
 cover: /images/blog/workflow-automation.png

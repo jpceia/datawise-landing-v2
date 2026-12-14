@@ -1,6 +1,6 @@
 ---
-title: "Inteligencia competitiva y monitorización de medios"
-description: "Vivimos en una era en la que la información es, a la vez, abundante y crítica para el éxito empresarial."
+title: "Inteligencia competitiva: vigilar mercado y medios"
+description: "Cómo seguir competidores, precios, regulación y noticias de forma automática, con ejemplos por sector y buenas prácticas para implantarla."
 category: Serviços
 publishedAt: 2025-07-26T01:29:00Z
 cover: /images/blog/competitive-intelligence.webp

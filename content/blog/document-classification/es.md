@@ -1,7 +1,7 @@
 ---
-title: "Clasificación inteligente y organización de la información"
+title: "Clasificación de documentos con IA: ventajas y ejemplos"
 subtitle: "Transformar el caos en conocimiento estratégico"
-description: "La mayoría de las organizaciones se enfrenta a un problema crítico: los empleados dedican 2,5 horas diarias solo a buscar información"
+description: "Los equipos pierden 2,5 horas al día buscando información. Vea cómo la clasificación automática de documentos reduce costes y errores, con ejemplos."
 category: Serviços
 publishedAt: 2025-08-01T11:25:00Z
 cover: /images/blog/document-classification.png

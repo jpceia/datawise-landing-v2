@@ -1,7 +1,7 @@
 ---
-title: "Artificial Intelligence Applied to the Legal Sector"
+title: "AI in the legal sector: use cases and safeguards"
 subtitle: "Artificial Intelligence for Lawyers"
-description: "In the legal field, integrating artificial intelligence (AI) is a strategic opportunity for law firms, in-house legal departments and public bodies to gain efficiency, reduce risk and improve the quality of their decisions."
+description: "Where artificial intelligence helps law firms, in-house legal teams and public bodies, what they gain and what care it needs with data and confidentiality."
 category: Setores
 publishedAt: 2025-10-26T11:55:00Z
 cover: /images/blog/ai-legal.webp

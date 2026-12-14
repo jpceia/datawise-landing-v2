@@ -5,6 +5,7 @@ export const ContactData = {
     // General contact
     general: {
       companyName: "DATAWISE",
+      legalName: "DATAWISE Unipessoal Lda",
       nipc: "517516691",
       email: "geral@datawise.pt",
       phone: "+351 928 371 073",
@@ -20,7 +21,7 @@ export const ContactData = {
     // Social media
     social: {
       facebook: "https://www.facebook.com/profile.php?id=61557098815225",
-      linkedin: "https://www.linkedin.com/company/datawise-dev/",
+      linkedin: "https://www.linkedin.com/company/datawisept/",
     }
   };
   

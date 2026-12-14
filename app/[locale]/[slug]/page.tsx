@@ -4,7 +4,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import Article from './Article';
 import {listArticleFiles} from '@/lib/articleFiles';
 import {getArticle, getArticleLocales, getArticles} from '@/lib/articles';
-import {blogPostingSchema, breadcrumbSchema, buildAlternates, localizedUrl} from '@/lib/seo';
+import {articleFaq, blogPostingSchema, breadcrumbSchema, buildAlternates, faqSchema, localizedUrl, webPageSchema} from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 import ContactData from '@/lib/data/ContactData';
 
@@ -61,15 +61,26 @@ export default async function ArticlePage({params}: PageProps) {
   }
 
   const path = `/${article.slug}`;
-  const postSchema = blogPostingSchema({
-    locale: params.locale,
-    url: localizedUrl(params.locale, path),
-    title: article.title,
-    description: article.description,
-    image: article.cover,
-    publishedAt: article.publishedAt,
-    updatedAt: article.updatedAt
-  });
+  const url = localizedUrl(params.locale, path);
+  // The legal texts live with the articles but are plain pages, not blog posts.
+  const postSchema = article.category === 'Legal'
+    ? webPageSchema({
+      locale: params.locale,
+      url,
+      title: article.title,
+      description: article.description,
+      updatedAt: article.updatedAt ?? article.publishedAt
+    })
+    : blogPostingSchema({
+      locale: params.locale,
+      url,
+      title: article.title,
+      description: article.description,
+      image: article.cover,
+      publishedAt: article.publishedAt,
+      updatedAt: article.updatedAt
+    });
+  const faq = articleFaq(article.body);
 
   const t = await getTranslations({locale: params.locale, namespace: 'Blog'});
   const breadcrumb = breadcrumbSchema(params.locale, [
@@ -84,7 +95,7 @@ export default async function ArticlePage({params}: PageProps) {
 
   return (
     <>
-      <JsonLd data={[postSchema, breadcrumb]} />
+      <JsonLd data={faq.length ? [postSchema, breadcrumb, faqSchema(faq)] : [postSchema, breadcrumb]} />
       <Article article={article} related={related} />
     </>
   );

@@ -1,7 +1,7 @@
 ---
-title: "Predictive Models"
+title: "Predictive models in business: uses and results"
 subtitle: "A Strategic Approach to Creating Business Value"
-description: "The adoption of predictive models represents a paradigm shift in how organisations approach decision-making. In an increasingly volatile business environment, the ability to anticipate has moved from competitive advantage to strategic imperative."
+description: "Predictive maintenance, customer churn forecasting and other uses: what results predictive models deliver and how to implement them step by step."
 category: Serviços
 publishedAt: 2025-08-06T11:53:00Z
 cover: /images/blog/predictive-models.jpg

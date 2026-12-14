@@ -1,6 +1,6 @@
 ---
-title: "Competitive Intelligence and Media Monitoring"
-description: "We live in an era in which information is both abundant and critical to business success."
+title: "Competitive intelligence: monitoring market and media"
+description: "How to track competitors, prices, regulation and news automatically, with examples by sector and good practices for putting it in place."
 category: Serviços
 publishedAt: 2025-07-26T01:29:00Z
 cover: /images/blog/competitive-intelligence.webp

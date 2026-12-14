@@ -26,5 +26,7 @@ First paragraph with the answer.
 - `cover`: file in `public/images/blog/`, landscape, at least 1200 px wide.
 - Start sections at `##`; the page title is already the `#`. The sections become the table of contents.
 - Links to our own pages are relative: `[Controlo Financeiro](/datawise-os/financeiro)`.
+- A section `## Perguntas frequentes` (`Frequently asked questions`, `Preguntas frecuentes`) with one `###` per question becomes FAQ structured data for search engines and AI assistants. Answer in the first sentence.
+- `Legal` texts are marked as plain pages, not blog posts.
 
 A missing field, unknown category or missing cover stops the build with the name of the file. The blog, the sitemap and the redirects update by themselves.

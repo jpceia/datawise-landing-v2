@@ -1,7 +1,7 @@
 ---
 title: "Política de Privacidade e Proteção de Dados"
 subtitle: "Transparência e segurança no tratamento dos seus dados"
-description: "Na Datawise, valorizamos a sua privacidade e estamos comprometidos com a proteção dos seus dados pessoais."
+description: "Que dados pessoais a DATAWISE recolhe, para que os usa, com quem os partilha, como os protege e como nos pode contactar sobre eles."
 category: Legal
 publishedAt: 2024-08-01T21:38:00Z
 updatedAt: 2026-12-14

@@ -1,6 +1,6 @@
 ---
-title: "Cómo Datawise transformó los datos de una empresa de TVDE"
-description: "En Datawise ayudamos a las empresas a convertir sus datos en decisiones estratégicas que impulsan el crecimiento y la rentabilidad."
+title: "TVDE: rentabilidad por vehículo y conductor"
+description: "Caso práctico: una empresa de TVDE vio costes e ingresos por vehículo, conductor y cliente en un solo panel, y vinculó las primas a la rentabilidad."
 category: Casos de Sucesso
 publishedAt: 2025-07-09T01:36:00Z
 cover: /images/blog/tvde.jpg

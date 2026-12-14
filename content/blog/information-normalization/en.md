@@ -1,7 +1,7 @@
 ---
-title: "Document Structuring and Normalisation"
+title: "Structuring and normalising document data"
 subtitle: "Turning Unstructured Data into Business Value"
-description: "Document structuring and normalisation based on text analytics techniques is an essential solution for turning this mass of raw data into standardised information"
+description: "Contracts, invoices and forms hold 80 to 90% of a company's information. See how to extract and standardise that data, with results and good practices."
 category: Serviços
 publishedAt: 2025-07-31T10:40:00Z
 cover: /images/blog/information-normalization.webp

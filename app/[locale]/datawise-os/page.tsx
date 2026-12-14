@@ -2,7 +2,8 @@ import type {Metadata} from 'next';
 import Link from 'next/link';
 import {setRequestLocale} from 'next-intl/server';
 import {getOsContent} from '@/lib/data/datawiseOs';
-import {pageMetadata, searchDescription} from '@/lib/seo';
+import {breadcrumbSchema, pageMetadata, searchDescription, serviceSchema} from '@/lib/seo';
+import JsonLd from '@/components/JsonLd';
 import {localePath, modulePath, OS_PATH} from '../components/home/links';
 import CtaBand from '../components/pages/CtaBand';
 import InnerPage from '../components/pages/InnerPage';
@@ -26,6 +27,15 @@ export default function OsPage({params: {locale}}: PageProps) {
 
   return (
     <InnerPage current="os">
+      <JsonLd
+        data={[
+          ...modules.map(item => serviceSchema(locale, {name: `${item.name} · DATAWISE OS`, description: item.lead, path: modulePath(item.id)})),
+          breadcrumbSchema(locale, [
+            {name: 'DATAWISE', path: ''},
+            {name: 'DATAWISE OS', path: OS_PATH}
+          ])
+        ]}
+      />
       <PageHead eyebrow="DATAWISE OS" title={intro.title}>
         <p className={pageCx('lead')}>{intro.lead}</p>
         <nav className={pageCx('module-index')} aria-label={ui.modules}>

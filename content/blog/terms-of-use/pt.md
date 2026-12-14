@@ -1,7 +1,7 @@
 ---
 title: "Termos de Utilização"
 subtitle: "Condições gerais de utilização do website e serviços"
-description: "A sua privacidade é importante para nós."
+description: "Condições de utilização do site da DATAWISE e informação sobre como tratamos os dados pessoais de quem o visita."
 category: Legal
 publishedAt: 2024-08-01T21:30:00Z
 cover: /images/blog/terms-of-use.jpg
