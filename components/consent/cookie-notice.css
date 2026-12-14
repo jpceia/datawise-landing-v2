@@ -1,0 +1,41 @@
+/* DATAWISE look for vanilla-cookieconsent. Accept and refuse share the same style on purpose. */
+#cc-main {
+  --cc-font-family: var(--font-inter), "Segoe UI", system-ui, sans-serif;
+  --cc-z-index: 100;
+  --cc-bg: #fff;
+  --cc-primary-color: #1b2140;
+  --cc-secondary-color: #4a5166;
+  --cc-link-color: #1b5f8c;
+  --cc-modal-border-radius: 12px;
+  --cc-btn-border-radius: 999px;
+  --cc-btn-primary-bg: #1b2140;
+  --cc-btn-primary-border-color: #1b2140;
+  --cc-btn-primary-color: #fff;
+  --cc-btn-primary-hover-bg: #2c3564;
+  --cc-btn-primary-hover-border-color: #2c3564;
+  --cc-btn-primary-hover-color: #fff;
+  --cc-btn-secondary-bg: transparent;
+  --cc-btn-secondary-border-color: #c3c8d6;
+  --cc-btn-secondary-color: #1b2140;
+  --cc-btn-secondary-hover-bg: #f3f4f7;
+  --cc-btn-secondary-hover-border-color: #1b2140;
+  --cc-btn-secondary-hover-color: #1b2140;
+  --cc-toggle-on-bg: #1b5f8c;
+  --cc-overlay-bg: rgba(11, 15, 37, .6);
+}
+
+#cc-main a {
+  text-decoration: underline;
+}
+
+/* Accept and refuse side by side, so the notice takes less of the screen. The library stacks them with `!important`. */
+#cc-main .cm__btn-group:first-child {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+#cc-main .cm__btn-group:first-child .cm__btn {
+  margin: 0 !important;
+  min-width: 0;
+}

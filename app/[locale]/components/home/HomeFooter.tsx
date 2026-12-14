@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import {useLocale, useTranslations} from 'next-intl';
+import CookieSettingsButton from '@/components/consent/CookieSettingsButton';
 import ContactData from '@/lib/data/ContactData';
 import {getOsContent} from '@/lib/data/datawiseOs';
 import {SECTORS} from '@/lib/data/sectors';
@@ -14,6 +15,7 @@ export default function HomeFooter({home = ''}: {home?: string}) {
   const t = useTranslations('Home.footer');
   const nav = useTranslations('Home.nav');
   const shared = useTranslations('Footer');
+  const cookies = useTranslations('Cookies');
   const sectors = useTranslations('Home.sectors').raw('items') as {name: string}[];
   const locale = useLocale();
   const {email, phone} = ContactData.general;
@@ -61,6 +63,8 @@ export default function HomeFooter({home = ''}: {home?: string}) {
             <span>© {new Date().getFullYear()} DATAWISE. {shared('allRightsReserved')}</span>
             <nav aria-label={t('legal')}>
               <Link href={articlePath(locale, '/privacy-policy')}>{shared('links.privacyPolicy')}</Link>
+              <Link href={articlePath(locale, '/cookie-policy')}>{cookies('policy')}</Link>
+              <CookieSettingsButton />
               <Link href={articlePath(locale, '/terms-of-use')}>{shared('links.termsOfUse')}</Link>
               <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener noreferrer">{shared('links.complaintsBook')}</a>
               <a href="/voucher-startups-12318.pdf" target="_blank" rel="noopener noreferrer">{shared('links.projectSheet')}</a>

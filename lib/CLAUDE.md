@@ -11,6 +11,11 @@ Reads the articles in `content/blog/` and checks their headers; a wrong header s
 ## /articleFiles.js
 Lists the article files. Plain JavaScript because `next.config.js` uses it for the redirects.
 
+## /consent.ts
+Loads Tag Manager only after the visitor accepts statistics or marketing cookies (Google Consent Mode v2).
+The tags in GTM-KP2R8PR wait for the event `cookie_consent_update` and require `analytics_storage` or `ad_storage`.
+Keep the category names and that event in step with the container.
+
 ## /hooks/useScrollTracking.ts
 Analytics hooks for scroll depth tracking:
 - `useScrollTracking()` - single depth

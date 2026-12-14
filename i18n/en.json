@@ -719,5 +719,24 @@
     "formText": "Tell us what weighs most on your day to day. We will get in touch to schedule the free assessment.",
     "submit": "Request contact",
     "privacy": "We use these details to answer your request. See the"
+  },
+  "Cookies": {
+    "title": "Cookies on this site",
+    "description": "With your permission, we use cookies to learn what works on the site and to measure campaigns.",
+    "accept": "Accept",
+    "refuse": "Refuse",
+    "choose": "Choose",
+    "save": "Save choice",
+    "close": "Close",
+    "policy": "Cookie policy",
+    "settings": "Cookie choices",
+    "preferences": "Your choices",
+    "intro": "You can change your mind at any time, at the bottom of the page.",
+    "necessaryTitle": "Necessary",
+    "necessaryText": "They remember your language and your answer to this notice. They cannot be turned off.",
+    "statisticsTitle": "Statistics",
+    "statisticsText": "They show us which pages are viewed and how they are used. Services: Google Analytics and Microsoft Clarity.",
+    "marketingTitle": "Advertising",
+    "marketingText": "They measure campaigns, let us show you our ads on other sites and identify the company visiting us. Services: Google Ads, Meta and Apollo."
   }
 }

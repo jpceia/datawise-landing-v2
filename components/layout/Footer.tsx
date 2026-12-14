@@ -3,6 +3,7 @@ import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import Link from 'next/link';
 import ContactData from '../../lib/data/ContactData';
+import CookieSettingsButton from '@/components/consent/CookieSettingsButton';
 import { showEmpreendeXXI } from '@/lib/featureFlags';
 
 interface FooterLink {
@@ -145,6 +146,7 @@ const Footer: React.FC = () => {
               <Link href="/privacy-policy" className="text-white/70 hover:text-white text-sm transition-colors">
                 {t('links.privacyPolicy')}
               </Link>
+              <CookieSettingsButton className="text-white/70 hover:text-white text-sm transition-colors" />
               <Link href="/terms-of-use" className="text-white/70 hover:text-white text-sm transition-colors">
                 {t('links.termsOfUse')}
               </Link>

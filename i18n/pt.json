@@ -677,5 +677,24 @@
     "formText": "Conte-nos o que mais pesa no dia a dia. Entramos em contacto para marcar o diagnóstico gratuito.",
     "submit": "Pedir contacto",
     "privacy": "Usamos estes dados para responder ao seu pedido. Ver"
+  },
+  "Cookies": {
+    "title": "Cookies neste site",
+    "description": "Com a sua autorização, usamos cookies para saber o que funciona no site e para medir campanhas.",
+    "accept": "Aceitar",
+    "refuse": "Recusar",
+    "choose": "Escolher",
+    "save": "Guardar escolha",
+    "close": "Fechar",
+    "policy": "Política de cookies",
+    "settings": "Escolher cookies",
+    "preferences": "As suas escolhas",
+    "intro": "Pode mudar de ideias a qualquer momento, no fundo da página.",
+    "necessaryTitle": "Necessários",
+    "necessaryText": "Guardam a língua e a sua resposta a este aviso. Não podem ser desligados.",
+    "statisticsTitle": "Estatística",
+    "statisticsText": "Mostram-nos que páginas são vistas e como são usadas. Serviços: Google Analytics e Microsoft Clarity.",
+    "marketingTitle": "Publicidade",
+    "marketingText": "Medem campanhas, permitem mostrar-lhe anúncios nossos noutros sites e identificar a empresa que nos visita. Serviços: Google Ads, Meta e Apollo."
   }
 }

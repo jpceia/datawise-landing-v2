@@ -4,6 +4,7 @@ subtitle: "Transparência e segurança no tratamento dos seus dados"
 description: "Na Datawise, valorizamos a sua privacidade e estamos comprometidos com a proteção dos seus dados pessoais."
 category: Legal
 publishedAt: 2024-08-01T21:38:00Z
+updatedAt: 2026-12-14
 cover: /images/blog/privacy-policy.jpg
 ---
 
@@ -21,7 +22,7 @@ Podemos recolher diretamente dados analíticos, ou usar ferramentas e serviços 
 
 ### Informações sobre cookies
 
-Detalhes completos podem ser encontrados na nossa Política de Cookies. Quando visita o nosso website, podemos enviar um ou mais cookies — um pequeno ficheiro de texto contendo uma cadeia de caracteres alfanuméricos — para o seu computador, que identifica de forma única o seu navegador e permite que a Datawise melhore a sua navegação no website. Um cookie também pode transmitir informações sobre como utiliza o site (por exemplo, as páginas que visualiza, os links que clica e outras ações).
+Detalhes completos podem ser encontrados na nossa [Política de Cookies](/cookie-policy). Quando visita o nosso website, podemos enviar um ou mais cookies — um pequeno ficheiro de texto contendo uma cadeia de caracteres alfanuméricos — para o seu computador, que identifica de forma única o seu navegador e permite que a Datawise melhore a sua navegação no website. Um cookie também pode transmitir informações sobre como utiliza o site (por exemplo, as páginas que visualiza, os links que clica e outras ações).
 
 ## Como Utilizamos as Informações
 

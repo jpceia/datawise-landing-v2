@@ -274,8 +274,8 @@
 .root .foot-funding { background: #070a1a; }
 .root .foot-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 32px; padding: 20px 0; font-size: 13px; color: #7f89a8; }
 .root .foot-legal nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
-.root .foot-legal a { color: #a3abc4; text-decoration: none; }
-.root .foot-legal a:hover { color: #fff; }
+.root .foot-legal a, .root .foot-legal nav button { color: #a3abc4; text-decoration: none; }
+.root .foot-legal a:hover, .root .foot-legal nav button:hover { color: #fff; }
 
 /* ---------- Reveal on entry ---------- */
 .root.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--delay, 0s); }

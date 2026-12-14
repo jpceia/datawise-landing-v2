@@ -2,10 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-#CookiebotWidget {
-  display: none !important;
-}
-
 @layer base {
   html {
     @apply scroll-smooth overflow-x-hidden;

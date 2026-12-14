@@ -2,9 +2,9 @@ import {hasLocale, NextIntlClientProvider} from 'next-intl';
 import {setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {Inter, Plus_Jakarta_Sans} from 'next/font/google';
-import {GoogleTagManager} from '@next/third-parties/google';
 import {Analytics} from '@vercel/analytics/next';
 import {SpeedInsights} from '@vercel/speed-insights/next';
+import CookieNotice from '@/components/consent/CookieNotice';
 import SiteFrame from '@/components/layout/SiteFrame';
 import {ContactModalProvider} from '@/components/providers/ContactModalProvider';
 import {routing} from '@/i18n/routing';
@@ -57,13 +57,11 @@ export default async function LocaleLayout({
           <ContactModalProvider>
             <SiteFrame>{children}</SiteFrame>
           </ContactModalProvider>
+          {/* Loads Tag Manager (GA4 and the others) only after consent */}
+          <CookieNotice />
         </NextIntlClientProvider>
         <Analytics />
         <SpeedInsights />
-        {/* GA4 is loaded through GTM so it respects Cookiebot consent defaults */}
-        {process.env.NODE_ENV !== 'development' && (
-          <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM_ID!} />
-        )}
       </body>
     </html>
   );
