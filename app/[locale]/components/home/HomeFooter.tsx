@@ -31,7 +31,7 @@ export default function HomeFooter({home = ''}: {home?: string}) {
             <Link href={`${home}#solutions`}>{nav('solutions')}</Link>
             <Link href={`${home}#approach`}>{nav('approach')}</Link>
             <Link href={localePath(locale, '/blog')}>{shared('links.blog')}</Link>
-            <Link href={`${localePath(locale)}#careers`}>{shared('links.careers')}</Link>
+            <a href={`mailto:${ContactData.careers.email}`}>{shared('links.careers')}</a>
           </nav>
           <nav className={cx('foot-col')} aria-label="DATAWISE OS">
             <p className={cx('eyebrow')}><Link href={localePath(locale, OS_PATH)}>DATAWISE OS</Link></p>
