@@ -10,7 +10,7 @@ Multi-language marketing website for Datawise, an AI/Data Science consulting sta
 - **Articles:** Markdown in `content/blog/` (see `content/blog/README.md`)
 - **Animation:** Framer Motion
 - **Analytics:** Google Analytics, GTM, Vercel Analytics
-- **Lead capture:** HubSpot forms + Calendly
+- **Lead capture:** HubSpot forms + Cal.com
 
 ## Key Commands
 ```bash
@@ -24,7 +24,7 @@ npm run lint     # ESLint
 ```
 NEXT_PUBLIC_GA_ID
 NEXT_PUBLIC_GTM_ID
-NEXT_PUBLIC_CALENDLY_URL
+NEXT_PUBLIC_CAL_URL
 NEXT_PUBLIC_HUBSPOT_PORTAL_ID
 NEXT_PUBLIC_HUBSPOT_FORM_ID
 ```

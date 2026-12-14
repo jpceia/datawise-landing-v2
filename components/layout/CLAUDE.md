@@ -5,7 +5,7 @@
 - Active section tracking via scroll position
 - Mobile hamburger menu (animated)
 - Language switcher
-- Calendly CTA button
+- Cal.com booking CTA button
 
 ## Footer.tsx
 - Multi-column layout

@@ -37,4 +37,4 @@ Cookie notice (`vanilla-cookieconsent`) and the footer button that reopens it. T
 tag, and a higher `REVISION` in `CookieNotice.tsx` so that everyone is asked again.
 
 ## ContactButton.tsx
-Opens the shared ContactModal (provided by `ContactModalProvider` in the locale layout). The modal offers both "contact me" (HubSpot form) and "schedule a meeting" (HubSpot + Calendly popup with prefilled name/email).
+Opens the shared ContactModal (provided by `ContactModalProvider` in the locale layout). The modal offers both "contact me" (HubSpot form) and "schedule a meeting" (HubSpot + Cal.com popup with prefilled name, email and message; see `lib/cal.ts`).

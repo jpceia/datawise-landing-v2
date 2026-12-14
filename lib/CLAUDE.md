@@ -16,6 +16,10 @@ Loads Tag Manager only after the visitor accepts statistics or marketing cookies
 The tags in GTM-KP2R8PR wait for the event `cookie_consent_update` and require `analytics_storage` or `ad_storage`.
 Keep the category names and that event in step with the container.
 
+## /cal.ts
+Opens the Cal.com booking popup from `NEXT_PUBLIC_CAL_URL`. The embed script loads only on the first booking request.
+A finished booking sends the GTM event `booking_scheduled`, without the visitor's details.
+
 ## /hooks/useScrollTracking.ts
 Analytics hooks for scroll depth tracking:
 - `useScrollTracking()` - single depth
